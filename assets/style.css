@@ -1,0 +1,39 @@
+
+:root{--verde:#0d9488;--lima:#84cc16;--fondo:#f8fafc;--texto:#0f172a;--gris:#64748b}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+color:var(--texto);background:var(--fondo);line-height:1.55}
+header{background:linear-gradient(135deg,var(--verde),var(--lima));color:#fff;padding:18px 16px}
+.brand{display:flex;align-items:center;gap:12px;max-width:960px;margin:0 auto}
+.brand img{width:46px;height:46px;border-radius:12px;background:#fff}
+.brand h1{font-size:19px;margin:0}
+.brand h1 a{color:#fff;text-decoration:none}
+.brand p{margin:2px 0 0;font-size:12px;opacity:.92}
+main{max-width:960px;margin:24px auto;padding:0 16px}
+h2{font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(15,23,42,.08);
+display:flex;flex-direction:column;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card .foto{height:170px;background:#fff;display:flex;align-items:center;justify-content:center}
+.card .foto img{max-width:100%;max-height:100%;object-fit:contain;padding:8px}
+.card .cuerpo{padding:12px;display:flex;flex-direction:column;gap:7px;flex:1}
+.badge{display:inline-block;background:#fee2e2;color:#b91c1c;font-weight:700;
+font-size:13px;padding:3px 8px;border-radius:999px;width:fit-content}
+.card h3{font-size:14px;margin:0;line-height:1.35}
+.card h3 a{color:inherit;text-decoration:none}
+.precio{margin-top:auto;font-size:19px;font-weight:800;color:var(--verde)}
+.precio s{font-size:13px;color:var(--gris);font-weight:400;margin-left:6px}
+.btn{display:block;text-align:center;background:var(--verde);color:#fff;text-decoration:none;
+padding:11px 14px;border-radius:10px;font-weight:700;margin-top:8px}
+.btn.sec{background:#0f172a}
+.aviso{background:#fff7ed;border:1px solid #fed7aa;color:#7c2d12;padding:12px 14px;
+border-radius:10px;font-size:14px;margin:18px 0}
+footer{max-width:960px;margin:40px auto;padding:20px 16px;border-top:1px solid #e2e8f0;
+font-size:13px;color:var(--gris)}
+footer a{color:var(--gris);margin-right:12px}
+.foto-grande{max-width:420px;width:100%;display:block;margin:0 auto 16px}
+.datos{background:#fff;border-radius:12px;padding:16px;margin:16px 0}
+.datos table{width:100%;border-collapse:collapse}
+.datos td{padding:7px 0;border-bottom:1px solid #f1f5f9}
+.datos td:last-child{text-align:right;font-weight:700}
