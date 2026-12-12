@@ -63,7 +63,9 @@ jobs:
       - name: Publicar en el canal
         if: github.event_name == 'workflow_dispatch' || github.event.schedule != '30 5 * * *'
         continue-on-error: true
-        run: python publicar_diario.py --n 1
+        run: |
+          git pull --rebase --autostash origin main || true
+          python publicar_diario.py --n 1
 
       - name: Guardar estado y blog
         if: always()
@@ -72,4 +74,8 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add data docs
           git diff --staged --quiet || git commit -m "Actualizar $(date -u +%F_%H:%M)"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && break
+            echo "reintento $i por conflicto de push"
+            sleep 5
+          done
