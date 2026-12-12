@@ -1,63 +1,35 @@
-# ✅ Checklist del proyecto — Chollos y Descuentos Mascotas
+# ✅ Checklist — Chollos y Descuentos Mascotas
 
-_Actualizado: 10/12/2026_
+_Actualizado: 13/12/2026_
 
-## 1. Infraestructura (hecho por mí)
+## Infraestructura
 
-- [x] Bot de Telegram creado (`@chollos_mascotas_bot`)
-- [x] Chat privado configurado para avisos (`chat_id 123993177`)
-- [x] Canal de mascotas creado (`@chollosyofertasmascotas`)
-- [x] Bot añadido como administrador del canal (puede publicar)
-- [x] Rastreador funcionando: Amazon, MediaMarkt, PcComponentes, Tiendanimal, Kiwoko
-- [x] Imágenes en las publicaciones
-- [x] Plantilla con gancho (❌/✅, ahorro, hashtags)
-- [x] Base de datos local (historial de precios, cupones, publicaciones)
-- [x] Cupones automáticos por tienda
-- [x] Publicaciones: **16** en el canal
-- [x] Programación: búsqueda 08:30 + 6 publicaciones/día
-- [x] Generador de enlaces de afiliado (Awin, Tradedoubler, Amazon)
-- [x] Blog estático generado (`python sitio.py`): 29 ofertas de mascotas, páginas
-      individuales, legales, sitemap y logo SVG
-- [x] Blog **publicado en GitHub Pages**:
-      https://miguelshin.github.io/chollosydescuentosmascotas/
-- [x] Subida automática del blog a GitHub (token clásico configurado)
-- [x] Verificado en producción: 38/38 páginas de Amazon con el tag de afiliado
+- [x] Bot de Telegram y chat privado configurados
+- [x] Canal `@chollosyofertasmascotas` con el bot como admin
+- [x] Rastreador: Amazon, MediaMarkt, PcComponentes, Tiendanimal, Kiwoko, AliExpress
+- [x] Verificación de precios antes de publicar/enviar
+- [x] Blog estático en `docs/` publicado con GitHub Pages
+- [x] Subida automática al repo (`push_git.py`)
+- [x] Workflow de GitHub Actions (búsqueda, blog, avisos, 6 publicaciones/día)
+- [x] Detección de promos condicionales (2ª unidad, packs) y descarte de códigos digitales
+- [x] Repo limpio (scripts de prueba en `_archivo/` local)
 
-## 2. Cuentas y programas de afiliación (tu parte)
+## Pendiente
 
-| Red | Estado | Nota |
-|---|---|---|
-| Awin — cuenta | 🟡 Re-solicitada (10/12) | Antes había pocas publicaciones |
-| Awin — ID publisher | ✅ `3182921` | Verificado, el tracking funciona |
-| Awin — programas | ⬜ Pendiente | Solicitar: PcComponentes, Fnac, Leroy Merlin, Medpets |
-| Tradedoubler — cuenta | 🔴 Rechazada | Reaplicar con más contenido |
-| Tradedoubler — ID | ⬜ Pendiente | Necesario para Kiwoko y Tiendanimal |
-| Amazon Asociados | 🟢 Tag `chollosydes08-21` configurado | Falta aprobación de la cuenta para comisionar |
-| Chollometro | ✅ Cuenta creada | Publicar ofertas para sumar recompensas |
+- [ ] **Secreto `CONFIG_YAML`** en GitHub (sin él el workflow falla)
+- [ ] Primera ejecución de Actions y comparar rendimiento con el PC
+- [ ] Solicitar programas en Awin: PcComponentes, Fnac, Leroy Merlin
+- [ ] Tradedoubler: esperar aprobación de Kiwoko y Tiendanimal
+- [ ] Amazon: 3 ventas en 180 días (nunca comprar uno mismo)
+- [ ] Difusión del canal (tráfico)
+- [ ] Dogfy Diet: pedir aprobación de contenido
+- [ ] Opcional: Gmail para borradores por correo
+- [ ] Opcional: canal general
 
-## 3. Canal de Telegram
+## Chollometro
 
-- [x] Canal de mascotas
-- [ ] Foto de perfil
-- [ ] Descripción del canal
-- [ ] Mensaje fijado de bienvenida
-- [ ] Canal general (ofertas no-mascotas)
-- [ ] Difusión para conseguir los primeros suscriptores
-
-## 4. Mejoras pendientes (mi parte)
-
-- [x] Historial de precios → detectar mínimo histórico
-- [ ] Rascar cupones de las páginas de promociones (parcial)
-- [ ] Capa de IA para redactar/puntuar (necesita clave de Gemini)
-- [ ] Publicación en Chollometro (login con navegador)
-- [ ] Publicación en X/Twitter (API de pago)
-
-## 5. Datos que necesito de ti
-
-1. **Email de contacto** para el blog (obligatorio para Amazon)
-2. **Dónde publicar el blog**: GitHub Pages, Netlify... para fijar `BASE_URL`
-3. ID de publisher de **Tradedoubler** (cuando te acepten)
-2. Tag de **Amazon** (cuando te aprueben)
-3. `@usuario` del **canal general** (si lo creas)
-4. Códigos de **cupones** que veas (`python db.py cupon kiwoko CODIGO`)
-5. Clave de **Gemini** (opcional, para la IA)
+- [x] Borradores por Telegram (título, precios, enlace, descripción)
+- [x] Comprobación de duplicados por título + precio + antigüedad
+- [x] Formato cupón para promos de 2ª unidad
+- [ ] Publicar 1-2 al día desde el móvil (manual)
+- [ ] Descartado: automatizar con navegador (bloqueo por IP/sesión)
