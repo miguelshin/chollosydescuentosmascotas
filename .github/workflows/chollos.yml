@@ -55,11 +55,6 @@ jobs:
         continue-on-error: true
         run: python sitio.py
 
-      - name: Avisos a Telegram
-        if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
-        continue-on-error: true
-        run: python notify.py
-
       - name: Borradores de Chollometro
         if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
