@@ -257,6 +257,26 @@ def imagen_og(url, timeout=15):
         return None
 
 
+INGLES = {"the", "and", "with", "for", "dog", "dogs", "cat", "cats", "food",
+          "dry", "wet", "chicken", "beef", "salmon", "grain", "free", "puppy",
+          "kitten", "senior", "adult", "small", "medium", "large", "breed",
+          "pack", "toy", "toys", "bed", "beds", "litter", "bowl", "leash",
+          "collar", "harness", "treats", "chew", "healthy", "natural", "new",
+          "best", "size", "weight", "lbs", "oz", "made", "usa", "flavor"}
+
+
+def es_ingles(titulo):
+    """Heurística: título con muchas palabras inglesas y sin acentos españoles."""
+    t = (titulo or "").lower()
+    if any(c in t for c in "áéíóúñ¿¡"):
+        return False
+    palabras = re.findall(r"[a-z]+", t)
+    if not palabras:
+        return False
+    inglesas = sum(1 for p in palabras if p in INGLES)
+    return inglesas >= 2 or (inglesas / len(palabras)) > 0.25
+
+
 def make_deal(tienda, titulo, url, precio, precio_anterior=None,
               descuento=None, categoria=None, imagen=None):
     titulo = re.sub(r"\s+", " ", titulo or "").strip()
@@ -698,6 +718,8 @@ def main():
                         continue
                     vetadas = filtros.get("palabras_vetadas") or []
                     if any(normaliza(v) in normaliza(d["titulo"]) for v in vetadas):
+                        continue
+                    if filtros.get("solo_espanol", True) and es_ingles(d["titulo"]):
                         continue
                     desc = d.get("descuento")
                     if desc is not None and desc < filtros["descuento_minimo"]:

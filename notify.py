@@ -1,16 +1,15 @@
 # -*- coding: utf-8 -*-
 """
-Avisos por Telegram de las ofertas pendientes.
+Aviso diario por Telegram: UN solo resumen con las mejores ofertas nuevas.
 
 Uso:
-    python notify.py               # envía las pendientes y las marca como avisadas
-    python notify.py --limit 5     # solo las 5 mejores
-    python notify.py --test        # mensaje de prueba para comprobar el bot
+    python notify.py            # resumen con las 8 mejores pendientes
+    python notify.py --limit 5
+    python notify.py --test
 """
 import argparse
 import json
 import sys
-import time
 from pathlib import Path
 
 import requests
@@ -28,141 +27,91 @@ def cargar_config():
     token = (tg.get("bot_token") or "").strip()
     chat = str(tg.get("chat_id") or "").strip()
     if not token or "PEGA_AQUI" in token:
-        sys.exit("❌ Falta el token del bot en config.yaml (telegram.bot_token).\n"
-                 "   Créalo con @BotFather y pégalo ahí.")
+        sys.exit("❌ Falta telegram.bot_token en config.yaml")
     if not chat or "PEGA_AQUI" in chat:
-        sys.exit("❌ Falta tu chat_id en config.yaml (telegram.chat_id).\n"
-                 "   Escríbele 'hola' a tu bot y mira https://api.telegram.org/bot<TOKEN>/getUpdates")
+        sys.exit("❌ Falta telegram.chat_id en config.yaml")
     return token, chat, (cfg.get("afiliados") or {})
 
 
-def enviar(token, chat, texto, preview=False, imagen=None):
-    """Envía un mensaje; si hay imagen, la manda como foto con pie de foto.
-    Nunca lanza excepción: devuelve True/False."""
-    if imagen:
-        try:
-            r = requests.post(
-                API.format(token=token, metodo="sendPhoto"),
-                json={"chat_id": chat, "photo": imagen, "caption": texto,
-                      "parse_mode": "HTML"},
-                timeout=25,
-            )
-            if r.status_code == 200:
-                return True
-            print(f"⚠️ foto rechazada ({r.status_code}), se envía texto")
-        except requests.RequestException as e:
-            print(f"⚠️ foto: {type(e).__name__}, se envía texto")
-
+def enviar(token, chat, texto):
     try:
-        r = requests.post(
-            API.format(token=token, metodo="sendMessage"),
-            json={"chat_id": chat, "text": texto, "parse_mode": "HTML",
-                  "disable_web_page_preview": not preview},
-            timeout=20,
-        )
+        r = requests.post(API.format(token=token, metodo="sendMessage"), timeout=25,
+                          json={"chat_id": chat, "text": texto, "parse_mode": "HTML",
+                                "disable_web_page_preview": True})
+        if r.status_code != 200:
+            print("❌ Telegram:", r.status_code, r.text[:200])
+            return False
+        return True
     except requests.RequestException as e:
-        print(f"❌ texto: {type(e).__name__}")
+        print(f"❌ red: {type(e).__name__}")
         return False
 
-    if r.status_code != 200:
-        print("❌ Telegram:", r.status_code, r.text[:200])
-        return False
-    return True
 
-
-def formatear(d, afiliados=None):
-    """Una oferta -> bloque de texto para Telegram."""
+def linea(d, afiliados):
     import afiliados as af
     titulo = d["titulo"].replace("<", "&lt;").replace(">", "&gt;")
-    if len(titulo) > 110:
-        titulo = titulo[:107] + "..."
-    dto = d.get("descuento")
-    cabecera = f"<b>{dto}% dto</b> · " if dto else ""
-    url = af.con_afiliado(d, afiliados or {})
-    lineas = [
-        f"{cabecera}{titulo}",
-        f"💶 <b>{d['precio']:.2f} €</b>"
-        + (f" <s>{d['precio_anterior']:.2f} €</s>" if d.get("precio_anterior") else "")
-        + f" · {d['tienda'].capitalize()}",
-        f'🔗 <a href="{url}">Ver oferta</a>',
-    ]
-    return "\n".join(lineas)
+    if len(titulo) > 80:
+        titulo = titulo[:77] + "..."
+    url = af.con_afiliado(d, afiliados)
 
+    precio = f"{d['precio']:.2f}".replace(".", ",")
+    if d.get("descuento"):
+        etiqueta = f"<b>-{d['descuento']}%</b>"
+    elif d.get("promo"):
+        etiqueta = f"<b>{d['promo']}</b>"
+    else:
+        etiqueta = ""
 
-def partir(mensajes, limite=3800):
-    """Une bloques en mensajes que no superen el límite de Telegram."""
-    trozos, actual = [], []
-    largo = 0
-    for m in mensajes:
-        if largo + len(m) + 2 > limite and actual:
-            trozos.append("\n\n".join(actual))
-            actual, largo = [], 0
-        actual.append(m)
-        largo += len(m) + 2
-    if actual:
-        trozos.append("\n\n".join(actual))
-    return trozos
+    extra = f" · {d['tienda'].capitalize()}" if d.get("tienda") else ""
+    return (f'{etiqueta} <a href="{url}">{titulo}</a>\n'
+            f"     {precio} €{extra}")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--limit", type=int, default=8)
     ap.add_argument("--test", action="store_true")
-    ap.add_argument("--todas", action="store_true",
-                    help="reenviar también las ya avisadas")
     args = ap.parse_args()
 
     token, chat, afiliados = cargar_config()
 
     if args.test:
-        ok = enviar(token, chat, "✅ <b>Bot conectado</b>\nLos avisos de chollos "
+        ok = enviar(token, chat, "✅ <b>Bot conectado</b>\nLos resúmenes diarios "
                                  "llegarán por aquí.")
         sys.exit(0 if ok else 1)
 
-    pendientes = []
-    if PENDING.exists():
-        pendientes = json.loads(PENDING.read_text(encoding="utf-8"))
+    if not PENDING.exists():
+        print("sin ofertas")
+        return
 
-    if not args.todas:
-        pendientes = [d for d in pendientes if not d.get("avisada")]
+    pendientes = json.loads(PENDING.read_text(encoding="utf-8"))
+    nuevas = [d for d in pendientes
+              if not d.get("avisada") and d.get("estado") != "caducada"]
+    nuevas.sort(key=lambda d: (-(d.get("descuento") or 0), d.get("precio") or 0))
+    seleccion = nuevas[:args.limit]
 
-    # mejores primero: descuento, luego precio bajo
-    pendientes.sort(key=lambda d: (-(d.get("descuento") or 0), d.get("precio") or 0))
-    if args.limit:
-        pendientes = pendientes[:args.limit]
-
-    if not pendientes:
+    if not seleccion:
         print("No hay ofertas nuevas que avisar.")
         return
 
-    por_categoria = {}
+    cabecera = f"🛒 <b>{len(seleccion)} ofertas nuevas para mascotas</b>\n"
+    bloques = [linea(d, afiliados) for d in seleccion]
+    texto = cabecera + "\n\n" + "\n\n".join(bloques)
+    texto += ("\n\n👉 Más en el canal: @chollosyofertasmascotas")
+
+    if len(texto) > 3900:
+        texto = texto[:3900] + "…"
+
+    if not enviar(token, chat, texto):
+        return
+
+    ids = {d["id"] for d in seleccion}
     for d in pendientes:
-        por_categoria.setdefault(d.get("categoria") or "otros", []).append(d)
-
-    enviadas = []
-    for cat, lista in por_categoria.items():
-        enviar(token, chat,
-               f"🔥 <b>{len(lista)} chollo(s) de {cat}</b>", preview=True)
-        for d in lista:
-            try:
-                ok = enviar(token, chat, formatear(d, afiliados), imagen=d.get("imagen"))
-            except Exception as e:
-                print(f"⚠️ fallo con una oferta: {type(e).__name__}")
-                ok = False
-            if ok:
-                enviadas.append(d["id"])
-            time.sleep(0.6)  # cortesía con el límite de Telegram
-        print(f"✅ {cat}: {len(lista)} ofertas avisadas")
-
-    # marcar como avisadas
-    if PENDING.exists() and enviadas:
-        ids = set(enviadas)
-        todos = json.loads(PENDING.read_text(encoding="utf-8"))
-        for d in todos:
-            if d["id"] in ids:
-                d["avisada"] = True
-        PENDING.write_text(json.dumps(todos, ensure_ascii=False, indent=1),
-                           encoding="utf-8")
+        if d["id"] in ids:
+            d["avisada"] = True
+    PENDING.write_text(json.dumps(pendientes, ensure_ascii=False, indent=1),
+                       encoding="utf-8")
+    print(f"✅ resumen enviado con {len(seleccion)} ofertas")
 
 
 if __name__ == "__main__":
