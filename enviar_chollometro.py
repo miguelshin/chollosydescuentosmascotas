@@ -116,11 +116,15 @@ def main():
             f"DESCRIPCIÓN:\n{chollometro.descripcion(d)}\n\n"
             "DISPONIBILIDAD: Online · Toda España"
         )
-        r = requests.post(API.format(token=token), timeout=30, json={
-            "chat_id": chat,
-            "text": texto,
-            "disable_web_page_preview": True,
-        })
+        try:
+            r = requests.post(API.format(token=token), timeout=25, json={
+                "chat_id": chat,
+                "text": texto,
+                "disable_web_page_preview": True,
+            })
+        except requests.RequestException as e:
+            print(f"⚠️ {type(e).__name__} al enviar; sigo con la siguiente")
+            continue
         if r.status_code == 200:
             d["chollometro"] = True
             enviadas.append(d["id"])

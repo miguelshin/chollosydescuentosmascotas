@@ -37,34 +37,35 @@ def cargar_config():
 
 
 def enviar(token, chat, texto, preview=False, imagen=None):
-    """Envía un mensaje; si hay imagen, la manda como foto con pie de foto."""
+    """Envía un mensaje; si hay imagen, la manda como foto con pie de foto.
+    Nunca lanza excepción: devuelve True/False."""
     if imagen:
+        try:
+            r = requests.post(
+                API.format(token=token, metodo="sendPhoto"),
+                json={"chat_id": chat, "photo": imagen, "caption": texto,
+                      "parse_mode": "HTML"},
+                timeout=25,
+            )
+            if r.status_code == 200:
+                return True
+            print(f"⚠️ foto rechazada ({r.status_code}), se envía texto")
+        except requests.RequestException as e:
+            print(f"⚠️ foto: {type(e).__name__}, se envía texto")
+
+    try:
         r = requests.post(
-            API.format(token=token, metodo="sendPhoto"),
-            json={
-                "chat_id": chat,
-                "photo": imagen,
-                "caption": texto,
-                "parse_mode": "HTML",
-            },
-            timeout=30,
+            API.format(token=token, metodo="sendMessage"),
+            json={"chat_id": chat, "text": texto, "parse_mode": "HTML",
+                  "disable_web_page_preview": not preview},
+            timeout=20,
         )
-        if r.status_code == 200:
-            return True
-        # si Telegram no puede descargar la imagen, cae al mensaje de texto
-        print(f"⚠️ no se pudo enviar la foto ({r.status_code}), se envía solo texto")
-    r = requests.post(
-        API.format(token=token, metodo="sendMessage"),
-        json={
-            "chat_id": chat,
-            "text": texto,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": not preview,
-        },
-        timeout=20,
-    )
+    except requests.RequestException as e:
+        print(f"❌ texto: {type(e).__name__}")
+        return False
+
     if r.status_code != 200:
-        print("❌ Telegram:", r.status_code, r.text[:300])
+        print("❌ Telegram:", r.status_code, r.text[:200])
         return False
     return True
 
@@ -143,7 +144,11 @@ def main():
         enviar(token, chat,
                f"🔥 <b>{len(lista)} chollo(s) de {cat}</b>", preview=True)
         for d in lista:
-            ok = enviar(token, chat, formatear(d), imagen=d.get("imagen"))
+            try:
+                ok = enviar(token, chat, formatear(d, afiliados), imagen=d.get("imagen"))
+            except Exception as e:
+                print(f"⚠️ fallo con una oferta: {type(e).__name__}")
+                ok = False
             if ok:
                 enviadas.append(d["id"])
             time.sleep(0.6)  # cortesía con el límite de Telegram
