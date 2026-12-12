@@ -142,6 +142,45 @@ with sync_playwright() as p:
                     textos: [...document.querySelectorAll('label,h1,h2,h3,legend')]
                         .map(e=>e.textContent.trim()).filter(Boolean).slice(0,30)
                 })""")
+            elif accion == "comparar_chollo":
+                from urllib.parse import quote_plus
+                q = orden["q"]
+                precio_obj = float(orden.get("precio") or 0)
+                page.goto(f"https://www.chollometro.com/search?q={quote_plus(q)}",
+                          wait_until="domcontentloaded")
+                page.wait_for_timeout(2500)
+                filas = page.evaluate("""() => [...document.querySelectorAll(
+                    'a[href*="/ofertas/"]')].map(a => ({
+                        t: (a.textContent || '').trim(),
+                        h: a.getAttribute('href')
+                    })).filter(o => o.t.length > 10)""")
+
+                palabras = [w for w in q.lower().split() if len(w) > 3][:3]
+                candidatos = [f for f in filas
+                              if all(p in f["t"].lower() for p in palabras)]
+                if not candidatos:
+                    data = {"existe": False}
+                else:
+                    url = "https://www.chollometro.com" + candidatos[0]["h"]
+                    page.goto(url, wait_until="domcontentloaded")
+                    page.wait_for_timeout(2500)
+                    importes = page.evaluate("""() => {
+                        const t = document.body.innerText;
+                        return (t.match(/\\d{1,3}[.,]\\d{2}\\s*€/g) || []).slice(0, 6);
+                    }""")
+                    precios = []
+                    for imp in importes:
+                        try:
+                            precios.append(float(imp.replace("€", "").replace(".", "")
+                                                 .replace(",", ".").strip()))
+                        except Exception:
+                            pass
+                    precio_existente = min(precios) if precios else None
+                    mas_barato = bool(precio_existente and precio_obj
+                                      and precio_obj <= precio_existente * 0.92)
+                    data = {"existe": True, "titulo": candidatos[0]["t"][:90],
+                            "precio": precio_existente, "mas_barato": mas_barato,
+                            "url": url}
             elif accion == "buscar_chollo":
                 from urllib.parse import quote_plus
                 url = f"https://www.chollometro.com/search?q={quote_plus(orden['q'])}"

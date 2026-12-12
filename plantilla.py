@@ -180,6 +180,14 @@ def texto_publicacion(d, afiliados=None, seccion=None):
 
     if d.get("promo"):
         lineas.append(f"🎁 <b>Promo:</b> {esc(d['promo'])}")
+        try:
+            import chollometro
+            ahora, antes, _ = chollometro.precio_par(d)
+            if ahora and antes:
+                lineas.append(f"🧮 <b>2 unidades: {f'{ahora:.2f}'.replace('.', ',')} €</b>"
+                              f"  <i>(antes {f'{antes:.2f}'.replace('.', ',')} €)</i>")
+        except Exception:
+            pass
 
     if d.get("minimo_historico") and d.get("precio_minimo"):
         lineas.append(f"📉 <b>Mínimo histórico</b> (visto a {d['precio_minimo']:.2f} €)")

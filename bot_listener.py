@@ -75,7 +75,8 @@ def verificar_y_publicar(token, chat, oferta_id):
         pct = 50
         m = re.search(r"(\d{1,2})\s*%", d["promo"])
         if m:
-            pct = int(m.group(1))
+            # el descuento efectivo comprando 2 es la mitad del % de la 2ª unidad
+            pct = max(1, int(m.group(1)) // 2)
         cand = {
             "url": chollometro.url_limpia(d["url"]),
             "titulo": f"{d['promo'].capitalize()} en {detalles_nombre(d)} ({d['tienda'].capitalize()})",

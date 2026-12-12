@@ -58,21 +58,33 @@ def main():
             and not d.get("chollometro")
             and not d.get("publicada")
             and d.get("estado") != "caducada"
-            and (d.get("promo") or (d.get("descuento") and d.get("precio_anterior")))]
+            and 8 <= (d.get("precio") or 0) <= 200
+            and ((d.get("descuento") or 0) >= 25
+                 or any(x in (d.get("promo") or "").lower()
+                        for x in ("50%", "40%", "30%", "2ª unidad", "regalo")))]
     # promos primero (cupones), luego ofertas con precio real
     cand.sort(key=lambda d: (0 if d.get("promo") else 1,
                              -(d.get("descuento") or 0)))
 
-    for d in cand[:5]:
-        # comprobar duplicado en Chollometro
-        r = puente.enviar("buscar_chollo", q=" ".join(d["titulo"].split()[:4]))
-        titulos = [x.get("t", "") for x in (r.get("data") or [])] if r.get("ok") else []
-        palabras = [w for w in d["titulo"].lower().split() if len(w) > 3][:2]
-        if any(all(p in t.lower() for p in palabras) for t in titulos):
-            print(f"ya existe: {d['titulo'][:50]}")
+    for d in cand[:8]:
+        # comparar con lo que ya hay en Chollometro
+        r = puente.enviar("comparar_chollo",
+                          q=" ".join(d["titulo"].split()[:4]),
+                          precio=float(d["precio"]))
+        info = r.get("data") or {}
+        if not r.get("ok"):
+            print("error consultando Chollometro, se omite")
             continue
 
-        # tipo: cupón si es promo, oferta si hay precio anterior
+        if info.get("existe") and not info.get("mas_barato"):
+            print(f"ya existe y no somos más baratos: {d['titulo'][:45]}")
+            continue
+
+        nota = ""
+        if info.get("existe") and info.get("mas_barato"):
+            nota = (f"\n💡 Ya existe una oferta a {info.get('precio')} €; "
+                    f"la nuestra es más barata.")
+
         tipo = "cupon" if d.get("promo") else "oferta"
         guardar = {"id": d["id"], "tipo": tipo, "titulo": d["titulo"],
                    "precio": d["precio"], "precio_anterior": d.get("precio_anterior"),
@@ -80,7 +92,7 @@ def main():
         PROPUESTA.write_text(json.dumps(guardar, ensure_ascii=False, indent=1),
                              encoding="utf-8")
 
-        texto = ("¿Publicamos esta en Chollometro?\n\n" + texto_oferta(d)
+        texto = ("¿Publicamos esta en Chollometro?\n\n" + texto_oferta(d) + nota
                  + "\n\nAl pulsar Publicar comprobaré precio y duplicado otra vez.")
         kb = {"inline_keyboard": [[
             {"text": "✅ Publicar", "callback_data": f"pub:{d['id']}"},

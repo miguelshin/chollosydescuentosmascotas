@@ -110,6 +110,24 @@ CONSEJOS = {
                     "informática es fácil confundir versiones parecidas."),
 }
 
+def precio_par(d):
+    """Si la promo es 'X% en la 2ª unidad', devuelve (total_ahora, total_antes, pct_par)."""
+    import re
+    promo = (d.get("promo") or "").lower()
+    m = re.search(r"(\d{1,2})\s*%\s*en la 2", promo)
+    if not m:
+        return None, None, None
+    pct = int(m.group(1))
+    p = d.get("precio") or 0
+    if not p:
+        return None, None, None
+    c = int(round(p * 100))
+    ahora = (c + int(c * (1 - pct / 100) + 0.5)) / 100
+    antes = round(p * 2, 2)
+    pct_par = round((1 - ahora / antes) * 100) if antes else None
+    return ahora, antes, pct_par
+
+
 def descripcion(d):
     import detalles
     tienda = TIENDAS.get(d["tienda"], d["tienda"].capitalize())
@@ -150,6 +168,10 @@ def descripcion(d):
     partes.append(f"Vendido en {tienda}.")
     if d.get("promo"):
         partes.append(f"Promoción aplicable: {d['promo']}.")
+        ahora, antes, pct_par = precio_par(d)
+        if ahora and antes:
+            partes.append(f"Comprando dos unidades se queda en {eur(ahora)} € "
+                          f"frente a {eur(antes)} € ({pct_par}% de ahorro real).")
     if d.get("cupon"):
         partes.append(f"Cupón: {d['cupon']}.")
     if d.get("minimo_historico") and d.get("precio_minimo"):
