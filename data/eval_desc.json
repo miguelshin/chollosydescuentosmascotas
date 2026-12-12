@@ -1,0 +1,1 @@
+{"script": "JSON.stringify({texto:(document.querySelector('.tiptap')||{}).innerText||null})"}

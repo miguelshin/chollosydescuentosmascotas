@@ -1,0 +1,1 @@
+{"script": "(() => { const h=[...document.querySelectorAll('h2,h3,div')].find(e=>e.textContent.trim()==='Información esencial'); if(!h) return 'no encontrado'; let c=h; for(let i=0;i<6 && c;i++){ c=c.parentElement; if(c && c.querySelector('button')) break; } const b=c && c.querySelector('button'); if(b){ b.click(); return 'click en Editar'; } return 'sin boton'; })()"}

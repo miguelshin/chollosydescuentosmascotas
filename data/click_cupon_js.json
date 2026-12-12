@@ -1,0 +1,1 @@
+{"script": "(() => { const b=[...document.querySelectorAll('button')].filter(e=>e.textContent.trim().toLowerCase().includes('compartir cup')); if(!b.length) return 'no encontrado: '+[...document.querySelectorAll('button')].map(e=>e.textContent.trim()).filter(Boolean).slice(-5).join(' | '); b[b.length-1].click(); return 'pulsado: '+b[b.length-1].textContent.trim(); })()"}

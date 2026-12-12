@@ -1,0 +1,1 @@
+{"script": "(() => { const b=[...document.querySelectorAll('button')].filter(e=>e.textContent.trim().toLowerCase().includes('compartir c')); if(!b.length) return 'no'; b[b.length-1].click(); return 'pulsado: '+b[b.length-1].textContent.trim(); })()"}

@@ -1,0 +1,1 @@
+{"script": "(() => { const a=[...document.querySelectorAll('a[href*=\"/ofertas/\"]')].slice(0,4); return JSON.stringify(a.map(x=>{let c=x; for(let i=0;i<4&&c;i++){c=c.parentElement; if(c && c.textContent.trim().length>60) break;} return (c?c.textContent:'').replace(/\\s+/g,' ').slice(0,160);})); })()"}

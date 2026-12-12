@@ -1,0 +1,1 @@
+{"script": "(() => { const c=[...document.querySelectorAll('*')].filter(e=>e.children.length===0 && e.textContent.trim()==='Online'); return JSON.stringify(c.map(e=>({tag:e.tagName, cls:(e.className||'').toString(), html:e.parentElement.outerHTML.slice(0,300)}))); })()"}

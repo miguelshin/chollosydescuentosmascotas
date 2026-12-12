@@ -1,0 +1,177 @@
+# -*- coding: utf-8 -*-
+"""
+Escucha los botones del mensaje de propuesta y publica en Chollometro.
+
+- ✅ Publicar  -> re-verifica precio y duplicado, y publica (cupón u oferta)
+- ⏭ Otra      -> propone la siguiente
+- ❌ Descartar -> marca la oferta como descartada
+
+Uso: python bot_listener.py   (dejar en segundo plano)
+"""
+import json
+import re
+import time
+from pathlib import Path
+
+import requests
+import yaml
+
+import chollometro
+import finder
+import proponer
+import puente
+
+BASE = Path(__file__).parent
+PENDING = BASE / "data" / "pending.json"
+PROPUESTA = BASE / "data" / "propuesta.json"
+OFFSET = BASE / "data" / "tg_offset.json"
+
+
+def cfg():
+    c = yaml.safe_load((BASE / "config.yaml").read_text(encoding="utf-8"))
+    tg = c["telegram"]
+    return tg["bot_token"].strip(), str(tg["chat_id"]).strip()
+
+
+def api(token, metodo, **datos):
+    return requests.post(f"https://api.telegram.org/bot{token}/{metodo}",
+                         json=datos, timeout=30)
+
+
+def cargar_ofertas():
+    return json.loads(PENDING.read_text(encoding="utf-8"))
+
+
+def guardar_ofertas(ofertas):
+    PENDING.write_text(json.dumps(ofertas, ensure_ascii=False, indent=1),
+                       encoding="utf-8")
+
+
+def verificar_y_publicar(token, chat, oferta_id):
+    ofertas = cargar_ofertas()
+    d = next((o for o in ofertas if o["id"] == oferta_id), None)
+    if not d:
+        api(token, "sendMessage", chat_id=chat, text="No encuentro esa oferta.")
+        return
+
+    # 1) sigue existiendo la página
+    precio, _ = finder.precio_actual(d["url"])
+    if not precio:
+        api(token, "sendMessage", chat_id=chat,
+            text="⚠️ No he podido comprobar el precio. No publico.")
+        return
+
+    # 2) duplicado
+    r = puente.enviar("buscar_chollo", q=" ".join(d["titulo"].split()[:4]))
+    titulos = [x.get("t", "") for x in (r.get("data") or [])] if r.get("ok") else []
+    palabras = [w for w in d["titulo"].lower().split() if len(w) > 3][:2]
+    if any(all(p in t.lower() for p in palabras) for t in titulos):
+        api(token, "sendMessage", chat_id=chat,
+            text="⛔ Ya está publicada en Chollometro. No la subo.")
+        return
+
+    # 3) publicar
+    if d.get("promo"):
+        pct = 50
+        m = re.search(r"(\d{1,2})\s*%", d["promo"])
+        if m:
+            pct = int(m.group(1))
+        cand = {
+            "url": chollometro.url_limpia(d["url"]),
+            "titulo": f"{d['promo'].capitalize()} en {detalles_nombre(d)} ({d['tienda'].capitalize()})",
+            "pct": pct,
+            "descripcion": descripcion_cupon(d),
+        }
+        res = puente.enviar("flujo_cupon", candidato=cand, publicar=True)
+    else:
+        cand = {
+            "url": chollometro.url_limpia(d["url"]),
+            "titulo": f"{d['titulo'][:95]} por {chollometro.eur(d['precio'])} €",
+            "actual": chollometro.eur(d["precio"]),
+            "habitual": chollometro.eur(d.get("precio_anterior") or ""),
+            "descripcion": chollometro.descripcion(d),
+        }
+        res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True)
+
+    ok = res.get("ok")
+    if ok:
+        d["chollometro"] = True
+        guardar_ofertas(ofertas)
+        api(token, "sendMessage", chat_id=chat,
+            text=f"✅ Publicada en Chollometro y enviada a moderación:\n{d['titulo'][:80]}")
+    else:
+        api(token, "sendMessage", chat_id=chat,
+            text=f"❌ Fallo al publicar: {res.get('error')}")
+
+
+def detalles_nombre(d):
+    try:
+        import detalles
+        info = detalles.analizar(d["titulo"])
+        if info.get("marca"):
+            return info["marca"]
+    except Exception:
+        pass
+    return d["titulo"][:30]
+
+
+def descripcion_cupon(d):
+    marca = detalles_nombre(d)
+    return (
+        f"Promoción vigente en {d['tienda'].capitalize()}: {d['promo']} en {marca}.\n\n"
+        "• Cómo aprovecharlo: añade dos unidades (o combina referencias de la marca) "
+        "y la segunda se queda con el descuento.\n"
+        "• Dónde se nota más: en los formatos grandes, donde el ahorro por unidad es "
+        "mayor.\n"
+        "• Consejo: comprueba que el descuento aparece en el carrito antes de pagar.\n\n"
+        "Precio y promoción comprobados al publicar; pueden cambiar."
+    )
+
+
+def main():
+    token, chat = cfg()
+    offset = 0
+    if OFFSET.exists():
+        try:
+            offset = json.loads(OFFSET.read_text(encoding="utf-8")).get("offset", 0)
+        except Exception:
+            pass
+
+    print("escuchando botones...")
+    while True:
+        try:
+            r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates",
+                             params={"offset": offset, "timeout": 30}, timeout=45)
+            datos = r.json()
+        except Exception:
+            time.sleep(5)
+            continue
+
+        for upd in datos.get("result", []):
+            offset = upd["update_id"] + 1
+            OFFSET.write_text(json.dumps({"offset": offset}), encoding="utf-8")
+
+            cq = upd.get("callback_query")
+            if not cq:
+                continue
+            data = cq.get("data", "")
+            api(token, "answerCallbackQuery", callback_query_id=cq["id"])
+
+            if data.startswith("pub:"):
+                api(token, "sendMessage", chat_id=chat,
+                    text="Comprobando precio y duplicados...")
+                verificar_y_publicar(token, chat, data.split(":", 1)[1])
+            elif data == "otra":
+                proponer.main()
+            elif data.startswith("skip:"):
+                oid = data.split(":", 1)[1]
+                ofertas = cargar_ofertas()
+                for o in ofertas:
+                    if o["id"] == oid:
+                        o["estado"] = "descartada"
+                guardar_ofertas(ofertas)
+                api(token, "sendMessage", chat_id=chat, text="Descartada.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1 @@
+{"script": "(() => { const cand=[...document.querySelectorAll('button,label,span,div')].filter(e=>e.textContent.trim()==='Online'); if(!cand.length) return 'no encontrado'; const el=cand[cand.length-1]; el.click(); const inp=el.querySelector('input'); if(inp) inp.click(); return 'click en Online ('+cand.length+' candidatos)'; })()"}

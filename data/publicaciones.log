@@ -1,0 +1,39 @@
+OK kiwoko | 50% | True Origins Pure Adult Pollo No Grain pienso para perros
+OK kiwoko | 50% | True Origins Pure No Grain Salmón Pienso para perros
+OK kiwoko | 50% | True Origins Wild Adult Redlands Ternera pienso para perros
+OK amazon | 45% | Stuzzy Paté Kitten con Pollo 100g
+OK amazon | 41% | FEELNEEDY Fuente para Gatos Acero Inoxidable con Sensor de Movimiento-
+OK amazon | 40% | Arena Aglomerante Mix para Muchos Gatos Catit Go Natural
+OK amazon | 40% | Catit Go Natural! Arena Guisantes, Aroma Vainilla 5.6 kg
+OK amazon | 38% | Gourmet Revelations Mousse con Salsa Atún comida húmeda gato 24x57 g
+OK amazon | 38% | Arquivet, Arena Gato Silica Crystal 17,8 L
+OK amazon | 35% | Arena para Gatos Aglomerante de Cascara de Guisante Go Natural, Sin Ar
+OK amazon | 35% | Feandrea Cama para Perros, Cojín Central Extraíble y Lavable, 50cm
+OK amazon | 35% | FEELNEEDY 3.2L Fuente para Gatos sin Cable con 6 Filtros, 4000mAh Bate
+OK amazon | 34% | Purina ONE comida húmeda gato Adulto Esterilizado Salmón 48x85 g
+OK amazon | 34% | FEELNEEDY Fuente para Gatos Sin Cable con Sensor 3.5L, 6 Filtros, INOX
+OK amazon | 33% | Applaws Complete Natural Sin cereales Pescado del Océano con Salmón Al
+✅ amazon -59% FURminator deShedding, Tool para perros grandes de pelo
+Traceback (most recent call last):
+  File "C:\Users\Miguel\Documents\chollosydescuentosmascotas\chollos\publicar_diario.py", line 104, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Miguel\Documents\chollosydescuentosmascotas\chollos\publicar_diario.py", line 92, in main
+    log(f"OK {d['tienda']} | {d.get('descuento')}% | {d['titulo'][:70]}")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Miguel\Documents\chollosydescuentosmascotas\chollos\publicar_diario.py", line 25, in log
+    with open(LOG, "a", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Miguel\\Documents\\chollosydescuentosmascotas\\chollos\\data\\publicaciones.log'
+✅ amazon -59% FURminator deShedding, Tool para perros grandes de pelo
+Traceback (most recent call last):
+  File "C:\Users\Miguel\Documents\chollosydescuentosmascotas\chollos\publicar_diario.py", line 124, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Miguel\Documents\chollosydescuentosmascotas\chollos\publicar_diario.py", line 112, in main
+    log(f"OK {d['tienda']} | {d.get('descuento')}% | {d['titulo'][:70]}")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Miguel\Documents\chollosydescuentosmascotas\chollos\publicar_diario.py", line 25, in log
+    with open(LOG, "a", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Miguel\\Documents\\chollosydescuentosmascotas\\chollos\\data\\publicaciones.log'

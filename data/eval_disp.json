@@ -1,0 +1,1 @@
+{"script": "(() => { const t=document.body.innerText; const i=t.indexOf('Disponibilidad'); const sec=t.slice(i, i+200); const radios=[...document.querySelectorAll('input[type=radio],input[type=checkbox]')].map(r=>({id:r.id,name:r.name,val:r.value,checked:r.checked})); return JSON.stringify({texto:sec, radios}); })()"}

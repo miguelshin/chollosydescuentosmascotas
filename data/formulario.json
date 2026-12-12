@@ -1,0 +1,78 @@
+{
+ "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1375059391%3A1797071850879945&client_id=464471531891-k9ib2s4sus1ujjnq8qvcipg2j324i89v.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fwww.chollometro.com%2Fuser%2Fsocial%2Fprovider%2Fgoogle%2Foauth2callback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=biVLsbotZp7LMmQtNIlcelTqiDc5mC6UjpjCbIsn.VltEEqA46cSHgp7RUTnZohaajV2neR4pLLjlxogi&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOlnLTllpH9jEVOWLCo7T4X8bU0n9YH54Z5iww_cfUSxyFL2qw6-H8lMWNGafhccHsfZn8CqENOq5nMgmvcDH3gL3ekJv1A4RwPl7TSUcETnBA9_mu2_pHZaIYyaRSsCBrKGSGzmy90xMxoagWNhlUiGVQZ1nsBc8iMYqA0MPKNiTTVPUnkGas61Nd3-03gLA1dCh38g5edK315i97j6IdXY154wdvLYEck7vt31I3I8p6zcYjYziwK6VyOS31fYUPFp4gonoolcQnAQZQJcdqdGp6boTzxT6K9bewpCFgQLNyKlcva7GIBEgZ7FIFSkhmv7OFtYrEBekaKDXyWvQKC9D08iEL8-G4iY-B9x8C5NZxQbQOB-Q_uedd6w65E-i4oGIJv_D_ucxkqgIrhTeqThM2k-l6RKglNUJy1URTKhvtGuLgsMYVio2pTuvOSQyXLJ5fZAepu2MPk6Vgpe05mJiV21hVUhL95Qbc5K8_7Iq7LnaY%26flowName%3DGeneralOAuthFlow%26as%3DS-1375059391%253A1797071850879945%26client_id%3D464471531891-k9ib2s4sus1ujjnq8qvcipg2j324i89v.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fwww.chollometro.com&rart=ANgoxccKplug-_752URx90XsbCOeRY6g_xUHqNMFzPjtkk9-e285CVjx0qSapsIQ7_lqxLmq6uOZyGyCK40TNzXkkWUxw5tpuP80-MQpFhcpbqiawMk1z30",
+ "campos": [
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "identifier",
+   "placeholder": null,
+   "id": "identifierId",
+   "aria": "Correo electrónico o teléfono"
+  },
+  {
+   "tag": "INPUT",
+   "type": "password",
+   "name": "hiddenPassword",
+   "placeholder": null,
+   "id": null,
+   "aria": null
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "name": "ca",
+   "placeholder": null,
+   "id": "ca",
+   "aria": "Escribe el texto que escuches o veas"
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "name": "ct",
+   "placeholder": null,
+   "id": "ct",
+   "aria": null
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "name": "usi",
+   "placeholder": null,
+   "id": null,
+   "aria": null
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "name": "domain",
+   "placeholder": null,
+   "id": null,
+   "aria": null
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "name": "region",
+   "placeholder": null,
+   "id": null,
+   "aria": null
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "name": "",
+   "placeholder": null,
+   "id": "fidoUserHandle",
+   "aria": null
+  }
+ ],
+ "botones": [
+  "Chollometro",
+  "¿Has olvidado tu correo electrónico?",
+  "Siguiente",
+  "Crear cuenta"
+ ],
+ "textos": [
+  "Inicia sesión"
+ ]
+}

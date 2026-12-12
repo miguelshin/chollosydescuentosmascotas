@@ -1,0 +1,64 @@
+name: Chollos mascotas
+
+on:
+  schedule:
+    # GitHub usa UTC (España: +2h verano, +1h invierno)
+    - cron: "30 5 * * *"    # ~07:30 España: buscar, verificar, blog, avisos, borradores
+    - cron: "0 7 * * *"     # ~09:00 publicar en el canal
+    - cron: "0 9 * * *"     # ~11:00
+    - cron: "0 11 * * *"    # ~13:00
+    - cron: "0 14 * * *"    # ~16:00
+    - cron: "0 17 * * *"    # ~19:00
+    - cron: "0 19 * * *"    # ~21:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chollos
+  cancel-in-progress: false
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dependencias
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Configuración
+        run: echo "$CONFIG_YAML" > config.yaml
+        env:
+          CONFIG_YAML: ${{ secrets.CONFIG_YAML }}
+
+      - name: Ciclo diario
+        if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
+        run: |
+          python finder.py
+          python verificar_ofertas.py --n 25
+          python sitio.py
+          python notify.py
+          python enviar_chollometro.py --n 3 --verificar
+
+      - name: Publicar en el canal
+        if: github.event.schedule != '30 5 * * *' && github.event_name == 'schedule'
+        run: python publicar_diario.py --n 1
+
+      - name: Guardar estado y blog
+        run: |
+          git config user.name "chollos-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data docs
+          git diff --staged --quiet || git commit -m "Actualizar $(date -u +%F_%H:%M)"
+          git push

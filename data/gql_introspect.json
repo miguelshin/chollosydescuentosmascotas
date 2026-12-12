@@ -1,0 +1,1 @@
+{"script": "(async () => { const r = await fetch('/graphql', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({query:'{ __schema { mutationType { fields { name } } } }'})}); const t = await r.text(); return t.slice(0,1200); })()"}

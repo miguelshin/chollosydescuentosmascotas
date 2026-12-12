@@ -1,0 +1,1 @@
+{"script": "JSON.stringify(performance.getEntriesByType('resource').map(e=>e.name).filter(n=>/api|graphql|search|json/i.test(n)).slice(0,25))"}

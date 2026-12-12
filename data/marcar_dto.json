@@ -1,0 +1,1 @@
+{"script": "(() => { const l=[...document.querySelectorAll('label')].find(e=>e.textContent.includes('Descuento (%)')); if(!l) return 'no label'; l.click(); const i=l.querySelector('input'); if(i) i.click(); return 'marcado'; })()"}
