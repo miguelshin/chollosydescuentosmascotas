@@ -49,6 +49,15 @@ def main():
         for d in ofertas:
             d.pop("chollometro", None)
 
+    import unicodedata
+
+    def firma(t):
+        s = unicodedata.normalize("NFD", (t or "").lower())
+        s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+        return " ".join(w for w in s.split() if len(w) > 2)[:45]
+
+    ya_enviadas = {firma(d["titulo"]) for d in ofertas if d.get("chollometro")}
+
     cand = [d for d in ofertas
             if d.get("categoria") == "mascotas"
             and not d.get("chollometro")
@@ -69,9 +78,9 @@ def main():
     cand.sort(key=lambda d: (-puntuacion(d), d.get("precio") or 0))
 
     # sin duplicados del mismo producto
-    vistos, unicos = set(), []
+    vistos, unicos = set(ya_enviadas), []
     for d in cand:
-        clave = limpia_titulo(d["titulo"])
+        clave = firma(d["titulo"])
         if clave in vistos:
             continue
         vistos.add(clave)

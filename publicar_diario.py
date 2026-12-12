@@ -56,6 +56,26 @@ def main():
                   and not d.get("publicada")
                   and d.get("tienda") not in solo_web
                   and d.get("estado") in ("aprobada", "pendiente")]
+
+    # evitar repetir el mismo producto aunque tenga otro id/URL
+    from detalles import analizar
+    import unicodedata
+
+    def firma(t):
+        s = unicodedata.normalize("NFD", (t or "").lower())
+        s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+        return " ".join(w for w in s.split() if len(w) > 2)[:45]
+
+    publicadas = {firma(d["titulo"]) for d in ofertas if d.get("publicada")}
+    vistas = set(publicadas)
+    filtradas = []
+    for d in candidatas:
+        f = firma(d["titulo"])
+        if f in vistas:
+            continue
+        vistas.add(f)
+        filtradas.append(d)
+    candidatas = filtradas
     if not candidatas:
         log(f"no quedan ofertas de {args.categoria}")
         print(f"Sin ofertas de {args.categoria} para publicar.")

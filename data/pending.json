@@ -484,9 +484,10 @@
   "descuento": 52,
   "categoria": "general",
   "fecha": "2026-12-09T21:44:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "palabra_clave": "auriculares inalámbricos",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "e1082e9040e4",
@@ -526,9 +527,10 @@
   "descuento": 58,
   "categoria": "general",
   "fecha": "2026-12-09T21:44:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "palabra_clave": "auriculares inalámbricos",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "62fc294463ca",
@@ -568,9 +570,10 @@
   "descuento": 57,
   "categoria": "general",
   "fecha": "2026-12-09T21:44:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "palabra_clave": "auriculares inalámbricos",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "bf6d571ba0bb",
@@ -610,9 +613,10 @@
   "descuento": 49,
   "categoria": "general",
   "fecha": "2026-12-09T21:44:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "palabra_clave": "auriculares inalámbricos",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "76e047469f24",
@@ -1227,9 +1231,10 @@
   "descuento": 43,
   "categoria": "general",
   "fecha": "2026-12-09T21:44:34",
-  "estado": "pendiente",
+  "estado": "descartada",
   "palabra_clave": "auriculares inalámbricos",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "22f071990500",
@@ -1284,12 +1289,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71QxGkXZspL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:50:15",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "pienso",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "0996d820c6b4",
@@ -1302,12 +1308,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71SY2bHNYLL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:50:37",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "comida humeda gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "afb7cfebdc37",
@@ -1320,12 +1327,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71uE8d3m-QL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:50:37",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "comida humeda gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "2dac671b7fd6",
@@ -1465,12 +1473,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61XYtBO2pyL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:51:25",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "fuente agua gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f57e1edc100d",
@@ -1520,13 +1529,16 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61Fn61TT01L._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:51:29",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "palabra_clave": "cepillo perro",
   "precio_minimo": null,
   "minimo_historico": false,
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "publicada": true,
+  "mensaje_id": 22,
+  "fecha_publicada": "2026-12-12T18:28:02"
  },
  {
   "id": "b6af7834cb02",
@@ -1539,12 +1551,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71kQsb33u7L._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:51:29",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "cepillo perro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "902120d45815",
@@ -1557,12 +1570,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61QcQFOuIsL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:52:25",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ccf0066a4286",
@@ -1575,12 +1589,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/511AZZFDN4L._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:52:25",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "68fe158cc4c6",
@@ -1611,12 +1626,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51EASto3heL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "79cf64266d1a",
@@ -1629,12 +1645,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51MDikMEgTL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "3fb0d403f08f",
@@ -1647,12 +1664,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71xAfzsJ5sL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b2e6cd87bd1f",
@@ -1665,12 +1683,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/611fU1q5JsL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6fe24f618436",
@@ -1683,12 +1702,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51ykSRmE1nL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "914eae0601de",
@@ -1701,12 +1721,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61w2b23FNJL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "df23a0cd28e6",
@@ -1719,12 +1740,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61TiLw+ytOL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "2cb0927daa51",
@@ -1737,12 +1759,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61reqV28V4L._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "829837307cea",
@@ -1755,12 +1778,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/615yTAil-vL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "4614e18df6c0",
@@ -1773,12 +1797,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/711uEnnHpgL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "170b48caa3bd",
@@ -1791,12 +1816,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61-SZHztEZL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "e05ea7d9c7bd",
@@ -1809,12 +1835,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71gRTF0ELaL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "a1565621aadd",
@@ -1827,12 +1854,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/618Zd2cNBZL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "319dc0884032",
@@ -1845,12 +1873,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61aZnFOKNuL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ba4087a6689f",
@@ -1863,12 +1892,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/81KLIV4iVOL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "2652909c3efd",
@@ -1881,12 +1911,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71qTkvytOsL._AC_UL320_.jpg",
   "fecha": "2026-12-10T20:53:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "aaa09f781087",
@@ -1935,12 +1966,13 @@
   "categoria": "general",
   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_136223242?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
   "fecha": "2026-12-10T20:53:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "9d9e8cc84717",
@@ -1989,12 +2021,13 @@
   "categoria": "general",
   "imagen": "https://thumb.pccomponentes.com/w-150-150/articles/1086/10861399/1231-tempest-flexwave-auriculares-gaming-inalambricos-pc-ps4-ps5-xbox-xbox-x-switch-negro-comprar.jpg",
   "fecha": "2026-12-10T20:53:24",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "5574aeaef763",
@@ -2007,12 +2040,13 @@
   "categoria": "general",
   "imagen": "https://thumb.pccomponentes.com/w-150-150/articles/1086/10861399/1231-tempest-flexwave-auriculares-gaming-inalambricos-pc-ps4-ps5-xbox-xbox-x-switch-negro-comprar.jpg",
   "fecha": "2026-12-10T20:53:24",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "4c5a439d8fd9",
@@ -2043,12 +2077,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71i4g1PtbCL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:40",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "pienso",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "60d864e98689",
@@ -2061,12 +2096,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71QxGkXZspL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:40",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "pienso",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6d9ebcf735b2",
@@ -2079,12 +2115,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61DZ-P2yFTL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:43",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "pienso cachorro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "8dd7c9bf5821",
@@ -2097,12 +2134,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71SY2bHNYLL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:48",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "comida humeda gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "42d0c66acb2f",
@@ -2115,12 +2153,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71UH7x1-oKL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:48",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "comida humeda gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "68ddd8cc425f",
@@ -2133,12 +2172,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/711QDdJz2IL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:49",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "latas gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ac9758e2f18a",
@@ -2151,12 +2191,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71IaYnseTLL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:49",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "latas gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "3e3924e85585",
@@ -2169,12 +2210,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71uE8d3m-QL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:49",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "latas gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6880c5a734fe",
@@ -2187,12 +2229,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71oS4gZZGwL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:51",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "arena gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "39f32fb2056b",
@@ -2205,12 +2248,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/715ZzFuhO2L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:51",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "arena gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b9ef02fc0f36",
@@ -2223,12 +2267,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/81CzWMctLCL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:01:11",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "camas perro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "17d3a9d3fbdf",
@@ -2241,12 +2286,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61XYtBO2pyL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:01:15",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "fuente agua gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ad54e8d0462f",
@@ -2259,12 +2305,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71h4r9+5+TL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:01:15",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "fuente agua gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "13b03a0ceb75",
@@ -2277,13 +2324,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71+fxJThTTL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:01:15",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "fuente agua gato",
   "precio_minimo": null,
   "minimo_historico": false,
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "2c56d75e469f",
@@ -2315,12 +2363,13 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71kQsb33u7L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:01:17",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
   "palabra_clave": "cepillo perro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ec2b3303a030",
@@ -2333,12 +2382,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61u0vVNSm+L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "78bc4ff012b8",
@@ -2351,12 +2401,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61QqRSwG4EL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ba9376159013",
@@ -2369,12 +2420,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/511AZZFDN4L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:04",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "45c1467faa9c",
@@ -2387,12 +2439,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51nHT2kQ1bL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b998ee4f3615",
@@ -2405,12 +2458,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61mLAGzBnXL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "31c905b113b9",
@@ -2441,12 +2495,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b6b7f5b772c2",
@@ -2459,12 +2514,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61AKEgLS-oL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "cd8df0cb0579",
@@ -2513,12 +2569,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71vfIyTVo5L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "aff9cccfb298",
@@ -2531,12 +2588,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61MfTFxq+-L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "c7f159297c92",
@@ -2549,12 +2607,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/710Lppy-fzL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "d0aafaae5152",
@@ -2567,12 +2626,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/415lH67wDZL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b8394089f0f5",
@@ -2603,12 +2663,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61DFgTmj9xL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "92973af4a030",
@@ -2657,12 +2718,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51mVon5oCYL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "c1cda9c76ae6",
@@ -2747,12 +2809,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51MDikMEgTL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "bbcac142cbc4",
@@ -2765,12 +2828,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51EASto3heL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "3f4d15e687ea",
@@ -2783,12 +2847,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71xAfzsJ5sL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "2b77308f5ab0",
@@ -2801,12 +2866,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/611fU1q5JsL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "226af910dddd",
@@ -2819,12 +2885,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71pzs8HXlnL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:09",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "a10a8586c85e",
@@ -2855,12 +2922,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51ykSRmE1nL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "96d2e66b8317",
@@ -2873,12 +2941,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61w2b23FNJL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "adc33dcb5bc6",
@@ -2891,12 +2960,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61TiLw+ytOL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "dc1bd5c8e4c3",
@@ -2909,12 +2979,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61reqV28V4L._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ac88e71db22b",
@@ -2927,12 +2998,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/618Zd2cNBZL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "be589afb2783",
@@ -2945,12 +3017,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71c5khroyTL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "53b15d519d12",
@@ -2963,12 +3036,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61-SZHztEZL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6af0f003ccd1",
@@ -2999,12 +3073,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71gRTF0ELaL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "cb3ad7f55f32",
@@ -3017,12 +3092,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61aZnFOKNuL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "0806227fe906",
@@ -3035,12 +3111,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71qTkvytOsL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "0db24ad6742b",
@@ -3053,12 +3130,13 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/81KLIV4iVOL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:02:10",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "cfe906ab63c1",
@@ -3224,10 +3302,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw9b7d1071/images/snack_gatos_felix_party_mix_original_mix_FLX12208989_M_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f093969ac3f4",
@@ -3412,10 +3491,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw481c63ec/images/comida_gatos_royal_canin_regular_sterilised_52722_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "faf5df451bfd",
@@ -3569,10 +3649,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw07d5db24/images/pienso_perros_hills_prescritpion_diet_food_sensitivities_zd_HIL8887M_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "20% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "822cb3b0f679",
@@ -3585,10 +3666,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw9ddd138a/images/new_pienso_perros_true_origins_wild_pacific_adult_TRU70953_M_2.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ee152d21740a",
@@ -3617,10 +3699,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwfc060dd2/images/new_pienso_perros_hills_prescription_diet_metabolic_mobility_HIL10038R_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "c1b31264cca2",
@@ -3633,10 +3716,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw0d297795/images/new_hills_biome_gastroinstestinal_pienso_para_perros_HIL604457_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "20% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "a2ec35e5b132",
@@ -3649,9 +3733,10 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwd12a52f4/images/higiene_gatos_cats_best_lecho_vegetal_JRS10205_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "7e749106f486",
@@ -3711,9 +3796,10 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw21dfe8da/images/pienso_perros_taste_of_the_wild_pacific_stream_salmon_TAS74198609581_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "0ba975f63729",
@@ -3758,10 +3844,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw62c6607d/images/pienso_perros_acana_adult_dog_ACA291602_M_2kg.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f270afd5fe48",
@@ -3819,10 +3906,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwe22529a6/images/pienso_perros_orijen_original_back_ORJOA13_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "1b7033b2dd23",
@@ -3930,10 +4018,11 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw98f58684/images/dentalife_snacks_gato_salmon_DLI12384414_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "descartada",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "8e084455bcf2",
@@ -4007,9 +4096,10 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwdda8e87c/images/nuevo_Nature-s-Variety-No-grain-Adult-Sterilised-Pollo-para-gatos_NTV927182_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "febeaadf488a",
@@ -4372,13 +4462,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71i4g1PtbCL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "pienso",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "91163fa3b669",
@@ -4391,13 +4482,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71QxGkXZspL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:06",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "pienso",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "7200df21de80",
@@ -4410,13 +4502,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71SY2bHNYLL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:26",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "comida humeda gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "2e19ad264245",
@@ -4429,13 +4522,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71uE8d3m-QL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:26",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "comida humeda gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "e0116652627a",
@@ -4448,13 +4542,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/711QDdJz2IL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:31",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "latas gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "575cb3a132a2",
@@ -4467,13 +4562,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71IaYnseTLL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:31",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "latas gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "77a6d7e32db5",
@@ -4505,13 +4601,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71cqg7TpkpL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:30:36",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "arena gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "708e65165512",
@@ -4524,13 +4621,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61DhBRv5PdL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:31:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "camas perro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "22dbef5f9592",
@@ -4543,13 +4641,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/81CzWMctLCL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:31:18",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "camas perro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "4199eb95e98d",
@@ -4581,13 +4680,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/71+fxJThTTL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:31:22",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "fuente agua gato",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "5d6efb254c76",
@@ -4600,13 +4700,14 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61Fn61TT01L._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:31:27",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "nicho",
   "palabra_clave": "cepillo perro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b51a31fd35d5",
@@ -4619,13 +4720,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/511AZZFDN4L._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:00",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "ca24f1cc9210",
@@ -4638,13 +4740,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61QqRSwG4EL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:00",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "robot aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "90eecd12a868",
@@ -4657,13 +4760,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61mLAGzBnXL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "daf77f1ed525",
@@ -4676,13 +4780,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61xqdUnqRnL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "7b28f76bf7c7",
@@ -4695,13 +4800,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f7231424d39d",
@@ -4714,13 +4820,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61AKEgLS-oL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "9b9cc46812a8",
@@ -4733,13 +4840,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71qqiSdSFML._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "d0a0d09e8135",
@@ -4752,13 +4860,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/81BUrFh1bzL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "c46523c108ee",
@@ -4771,13 +4880,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51lrl13ZY0L._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "9ecfa07d0af1",
@@ -4790,13 +4900,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71vfIyTVo5L._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6d96d9e003fc",
@@ -4809,13 +4920,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51oANfCPfVL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "3f9f4f275109",
@@ -4828,13 +4940,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/710Lppy-fzL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "4ecdf9e522df",
@@ -4847,13 +4960,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71uAeUP2MRL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6be09b5b957d",
@@ -4866,13 +4980,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61DFgTmj9xL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "c0738ee121a1",
@@ -4885,13 +5000,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/415lH67wDZL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "0decdab2e9c4",
@@ -4904,13 +5020,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71kfxYuthrL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "83cabead14bb",
@@ -4923,13 +5040,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/51rT40sk3xL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "d70feb5675b1",
@@ -4942,13 +5060,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61DcBXnDRXL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "1809e432ca07",
@@ -4961,13 +5080,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61g5iswO7kL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "874586f768d8",
@@ -4980,13 +5100,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71W3sbCbttL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:05",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "1a422be6489a",
@@ -5018,13 +5139,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71xAfzsJ5sL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f2a5c719ab0e",
@@ -5037,13 +5159,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/611fU1q5JsL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "beba01efb3c3",
@@ -5056,13 +5179,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71pzs8HXlnL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:16",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "freidora aire",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "fb335e4998e4",
@@ -5075,13 +5199,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61TiLw+ytOL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f8f00084ec48",
@@ -5094,13 +5219,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61reqV28V4L._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "f81440b8e15c",
@@ -5113,13 +5239,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/615yTAil-vL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "c1c125fabf03",
@@ -5132,13 +5259,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/618Zd2cNBZL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "49c34a719fcb",
@@ -5151,13 +5279,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61-SZHztEZL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "e3577b4a74b0",
@@ -5170,13 +5299,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61jArs9smlL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "185ba6ad4cc7",
@@ -5189,13 +5319,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71c5khroyTL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "706625bcc159",
@@ -5208,13 +5339,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/61aZnFOKNuL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "a1d72a2cd5ce",
@@ -5227,13 +5359,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/71qTkvytOsL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "b59125b25f4e",
@@ -5246,13 +5379,14 @@
   "categoria": "general",
   "imagen": "https://m.media-amazon.com/images/I/81KLIV4iVOL._AC_UL320_.jpg",
   "fecha": "2026-12-12T08:35:20",
-  "estado": "pendiente",
+  "estado": "descartada",
   "precio_anterior_real": true,
   "canal": "general",
   "palabra_clave": "aspirador",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "6fd6895ddd0c",
@@ -5265,12 +5399,13 @@
   "categoria": "general",
   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151936354?x=416&y=416&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=416&ey=416&align=center&resizesource&unsharp=0.5x0.5",
   "fecha": "2026-12-12T08:35:23",
-  "estado": "pendiente",
+  "estado": "descartada",
   "canal": "general",
   "palabra_clave": "auriculares inalámbricos",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "motivo": "duplicada"
  },
  {
   "id": "0a2dcaa94bb7",
