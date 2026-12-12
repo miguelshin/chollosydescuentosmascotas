@@ -57,10 +57,17 @@ def main():
         if p.exists():
             shutil.rmtree(p) if p.is_dir() else p.unlink()
 
+    # quitar scripts que ya no forman parte del proyecto
+    for f in CLON.glob("*.py"):
+        f.unlink()
+
     # copiar scripts y config
     for f in BASE.glob("*.py"):
         copiar(f, CLON / f.name)
     copiar(BASE / "requirements.txt", CLON / "requirements.txt")
+    for doc in ("RESUMEN.md", "CHECKLIST.md"):
+        if (BASE / doc).exists():
+            copiar(BASE / doc, CLON / doc)
 
     # data (solo archivos, sin perfiles de navegador ni clones)
     destino_data = CLON / "data"
