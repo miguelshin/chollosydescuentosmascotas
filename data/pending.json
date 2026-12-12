@@ -2115,13 +2115,12 @@
   "categoria": "mascotas",
   "imagen": "https://m.media-amazon.com/images/I/61DZ-P2yFTL._AC_UL320_.jpg",
   "fecha": "2026-12-11T22:00:43",
-  "estado": "descartada",
+  "estado": "pendiente",
   "canal": "nicho",
   "palabra_clave": "pienso cachorro",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true,
-  "motivo": "duplicada"
+  "avisada": true
  },
  {
   "id": "8dd7c9bf5821",
@@ -3733,10 +3732,9 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwd12a52f4/images/higiene_gatos_cats_best_lecho_vegetal_JRS10205_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "descartada",
+  "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true,
-  "motivo": "duplicada"
+  "avisada": true
  },
  {
   "id": "7e749106f486",
@@ -4096,10 +4094,9 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwdda8e87c/images/nuevo_Nature-s-Variety-No-grain-Adult-Sterilised-Pollo-para-gatos_NTV927182_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "descartada",
+  "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true,
-  "motivo": "duplicada"
+  "avisada": true
  },
  {
   "id": "febeaadf488a",

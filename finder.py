@@ -257,16 +257,23 @@ def imagen_og(url, timeout=15):
         return None
 
 
-INGLES = {"the", "and", "with", "for", "dog", "dogs", "cat", "cats", "food",
-          "dry", "wet", "chicken", "beef", "salmon", "grain", "free", "puppy",
-          "kitten", "senior", "adult", "small", "medium", "large", "breed",
-          "pack", "toy", "toys", "bed", "beds", "litter", "bowl", "leash",
-          "collar", "harness", "treats", "chew", "healthy", "natural", "new",
-          "best", "size", "weight", "lbs", "oz", "made", "usa", "flavor"}
+INGLES = {"the", "and", "with", "for", "dogs", "cats", "food", "dry", "wet",
+          "chicken", "beef", "salmon", "grain", "free", "puppy", "kitten",
+          "senior", "adult", "small", "medium", "large", "breed", "pack",
+          "toys", "beds", "litter", "bowl", "leash", "collar", "harness",
+          "treats", "chew", "healthy", "natural", "best", "size", "weight",
+          "lbs", "oz", "made", "usa", "flavor", "diet", "care", "control"}
+
+ESPANOL = {"para", "con", "de", "del", "y", "el", "la", "los", "las", "un",
+           "una", "pienso", "gatos", "gato", "perros", "perro", "cachorro",
+           "cachorros", "comida", "arena", "juguete", "juguetes", "cama",
+           "antiparasitario", "adulto", "adultos", "humeda", "húmeda",
+           "sobre", "latas", "lata", "snacks", "galletas", "lecho",
+           "esterilizado", "senior", "cachorro", "kg", "g"}
 
 
 def es_ingles(titulo):
-    """Heurística: título con muchas palabras inglesas y sin acentos españoles."""
+    """Solo si hay muchas palabras inglesas y casi ninguna española."""
     t = (titulo or "").lower()
     if any(c in t for c in "áéíóúñ¿¡"):
         return False
@@ -274,7 +281,10 @@ def es_ingles(titulo):
     if not palabras:
         return False
     inglesas = sum(1 for p in palabras if p in INGLES)
-    return inglesas >= 2 or (inglesas / len(palabras)) > 0.25
+    espanolas = sum(1 for p in palabras if p in ESPANOL)
+    if espanolas >= 2:
+        return False
+    return inglesas >= 3 and (inglesas / len(palabras)) > 0.2
 
 
 def make_deal(tienda, titulo, url, precio, precio_anterior=None,
