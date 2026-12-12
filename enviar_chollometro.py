@@ -95,14 +95,15 @@ def main():
         if args.verificar:
             precio, _ = finder.precio_actual(d["url"])
             if not precio:
-                print(f"  ?  {d['titulo'][:45]} (no se pudo verificar)")
-                continue
-            if precio > d["precio"] * 1.02:
+                # no se puede comprobar (bloqueo): se envía con aviso
+                d["precio_no_verificado"] = True
+                print(f"  ?  {d['titulo'][:45]} (sin verificar, se envía igual)")
+            elif precio > d["precio"] * 1.02:
                 d["estado"] = "caducada"
                 descartadas.append(d["titulo"][:45])
                 print(f"  ✗  {d['titulo'][:45]}: subió a {precio:.2f} €")
                 continue
-            if precio < d["precio"] * 0.98:
+            elif precio < d["precio"] * 0.98:
                 print(f"  ↓  {d['titulo'][:45]}: bajó a {precio:.2f} €")
                 d["precio"] = precio
                 if d.get("precio_anterior"):
@@ -120,6 +121,9 @@ def main():
         )
         if d.get("cupon"):
             texto += f"CÓDIGO DESCUENTO:\n{d['cupon']}\n\n"
+        if d.get("precio_no_verificado"):
+            texto += ("⚠️ No he podido comprobar el precio ahora mismo "
+                      "(la tienda bloquea la consulta). Revísalo antes de publicar.\n\n")
         texto += (
             f"ENLACE:\n{chollometro.url_limpia(d['url'])}\n\n"
             f"DESCRIPCIÓN:\n{chollometro.descripcion(d)}\n\n"
