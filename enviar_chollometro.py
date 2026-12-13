@@ -121,13 +121,12 @@ def main():
         actual = chollometro.eur(d["precio"])
         habitual = chollometro.eur(d["precio_anterior"])
         descuento = d.get("descuento")
-        texto = (
-            "📋 CHOLLOMETRO — campos listos para pegar\n\n"
-            f"TÍTULO ({len(chollometro.titulo_chollo(d))}/140):\n"
-            f"{chollometro.titulo_chollo(d)}\n\n"
-            f"PRECIO ACTUAL:\n{actual}\n\n"
-            f"PRECIO HABITUAL:\n{habitual}  (−{descuento}%)\n\n"
-        )
+        texto = ("📋 CHOLLOMETRO — campos listos para pegar\n\n"
+                 f"TÍTULO ({len(chollometro.titulo_chollo(d))}/140):\n"
+                 f"{chollometro.titulo_chollo(d)}\n\n")
+        if not d.get("promo_cond"):
+            texto += (f"PRECIO ACTUAL:\n{actual}\n\n"
+                      f"PRECIO HABITUAL:\n{habitual}  (−{descuento}%)\n\n")
         if d.get("cupon"):
             texto += f"CÓDIGO DESCUENTO:\n{d['cupon']}\n\n"
         if d.get("precio_no_verificado"):

@@ -78,17 +78,25 @@ with sync_playwright() as p:
                 page.get_by_role("button", name="¡Empecemos!").first.click(timeout=8000)
                 page.wait_for_timeout(5000)
 
-                # tipo de descuento + porcentaje
-                page.evaluate("""() => {
-                    const l=[...document.querySelectorAll('label')]
-                        .find(e=>e.textContent.includes('Descuento (%)'));
-                    if(l) l.click();
-                }""")
-                page.wait_for_timeout(800)
-                pct = page.get_by_placeholder("0.00").first
-                pct.click(); pct.fill(""); page.wait_for_timeout(200)
-                pct.type(str(c["pct"]), delay=90)
-                page.wait_for_timeout(600)
+                # tipo de descuento (+ porcentaje solo si aplica)
+                if c.get("tipo") == "otro":
+                    page.evaluate("""() => {
+                        const l=[...document.querySelectorAll('label')]
+                            .find(e=>e.textContent.trim()==='Otro');
+                        if(l) l.click();
+                    }""")
+                    page.wait_for_timeout(700)
+                else:
+                    page.evaluate("""() => {
+                        const l=[...document.querySelectorAll('label')]
+                            .find(e=>e.textContent.includes('Descuento (%)'));
+                        if(l) l.click();
+                    }""")
+                    page.wait_for_timeout(800)
+                    pct = page.get_by_placeholder("0.00").first
+                    pct.click(); pct.fill(""); page.wait_for_timeout(200)
+                    pct.type(str(c.get("pct", 20)), delay=90)
+                    page.wait_for_timeout(600)
                 page.evaluate("""() => {
                     const b=[...document.querySelectorAll('button,label,span,div')]
                         .filter(e=>e.textContent.trim()==='Online');

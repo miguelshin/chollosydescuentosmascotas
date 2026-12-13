@@ -79,9 +79,10 @@ def verificar_y_publicar(token, chat, oferta_id):
             pct = max(1, int(m.group(1)) // 2)
         cand = {
             "url": chollometro.url_limpia(d["url"]),
-            "titulo": (f"{detalles_nombre(d)}: {d['promo']} "
-                       f"({_par_txt(d)}) en {d['tienda'].capitalize()}"),
-            "pct": pct,
+            "titulo": (f"{detalles_nombre(d)}"
+                       f"{' ' + d['formato'] if d.get('formato') else ''}: "
+                       f"{d['promo']} - {d['tienda'].capitalize()}").strip(),
+            "tipo": "otro",
             "descripcion": descripcion_cupon(d),
         }
         res = puente.enviar("flujo_cupon", candidato=cand, publicar=True)
