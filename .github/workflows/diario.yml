@@ -1,33 +1,26 @@
-name: Chollos mascotas
+name: Diario (buscar y blog)
 
 on:
   schedule:
-    - cron: "30 5 * * *"
-    - cron: "0 7 * * *"
-    - cron: "0 9 * * *"
-    - cron: "0 11 * * *"
-    - cron: "0 14 * * *"
-    - cron: "0 17 * * *"
-    - cron: "0 19 * * *"
+    - cron: "30 5 * * *"     # 06:30 España (invierno)
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: chollos
+  group: chollos-repo
   cancel-in-progress: false
 
 jobs:
-  ciclo:
+  diario:
     runs-on: ubuntu-latest
     timeout-minutes: 120
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
@@ -42,30 +35,20 @@ jobs:
           CONFIG_YAML: ${{ secrets.CONFIG_YAML }}
 
       - name: Rastrear ofertas
-        if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
         run: python finder.py
 
       - name: Verificar precios
-        if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python verificar_ofertas.py --n 25
 
       - name: Generar blog
-        if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python sitio.py
 
       - name: Borradores de Chollometro
-        if: github.event.schedule == '30 5 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python enviar_chollometro.py --n 3 --verificar
-
-      - name: Publicar en el canal
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule != '30 5 * * *'
-        continue-on-error: true
-        run: |
-          git pull --rebase --autostash origin main || true
-          python publicar_diario.py --n 1
 
       - name: Guardar estado y blog
         if: always()
@@ -73,9 +56,9 @@ jobs:
           git config user.name "chollos-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data docs
-          git diff --staged --quiet || git commit -m "Actualizar $(date -u +%F_%H:%M)"
+          git diff --staged --quiet || git commit -m "Diario $(date -u +%F_%H:%M)"
           for i in 1 2 3; do
             git pull --rebase --autostash origin main && git push && break
-            echo "reintento $i por conflicto de push"
+            echo "reintento $i"
             sleep 5
           done
