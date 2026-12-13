@@ -20,6 +20,7 @@ import puente
 BASE = Path(__file__).parent
 PENDING = BASE / "data" / "pending.json"
 PROPUESTA = BASE / "data" / "propuesta.json"
+ENVIADAS = BASE / "data" / "propuestas_enviadas.json"
 
 
 def cargar_cfg():
@@ -52,11 +53,16 @@ def texto_oferta(d):
 def main():
     token, chat = cargar_cfg()
     ofertas = json.loads(PENDING.read_text(encoding="utf-8"))
+    ya = set(json.loads(ENVIADAS.read_text(encoding="utf-8"))) if ENVIADAS.exists() else set()
+    cfg = yaml.safe_load((BASE / "config.yaml").read_text(encoding="utf-8"))
+    permitidas = (cfg.get("publicacion") or {}).get("tiendas_permitidas") or []
 
     cand = [d for d in ofertas
             if d.get("categoria") == "mascotas"
             and not d.get("chollometro")
             and not d.get("publicada")
+            and d["id"] not in ya
+            and (not permitidas or d.get("tienda") in permitidas)
             and d.get("estado") != "caducada"
             and 8 <= (d.get("precio") or 0) <= 200
             and ((d.get("descuento") or 0) >= 25
@@ -104,6 +110,14 @@ def main():
             json={"chat_id": chat, "text": texto, "reply_markup": kb,
                   "disable_web_page_preview": True})
         print("propuesta enviada" if resp.status_code == 200 else resp.text[:120])
+
+        try:
+            enviadas = json.loads(ENVIADAS.read_text(encoding="utf-8")) if ENVIADAS.exists() else []
+        except Exception:
+            enviadas = []
+        if d["id"] not in enviadas:
+            enviadas.append(d["id"])
+        ENVIADAS.write_text(json.dumps(enviadas), encoding="utf-8")
         return
 
     print("No hay ofertas nuevas que proponer.")

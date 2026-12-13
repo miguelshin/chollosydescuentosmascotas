@@ -44,6 +44,7 @@ def main():
     afiliados = cfg.get("afiliados") or {}
     tg = cfg.get("telegram") or {}
     solo_web = (cfg.get("publicacion") or {}).get("solo_web") or []
+    permitidas = (cfg.get("publicacion") or {}).get("tiendas_permitidas") or []
     canal = {"nicho": tg.get("canal_nicho"), "general": tg.get("canal_general")}[args.canal]
 
     if not PENDING.exists():
@@ -55,6 +56,7 @@ def main():
                   if d.get("categoria") == args.categoria
                   and not d.get("publicada")
                   and d.get("tienda") not in solo_web
+                  and (not permitidas or d.get("tienda") in permitidas)
                   and d.get("estado") in ("aprobada", "pendiente")]
 
     # evitar repetir el mismo producto aunque tenga otro id/URL
