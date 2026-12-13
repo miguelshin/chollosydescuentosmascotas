@@ -287,6 +287,32 @@ def es_ingles(titulo):
     return inglesas >= 3 and (inglesas / len(palabras)) > 0.2
 
 
+def variantes_iskaypet(url):
+    """Lista de variantes de la ficha: tamaño, precio y promo de cada una."""
+    out = []
+    try:
+        r = fetch(url)
+        if r.status_code != 200:
+            return out
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(r.text, "html.parser")
+        for el in soup.select("[aria-label]"):
+            aria = el.get("aria-label") or ""
+            m = re.search(r"([\d.,]+\s*(?:kg|g|ml|l))\s*,\s*([\d.,]+)\s*€", aria, re.I)
+            if not m:
+                continue
+            promo = None
+            pm = re.search(r"(-?\d{1,2}\s*%\s*(?:en\s*2[ªa]\s*ud[^,]*)|\d{1,2}\s*%\s*o\s*\d{1,2}\s*%)",
+                           aria, re.I)
+            if pm:
+                promo = pm.group(1)
+            out.append({"formato": m.group(1), "precio": to_float(m.group(2)),
+                        "promo": promo})
+    except Exception:
+        pass
+    return out
+
+
 def variante_iskaypet(url, precio):
     """Devuelve el tamaño (ej. '3 kg') cuya variante coincide con el precio."""
     try:
@@ -656,9 +682,20 @@ def buscar_iskaypet(cfg_tienda, q):
                 if d:
                     if promo:
                         d["promo"] = promo
-                        tam = variante_iskaypet(url_p, precio)
-                        if tam:
-                            d["formato"] = tam
+                        m_pct = re.search(r"(\d{1,2})", promo)
+                        elegida = None
+                        for v in variantes_iskaypet(url_p):
+                            txt = (v.get("promo") or "").lower()
+                            if m_pct and m_pct.group(1) in txt and "2" in txt:
+                                elegida = v
+                                break
+                        if elegida:
+                            d["precio"] = elegida["precio"]
+                            d["formato"] = elegida["formato"]
+                        else:
+                            tam = variante_iskaypet(url_p, precio)
+                            if tam:
+                                d["formato"] = tam
                     elif desc:
                         # precio habitual real desde la ficha del producto
                         real_ant, real_final = precio_habitual_iskaypet(url_p)

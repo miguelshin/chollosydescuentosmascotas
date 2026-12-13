@@ -63,12 +63,21 @@ def main():
             and not d.get("chollometro")
             and d.get("tienda") in chollometro.TIENDAS
             and d.get("estado") != "caducada"
-            # Chollometro exige precio actual + precio habitual:
-            # solo sirven descuentos directos, no promos de 2ª unidad/packs
-            and d.get("descuento")
-            and d.get("precio_anterior")
-            # precio habitual verificado: Amazon (tachado) o tiendas con dato real
-            and (d.get("tienda") == "amazon" or d.get("precio_anterior_real"))]
+            and ((d.get("descuento") and d.get("precio_anterior"))
+                 or re.search(r"(\d{1,2})\s*%\s*en la 2",
+                              (d.get("promo") or "").lower()))]
+
+    # las promos de 2ª unidad se envían como oferta con su % equivalente
+    for d in cand:
+        if d.get("descuento") or not d.get("promo"):
+            continue
+        m = re.search(r"(\d{1,2})\s*%\s*en la 2", d["promo"].lower())
+        if not m:
+            continue
+        pct = int(m.group(1))
+        d["descuento"] = pct
+        d["precio_anterior"] = round(d["precio"] / (1 - pct / 100), 2)
+        d["promo_cond"] = True
     def puntuacion(d):
         if d.get("descuento"):
             return d["descuento"]
@@ -124,6 +133,9 @@ def main():
         if d.get("precio_no_verificado"):
             texto += ("⚠️ No he podido comprobar el precio ahora mismo "
                       "(la tienda bloquea la consulta). Revísalo antes de publicar.\n\n")
+        if d.get("promo_cond"):
+            texto += ("ℹ️ Ese porcentaje se aplica en la 2.ª unidad "
+                      "(por eso el precio habitual es el de una unidad).\n\n")
         texto += (
             f"ENLACE:\n{chollometro.url_limpia(d['url'])}\n\n"
             f"DESCRIPCIÓN:\n{chollometro.descripcion(d)}\n\n"
