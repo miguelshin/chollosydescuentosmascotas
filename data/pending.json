@@ -4193,13 +4193,16 @@
   "categoria": "mascotas",
   "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S31249ef8168049e197d349fb92fcaa73F.png",
   "fecha": "2026-12-12T08:28:17",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "anterior_estimado": true,
   "canal": "nicho",
   "palabra_clave": "pienso",
   "precio_minimo": null,
   "minimo_historico": false,
-  "avisada": true
+  "avisada": true,
+  "publicada": true,
+  "mensaje_id": 29,
+  "fecha_publicada": "2026-12-13T05:30:55"
  },
  {
   "id": "1d4a50bb5a09",
