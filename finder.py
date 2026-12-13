@@ -287,6 +287,27 @@ def es_ingles(titulo):
     return inglesas >= 3 and (inglesas / len(palabras)) > 0.2
 
 
+def variante_iskaypet(url, precio):
+    """Devuelve el tamaño (ej. '3 kg') cuya variante coincide con el precio."""
+    try:
+        r = fetch(url)
+        if r.status_code != 200:
+            return None
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(r.text, "html.parser")
+        for el in soup.select("[aria-label]"):
+            aria = el.get("aria-label") or ""
+            m = re.search(r"([\d.,]+\s*(?:kg|g|ml|l))\s*,\s*([\d.,]+)\s*€", aria, re.I)
+            if not m:
+                continue
+            tamano, p = m.group(1), to_float(m.group(2))
+            if p and precio and abs(p - precio) <= max(0.05, precio * 0.015):
+                return tamano.replace(" ", " ")
+    except Exception:
+        pass
+    return None
+
+
 def make_deal(tienda, titulo, url, precio, precio_anterior=None,
               descuento=None, categoria=None, imagen=None):
     titulo = re.sub(r"\s+", " ", titulo or "").strip()
@@ -635,6 +656,9 @@ def buscar_iskaypet(cfg_tienda, q):
                 if d:
                     if promo:
                         d["promo"] = promo
+                        tam = variante_iskaypet(url_p, precio)
+                        if tam:
+                            d["formato"] = tam
                     elif desc:
                         # precio habitual real desde la ficha del producto
                         real_ant, real_final = precio_habitual_iskaypet(url_p)

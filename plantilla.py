@@ -145,7 +145,8 @@ def texto_publicacion(d, afiliados=None, seccion=None):
             etiqueta = info["tipo"].capitalize()
             if info["animal"]:
                 etiqueta += f" para {info['animal']}"
-            extra = " · ".join(x for x in (info["formato"], info["marca"]) if x)
+            formato = d.get("formato") or info["formato"]
+            extra = " · ".join(x for x in (formato, info["marca"]) if x)
             lineas.append("")
             lineas.append(f"🛒 <b>{esc(etiqueta)}</b>"
                           + (f" · {esc(extra)}" if extra else ""))

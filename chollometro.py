@@ -45,11 +45,21 @@ def eur(x):
 
 
 def titulo_chollo(d):
-    """Estilo Chollometro: producto + precio + tienda (máx. ~110 caracteres)."""
+    """Estilo Chollometro: producto + formato + precio + tienda."""
+    import detalles
+
     nombre = limpiar(d["titulo"])
     nombre = re.sub(r"\s*[-|]\s*$", "", nombre)
-    if len(nombre) > 70:
-        nombre = nombre[:67].rsplit(" ", 1)[0] + "..."
+
+    # dejar el formato bien visible en el título
+    info = detalles.analizar(d["titulo"])
+    formato = d.get("formato") or info.get("formato")
+    if formato and formato.lower() not in nombre.lower():
+        nombre = f"{nombre} ({formato})"
+
+    if len(nombre) > 90:
+        nombre = nombre[:87].rsplit(" ", 1)[0] + "..."
+
     precio = eur(d["precio"])
     tienda = TIENDAS.get(d["tienda"], d["tienda"].capitalize())
     if d.get("precio_anterior"):
@@ -150,6 +160,9 @@ def descripcion(d):
 
     if a["formato"]:
         partes.append(f"Formato: {a['formato']}.")
+        partes.append(f"El precio y la promoción corresponden al formato "
+                      f"{a['formato']}; en la ficha hay otros tamaños con sus "
+                      f"propios precios.")
     if a["etapa"]:
         partes.append(f"Indicado para: {', '.join(a['etapa'])}.")
 

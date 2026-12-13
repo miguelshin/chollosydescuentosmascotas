@@ -3653,7 +3653,8 @@
   "promo": "20% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "chollometro": true
  },
  {
   "id": "822cb3b0f679",
