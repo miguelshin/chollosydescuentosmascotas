@@ -3604,7 +3604,8 @@
   "estado": "pendiente",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "chollometro": true
  },
  {
   "id": "926c187eae79",

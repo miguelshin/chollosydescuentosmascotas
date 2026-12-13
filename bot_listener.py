@@ -79,7 +79,8 @@ def verificar_y_publicar(token, chat, oferta_id):
             pct = max(1, int(m.group(1)) // 2)
         cand = {
             "url": chollometro.url_limpia(d["url"]),
-            "titulo": f"{d['promo'].capitalize()} en {detalles_nombre(d)} ({d['tienda'].capitalize()})",
+            "titulo": (f"{detalles_nombre(d)}: {d['promo']} "
+                       f"({_par_txt(d)}) en {d['tienda'].capitalize()}"),
             "pct": pct,
             "descripcion": descripcion_cupon(d),
         }
@@ -116,17 +117,42 @@ def detalles_nombre(d):
     return d["titulo"][:30]
 
 
+def _par_txt(d):
+    try:
+        import chollometro
+        ahora, _antes, _ = chollometro.precio_par(d)
+        if ahora:
+            return f"2 uds. {chollometro.eur(ahora)} €"
+    except Exception:
+        pass
+    return "2 uds. con descuento"
+
+
 def descripcion_cupon(d):
     marca = detalles_nombre(d)
-    return (
-        f"Promoción vigente en {d['tienda'].capitalize()}: {d['promo']} en {marca}.\n\n"
-        "• Cómo aprovecharlo: añade dos unidades (o combina referencias de la marca) "
-        "y la segunda se queda con el descuento.\n"
-        "• Dónde se nota más: en los formatos grandes, donde el ahorro por unidad es "
-        "mayor.\n"
-        "• Consejo: comprueba que el descuento aparece en el carrito antes de pagar.\n\n"
-        "Precio y promoción comprobados al publicar; pueden cambiar."
-    )
+    partes = [
+        f"Promoción vigente en {d['tienda'].capitalize()}: {d['promo']} en {marca}.",
+        "No hay código: el descuento se aplica solo al añadir la segunda unidad "
+        "en el carrito.",
+    ]
+
+    try:
+        import chollometro
+        ahora, antes, pct = chollometro.precio_par(d)
+        if ahora and antes:
+            partes.append(
+                f"Cuentas claras: dos unidades salen por "
+                f"{chollometro.eur(ahora)} € frente a {chollometro.eur(antes)} € "
+                f"({pct}% de ahorro real).")
+    except Exception:
+        pass
+
+    partes.append("Se puede combinar entre referencias de la misma marca, así que "
+                  "sirve para mezclar sabores o formatos.")
+    partes.append("Consejo: comprueba en el carrito que aparece el descuento antes "
+                  "de pagar, porque no se muestra en la ficha del producto.")
+    partes.append("Precio y promoción comprobados al publicar; pueden cambiar.")
+    return "\n\n".join(f"• {p}" if i else p for i, p in enumerate(partes))
 
 
 def main():
