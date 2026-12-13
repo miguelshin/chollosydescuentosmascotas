@@ -99,6 +99,7 @@ def main():
                              encoding="utf-8")
 
         texto = ("¿Publicamos esta en Chollometro?\n\n" + texto_oferta(d) + nota
+                 + f"\n\n🔗 Oferta original:\n{d['url']}"
                  + "\n\nAl pulsar Publicar comprobaré precio y duplicado otra vez.")
         kb = {"inline_keyboard": [[
             {"text": "✅ Publicar", "callback_data": f"pub:{d['id']}"},

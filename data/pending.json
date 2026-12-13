@@ -380,7 +380,8 @@
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwec77b4eb/images/pienso_perros_true_origins_pure_salmon_TRU70969_M_newlook.jpg?sw=275&sh=275&sm=fit",
   "fecha_publicada": "2026-12-10T20:34:35",
   "promo": "50% en la 2ª unidad",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "51f0aabaa197",
@@ -398,7 +399,8 @@
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwc9c92a44/images/new_pienso_perros_true_origins_wild_redlands_adult_12kg_TRU70955_1.jpg?sw=275&sh=275&sm=fit",
   "fecha_publicada": "2026-12-10T20:34:37",
   "promo": "50% en la 2ª unidad",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "ccd2c00796d7",
@@ -416,7 +418,8 @@
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwdaceacbb/images/to_pienso_gf_pollo_perros_TRF88963_2.jpg?sw=275&sh=275&sm=fit",
   "fecha_publicada": "2026-12-10T20:34:20",
   "promo": "50% en la 2ª unidad",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "8edba0dbb738",
@@ -3241,7 +3244,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "400 g"
  },
  {
   "id": "f09dda06e029",
@@ -3256,7 +3260,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "0d38d64e3463",
@@ -3272,7 +3277,8 @@
   "estado": "pendiente",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "1.5 kg"
  },
  {
   "id": "375da1f8e611",
@@ -3288,7 +3294,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "10 L"
  },
  {
   "id": "4e0ac3c316bd",
@@ -3321,7 +3328,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "4 kg"
  },
  {
   "id": "d35c8cb7e77e",
@@ -3337,7 +3345,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "40 g"
  },
  {
   "id": "033666f62f5d",
@@ -3352,7 +3361,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2.5 kg"
  },
  {
   "id": "f7100e57ec2d",
@@ -3368,7 +3378,8 @@
   "estado": "pendiente",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "1.5 kg"
  },
  {
   "id": "3448fbc168ea",
@@ -3384,7 +3395,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "eac6d545c236",
@@ -3400,7 +3412,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "795f932d7da1",
@@ -3415,7 +3428,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "a20f71fbc3ce",
@@ -3431,7 +3445,8 @@
   "estado": "pendiente",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "6bf1a0d37e9e",
@@ -3446,7 +3461,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "64da9c7fcc57",
@@ -3461,7 +3477,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "4.3 kg"
  },
  {
   "id": "8a9c9606018c",
@@ -3477,7 +3494,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "1.5 kg"
  },
  {
   "id": "0ff1e383889a",
@@ -3510,7 +3528,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "0a84e573a0c7",
@@ -3526,7 +3545,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "e0e6940667ce",
@@ -3542,7 +3562,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "2130df65c48e",
@@ -3557,7 +3578,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "d1f765d897ef",
@@ -3572,7 +3594,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2.5 kg"
  },
  {
   "id": "b7087c20cf42",
@@ -3588,7 +3611,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "15 kg"
  },
  {
   "id": "380082bd8d4f",
@@ -3605,7 +3629,8 @@
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "chollometro": true
+  "chollometro": true,
+  "formato": "3 kg"
  },
  {
   "id": "926c187eae79",
@@ -3621,7 +3646,8 @@
   "estado": "pendiente",
   "promo": "¡14% o 7% dto!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "10 L"
  },
  {
   "id": "23cde3381698",
@@ -3636,7 +3662,8 @@
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "1.25 kg"
  },
  {
   "id": "13ac63267d45",
@@ -3687,7 +3714,8 @@
   "estado": "pendiente",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "400 g"
  },
  {
   "id": "0c8be0d5f668",
@@ -3736,7 +3764,8 @@
   "fecha": "2026-12-11T22:03:18",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "4.3 kg"
  },
  {
   "id": "7e749106f486",
@@ -3752,7 +3781,8 @@
   "estado": "pendiente",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "06327a7c2fe9",
@@ -3768,7 +3798,8 @@
   "estado": "pendiente",
   "promo": "¡Regalo!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2.5 kg"
  },
  {
   "id": "d77ff260f2e2",
@@ -3783,7 +3814,8 @@
   "fecha": "2026-12-11T22:03:18",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "10 L"
  },
  {
   "id": "21d331d92d07",
@@ -3815,7 +3847,8 @@
   "estado": "pendiente",
   "promo": "¡Regalo!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "646b03a4ebe9",
@@ -3831,7 +3864,8 @@
   "estado": "pendiente",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "10 L"
  },
  {
   "id": "0558f61d6855",
@@ -3863,7 +3897,8 @@
   "fecha": "2026-12-11T22:03:18",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "2902899fbc1d",
@@ -3878,7 +3913,8 @@
   "fecha": "2026-12-11T22:03:18",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "838d28c5380a",
@@ -3893,7 +3929,8 @@
   "fecha": "2026-12-11T22:03:18",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "5a1af953df03",
@@ -3926,7 +3963,8 @@
   "estado": "pendiente",
   "promo": "pack ahorro",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "2a1db4f584ec",
@@ -3942,7 +3980,8 @@
   "estado": "pendiente",
   "promo": "20% en la 2ª unidad",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "1.5 kg"
  },
  {
   "id": "21266ef69d42",
@@ -3958,7 +3997,8 @@
   "estado": "pendiente",
   "promo": "¡Regalo!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2 kg"
  },
  {
   "id": "12ff4b78d9e3",
@@ -3974,7 +4014,8 @@
   "estado": "pendiente",
   "promo": "pack ahorro",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "ff5e81904f0f",
@@ -3990,7 +4031,8 @@
   "estado": "pendiente",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "6c75aac1d298",
@@ -4005,7 +4047,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "60 g"
  },
  {
   "id": "89cfd3bd69f2",
@@ -4037,7 +4080,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "60 g"
  },
  {
   "id": "741ec205e3b5",
@@ -4053,7 +4097,8 @@
   "estado": "pendiente",
   "promo": "10% o 15%",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "2b4dfdbd53e9",
@@ -4068,7 +4113,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "3 kg"
  },
  {
   "id": "e10dbde6f45d",
@@ -4083,7 +4129,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "10 L"
  },
  {
   "id": "e7bd7dbd7a83",
@@ -4098,7 +4145,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "1.25 kg"
  },
  {
   "id": "febeaadf488a",
@@ -4114,7 +4162,8 @@
   "estado": "pendiente",
   "promo": "¡Regalo!",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "2.5 kg"
  },
  {
   "id": "323c537a919d",
@@ -4129,7 +4178,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "400 g"
  },
  {
   "id": "d8bf74c667e9",
@@ -4144,7 +4194,8 @@
   "fecha": "2026-12-11T22:03:19",
   "estado": "pendiente",
   "canal": "nicho",
-  "avisada": true
+  "avisada": true,
+  "formato": "85 g"
  },
  {
   "id": "d9f6726f36e4",
