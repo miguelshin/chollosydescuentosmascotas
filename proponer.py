@@ -30,24 +30,39 @@ def cargar_cfg():
 
 
 def texto_oferta(d):
-    extra = ""
-    try:
-        import db
-        minimo, n = db.minimo(d["id"])
-        if minimo and n >= 2:
-            if d["precio"] <= minimo * 1.01:
-                extra = f"\n📉 Mínimo histórico nuestro: {minimo:.2f} € ({n} registros)"
-            else:
-                extra = f"\n📊 Visto antes desde {minimo:.2f} € ({n} registros)"
-    except Exception:
-        pass
+    """Borrador completo (título, precios si aplican, enlace y descripción)."""
+    import chollometro as ch
+    import re
+
+    formato = d.get("formato") or ""
+    nombre = ch.limpiar(d["titulo"])
 
     if d.get("promo"):
-        return (f"🎟️ Cupón: {d['promo']}\n{d['titulo'][:80]}\n"
-                f"🏪 {d['tienda'].capitalize()}{extra}")
-    return (f"🛒 Oferta: {d['precio']:.2f} €"
-            + (f" (antes {d['precio_anterior']:.2f} €)" if d.get("precio_anterior") else "")
-            + f"\n{d['titulo'][:80]}\n🏪 {d['tienda'].capitalize()}{extra}")
+        pct = re.search(r"(\d{1,2})\s*%", d["promo"])
+        pct = int(pct.group(1)) if pct else 20
+        unidad = d["precio"]
+        par = round(unidad + unidad * (1 - pct / 100), 2)
+        antes = round(unidad * 2, 2)
+        titulo = f"{nombre[:70]} {formato} - {pct}% en la 2ª unidad".replace("  ", " ")
+        desc = (f"En {d['tienda'].capitalize()}, la segunda unidad está al {pct}%.\n\n"
+                f"• Cuentas claras: la unidad sale a {ch.eur(unidad)} € y dos se "
+                f"quedan en {ch.eur(par)} € frente a {ch.eur(antes)} €.\n"
+                "• Hay que añadir dos unidades al carrito para que se aplique.\n"
+                f"• Formato: {formato or 'el indicado en la ficha'}.\n\n"
+                "Precio comprobado hoy y puede variar.")
+        return (f"TÍTULO ({len(titulo)}/140):\n{titulo}\n\n"
+                f"PRECIO ACTUAL (2 uds.):\n{ch.eur(par)}\n\n"
+                f"PRECIO HABITUAL (2 uds.):\n{ch.eur(antes)}\n\n"
+                f"ENLACE:\n{d['url']}\n\n"
+                f"DESCRIPCIÓN:\n{desc}\n\n"
+                f"ℹ️ Los precios son de 2 unidades (la 2ª al {pct}%).")
+
+    titulo = ch.titulo_chollo(d)
+    return (f"TÍTULO ({len(titulo)}/140):\n{titulo}\n\n"
+            f"PRECIO ACTUAL:\n{ch.eur(d['precio'])}\n\n"
+            f"PRECIO HABITUAL:\n{ch.eur(d.get('precio_anterior') or 0)}\n\n"
+            f"ENLACE:\n{d['url']}\n\n"
+            f"DESCRIPCIÓN:\n{ch.descripcion(d)}")
 
 
 def main():

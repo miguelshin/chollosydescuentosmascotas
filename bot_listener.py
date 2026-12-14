@@ -72,20 +72,21 @@ def verificar_y_publicar(token, chat, oferta_id):
 
     # 3) publicar
     if d.get("promo"):
-        pct = 50
         m = re.search(r"(\d{1,2})\s*%", d["promo"])
-        if m:
-            # el descuento efectivo comprando 2 es la mitad del % de la 2ª unidad
-            pct = max(1, int(m.group(1)) // 2)
+        pct = int(m.group(1)) if m else 20
+        unidad = d["precio"]
+        par = round(unidad + unidad * (1 - pct / 100), 2)
+        antes = round(unidad * 2, 2)
         cand = {
             "url": chollometro.url_limpia(d["url"]),
-            "titulo": (f"{detalles_nombre(d)}"
-                       f"{' ' + d['formato'] if d.get('formato') else ''}: "
-                       f"{d['promo']} - {d['tienda'].capitalize()}").strip(),
-            "tipo": "otro",
+            "titulo": (f"{chollometro.limpiar(d['titulo'])[:70]} "
+                       f"{d.get('formato') or ''} (2 uds.) por "
+                       f"{chollometro.eur(par)} €").strip(),
+            "actual": chollometro.eur(par),
+            "habitual": chollometro.eur(antes),
             "descripcion": descripcion_cupon(d),
         }
-        res = puente.enviar("flujo_cupon", candidato=cand, publicar=True)
+        res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True)
     else:
         cand = {
             "url": chollometro.url_limpia(d["url"]),

@@ -381,7 +381,8 @@
   "fecha_publicada": "2026-12-10T20:34:35",
   "promo": "50% en la 2ª unidad",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": "3 kg",
+  "chollometro": true
  },
  {
   "id": "51f0aabaa197",
@@ -400,7 +401,8 @@
   "fecha_publicada": "2026-12-10T20:34:37",
   "promo": "50% en la 2ª unidad",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": "3 kg",
+  "chollometro": true
  },
  {
   "id": "ccd2c00796d7",
@@ -419,7 +421,8 @@
   "fecha_publicada": "2026-12-10T20:34:20",
   "promo": "50% en la 2ª unidad",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": "3 kg",
+  "chollometro": true
  },
  {
   "id": "8edba0dbb738",
@@ -3261,7 +3264,8 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": "85 g",
+  "chollometro": true
  },
  {
   "id": "0d38d64e3463",
@@ -5511,7 +5515,8 @@
   "fecha": "2026-12-13T21:35:26",
   "estado": "pendiente",
   "anterior_estimado": true,
-  "canal": "nicho"
+  "canal": "nicho",
+  "chollometro": true
  },
  {
   "id": "a3c951661364",
@@ -5527,7 +5532,8 @@
   "estado": "pendiente",
   "promo": "30% en la 2ª unidad",
   "formato": "4 kg",
-  "canal": "nicho"
+  "canal": "nicho",
+  "chollometro": true
  },
  {
   "id": "1d9f5af5285e",
