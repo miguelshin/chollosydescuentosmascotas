@@ -1,0 +1,240 @@
+# -*- coding: utf-8 -*-
+"""
+Busca ofertas reales de tecnología en las tiendas que seguimos
+(MediaMarkt, PcComponentes, GAME, Miravia, AliExpress, El Corte Inglés,
+Carrefour, Amazon, Fnac) y las verifica antes de proponerlas.
+
+Catálogo: videojuegos y consolas, portátiles, móviles, tablets, monitores,
+televisores, aspiradoras y audio.
+
+Flujo:
+  1. precioreal: categorías de videojuegos/gaming, con % de bajada.
+  2. descarta lo que ya está en Chollometro y lo que baja poco.
+  3. abre la ficha de precioreal y se queda con la oferta más barata de una
+     tienda de confianza.
+  4. resuelve el enlace real de la tienda con el navegador y comprueba el
+     precio en la ficha (JSON-LD o campo propio).
+  5. `revisar`: duplicado en Chollometro + ¿es buena oferta?
+
+Uso:
+    python ofertas_tech.py                 # lista candidatos
+    python ofertas_tech.py --proponer      # propone el mejor
+    python ofertas_tech.py --min 12 --paginas 3
+"""
+import argparse
+import re
+from datetime import datetime
+
+from bs4 import BeautifulSoup
+
+import finder
+import precioreal
+import revisar
+import tiendas
+
+CATEGORIAS = [
+    # gaming
+    "videojuegos",
+    "juegos-de-nintendo-switch",
+    "juegos-ps5",
+    "juegos-ps4",
+    "juegos-xbox",
+    "mandos",
+    "accesorios-gaming",
+    "accesorios-gaming-para-pc",
+    "consolas",
+    "consolas-portatiles",
+    "accesorios-playstation",
+    "accesorios-para-nintendo",
+    # informática
+    "portatiles",
+    "portatiles-para-gamers",
+    "portatil-2-en-1-tactil",
+    "tablets",
+    "monitores",
+    # telefonía y hogar
+    "moviles-y-smartphones",
+    "tv-y-televisores",
+    "aspiradoras",
+    "audio-y-hi-fi",
+]
+
+MIN_PCT = 15
+MAX_EVALUAR = 12
+PRECIO_MIN = 10
+PRECIO_MAX = 2500
+PAGINA_MAX = 24
+
+
+def parsear_categoria(url):
+    """Productos de una página de categoría de precioreal."""
+    r = finder.fetch(url, timeout=30)
+    if r.status_code != 200:
+        return []
+    soup = BeautifulSoup(r.text, "html.parser")
+    out = []
+    for art in soup.select("article.sf-product-card"):
+        a = art.select_one("a.sf-card-main[href]")
+        if not a:
+            continue
+        texto = re.sub(r"\s+", " ", art.get_text(" ", strip=True))
+        m = re.search(r"(\d+)\s*%\s*por debajo de lo habitual", texto, re.I)
+        fuerte = art.select_one("[data-card-price] strong")
+        out.append({
+            "nombre": art.get("data-name") or (art.select_one("h2").get_text(" ", strip=True)
+                                               if art.select_one("h2") else ""),
+            "url": "https://www.precioreal.com" + a["href"],
+            "precio": finder.to_float(fuerte.get_text()) if fuerte else None,
+            "pct": int(m.group(1)) if m else None,
+            "en_chollometro": "en chollometro" in texto.lower(),
+        })
+    return out
+
+
+def descubrir(min_pct=MIN_PCT, paginas=2, desde=1):
+    """Productos de las categorías, empezando en la página `desde`."""
+    vistos, cands = set(), []
+    for cat in CATEGORIAS:
+        for pag in range(desde, desde + paginas):
+            url = f"https://www.precioreal.com/comparador/categorias/{cat}"
+            if pag > 1:
+                url += f"?pagina={pag}"
+            try:
+                prods = parsear_categoria(url)
+            except Exception:
+                continue
+            for p in prods:
+                if p["url"] in vistos or not p["precio"]:
+                    continue
+                vistos.add(p["url"])
+                if p["en_chollometro"]:
+                    continue
+                if (p["pct"] or 0) < min_pct:
+                    continue
+                if not (PRECIO_MIN <= p["precio"] <= PRECIO_MAX):
+                    continue
+                cands.append(p)
+    cands.sort(key=lambda p: -(p["pct"] or 0))
+    return cands
+
+
+def mejor_oferta(ficha):
+    """Oferta nueva, de tienda de confianza, al mejor precio."""
+    # en AliExpress y Miravia todo es marketplace: no se puede descartar por eso
+    marketplace_ok = {"aliexpress", "miravia"}
+    validas = [o for o in ficha["ofertas"]
+               if o["condicion"] == "new"
+               and (not o["marketplace"] or o["tienda"] in marketplace_ok)
+               and o["tienda"] in tiendas.TIENDAS
+               and o["salida"]
+               and o["stock"] != "out"]
+    return validas[0] if validas else None
+
+
+def evaluar(cand):
+    """Verifica un candidato en la tienda. Devuelve dict o None."""
+    try:
+        ficha = precioreal.ficha(cand["url"])
+    except Exception as e:
+        return {"error": f"ficha precioreal: {type(e).__name__}", **cand}
+
+    of = mejor_oferta(ficha)
+    if not of:
+        return None
+
+    try:
+        final, html = tiendas.resolver(of["salida"])
+    except Exception as e:
+        return {"error": f"abrir tienda: {type(e).__name__}", **cand}
+
+    final = tiendas.limpiar(final)
+    precio = tiendas.precio_html(final, html)
+    anterior = tiendas.precio_anterior(final, html)
+
+    # AliExpress: solo si el envío sale de España
+    if of["tienda"] == "aliexpress":
+        texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).lower()
+        if not re.search(r"env[ií]o desde (espa|esp[a-z]*)|enviado desde (espa|esp)"
+                         r"|almac[eé]n (de )?espa|spain warehouse", texto):
+            return {"error": "AliExpress sin envío desde España confirmado", **cand}
+
+    # MediaMarkt: si no está disponible no muestra bloque de precio, así que
+    # el control de "sin precio" de más abajo ya lo descarta
+
+    if not precio:
+        return {"error": "sin precio en la ficha de la tienda", **cand}
+
+    # el precio de la tienda debe coincidir con el que anuncia precioreal
+    if abs(precio - of["precio"]) > max(0.5, of["precio"] * 0.03):
+        return {"error": f"precio distinto: precioreal {of['precio']:.2f} €, "
+                          f"tienda {precio:.2f} €", **cand}
+
+    # el nombre de precioreal a veces omite la plataforma ("Undisputed");
+    # si la tienda lo titula más completo, se usa el de la tienda
+    nombre = cand["nombre"]
+    try:
+        titulo_tienda = tiendas.titulo_producto(html)
+    except Exception:
+        titulo_tienda = None
+    if (titulo_tienda and nombre.lower() in titulo_tienda.lower()
+            and len(titulo_tienda) <= len(nombre) + 45):
+        nombre = titulo_tienda
+
+    return {
+        **cand,
+        "nombre": nombre,
+        "tienda": of["tienda"],
+        "tienda_precio": precio,
+        "tienda_anterior": anterior,
+        "envio_gratis": of["envio_gratis"],
+        "url_tienda": final,
+        "ficha": cand["url"],
+        "imagen": tiendas.imagen_de(html, final),
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--proponer", action="store_true")
+    ap.add_argument("--min", type=int, default=MIN_PCT)
+    ap.add_argument("--paginas", type=int, default=2)
+    ap.add_argument("--max", type=int, default=MAX_EVALUAR)
+    args = ap.parse_args()
+
+    cands = descubrir(args.min, args.paginas)
+    print(f"{len(cands)} candidatos con >={args.min}% (sin estar en Chollometro)\n")
+
+    validos = []
+    for cand in cands[:args.max]:
+        res = evaluar(cand)
+        if not res:
+            continue
+        if res.get("error"):
+            print(f"  ✗ {cand['nombre'][:45]:<45} {res['error'][:60]}")
+            continue
+        print(f"  ✓ {res['tienda']:<12} {res['tienda_precio']:>7.2f} € "
+              f"(-{res['pct']}%) {res['nombre'][:50]}")
+        validos.append(res)
+
+    print(f"\nverificados en tienda: {len(validos)}")
+    if not args.proponer or not validos:
+        for v in validos:
+            print(f"-{v['pct']}% {v['tienda_precio']:.2f} € {v['tienda']:<12} "
+                  f"{v['nombre'][:55]}")
+            print("   ", v["url_tienda"][:110])
+        return
+
+    for v in validos:
+        chk = revisar.revisar(v["nombre"], v["url_tienda"], v["tienda_precio"],
+                              v["tienda_anterior"], url_precioreal=v["ficha"],
+                              categoria="gaming")
+        print(f"\n== {v['nombre'][:55]} ({v['tienda']}) ==")
+        print(("✅ " if chk["ok"] else "❌ ") + chk["texto"].replace("\n", " | "))
+        if chk["ok"]:
+            print("ELEGIDO:", v["tienda"], v["tienda_precio"], v["url_tienda"])
+            return
+    print("\nninguno pasó el control")
+
+
+if __name__ == "__main__":
+    main()

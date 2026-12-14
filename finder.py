@@ -117,7 +117,21 @@ def precio_actual(url):
     else:
         soup = BeautifulSoup(r.text, "html.parser")
 
-    # 1) JSON-LD de producto
+    # 1) MediaMarkt: precio de venta y precio tachado en campos propios
+    #    (antes que el JSON-LD, que aquí devuelve el precio tachado)
+    if "mediamarkt." in url:
+        entero = soup.select_one('[data-test="branded-price-whole-value"]')
+        deci = soup.select_one('[data-test="branded-price-decimal-value"]')
+        if entero and deci:
+            izq = re.sub(r"\D", "", entero.get_text(strip=True))
+            der = re.sub(r"\D", "", deci.get_text(strip=True))
+            p = to_float(f"{izq}.{der}") if izq and der else None
+            tachado = soup.select_one('[data-test="mms-strike-price-type-xop"]')
+            ant = to_float(tachado.get_text(" ", strip=True)) if tachado else None
+            if p:
+                return p, ant
+
+    # 2) JSON-LD de producto
     for bloque in soup.find_all("script", type="application/ld+json"):
         try:
             datos = _json.loads(bloque.string or "")
@@ -133,7 +147,7 @@ def precio_actual(url):
             if p:
                 return p, None
 
-    # 2) microdatos / tiendas tipo Iskaypet
+    # 3) microdatos / tiendas tipo Iskaypet
     el = soup.select_one('[itemprop="price"]')
     if el:
         p = to_float(el.get("content") or el.get_text())

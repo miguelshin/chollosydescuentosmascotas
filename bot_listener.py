@@ -10,7 +10,10 @@ Uso: python bot_listener.py   (dejar en segundo plano)
 """
 import json
 import re
+import subprocess
+import sys
 import time
+from datetime import datetime
 from pathlib import Path
 
 import requests
@@ -20,11 +23,43 @@ import chollometro
 import finder
 import proponer
 import puente
+import revisar
 
 BASE = Path(__file__).parent
 PENDING = BASE / "data" / "pending.json"
 PROPUESTA = BASE / "data" / "propuesta.json"
 OFFSET = BASE / "data" / "tg_offset.json"
+BUSQUEDA = BASE / "data" / "ultima_busqueda.json"
+INTERVALO_BUSQUEDA = 20 * 60
+HORA_INICIO = 7
+HORA_FIN = 23
+
+
+def quizas_buscar():
+    """Lanza una pasada de búsqueda cada 20 min (07:00-23:00), de forma
+    secuencial: mientras busca no atiende botones, y viceversa. Así el
+    escáner y la publicación nunca usan Chrome a la vez."""
+    ahora = datetime.now()
+    if not (HORA_INICIO <= ahora.hour < HORA_FIN):
+        return
+    ultima = None
+    if BUSQUEDA.exists():
+        try:
+            ultima = datetime.fromisoformat(
+                json.loads(BUSQUEDA.read_text(encoding="utf-8"))["fecha"])
+        except Exception:
+            ultima = None
+    if ultima and (ahora - ultima).total_seconds() < INTERVALO_BUSQUEDA:
+        return
+    BUSQUEDA.write_text(json.dumps({"fecha": ahora.isoformat(timespec="seconds")}),
+                        encoding="utf-8")
+    try:
+        subprocess.run([sys.executable, str(BASE / "vigilar_ofertas.py"), "--una"],
+                       cwd=str(BASE), timeout=10 * 60)
+    except subprocess.TimeoutExpired:
+        pass
+    except Exception:
+        pass
 
 
 def cfg():
@@ -61,6 +96,29 @@ def descargar_pending_github():
         print("no se pudo sincronizar:", type(e).__name__)
 
 
+MOTIVOS = {
+    "ya_existe_mismo_precio": "hay una oferta activa al mismo precio en Chollometro",
+    "duplicada": "Chollometro la detecta como duplicada",
+    "listo": "llegué al final del formulario pero no pude confirmar el envío",
+    "error": "error durante el formulario de publicación",
+}
+
+
+def imagen_oferta(d):
+    """Imagen por defecto de la ficha de la tienda (si no viene guardada)."""
+    if d.get("imagen"):
+        return d["imagen"]
+    try:
+        import tiendas
+        if (d.get("tienda") or "").lower() in tiendas.NAVEGADOR:
+            _, html = tiendas.abrir(d["url"], espera_ms=3000)
+        else:
+            html = finder.fetch(d["url"], timeout=25).text
+        return tiendas.imagen_de(html, d["url"])
+    except Exception:
+        return None
+
+
 def verificar_y_publicar(token, chat, oferta_id):
     ofertas = cargar_ofertas()
     d = next((o for o in ofertas if o["id"] == oferta_id), None)
@@ -72,23 +130,35 @@ def verificar_y_publicar(token, chat, oferta_id):
         api(token, "sendMessage", chat_id=chat, text="No encuentro esa oferta.")
         return
 
-    # 1) sigue existiendo la página
+    # 1) sigue existiendo la página y el precio
     precio, _ = finder.precio_actual(d["url"])
     if not precio:
         api(token, "sendMessage", chat_id=chat,
             text="⚠️ No he podido comprobar el precio. No publico.")
         return
+    if abs(precio - float(d["precio"])) > 0.01:
+        # el precio cambió: se revisa con el precio real
+        d["precio"] = precio
 
-    # 2) duplicado
-    r = puente.enviar("buscar_chollo", q=" ".join(d["titulo"].split()[:4]))
-    titulos = [x.get("t", "") for x in (r.get("data") or [])] if r.get("ok") else []
-    palabras = [w for w in d["titulo"].lower().split() if len(w) > 3][:2]
-    if any(all(p in t.lower() for p in palabras) for t in titulos):
+    # 2) control: si la comprobación es reciente (misma URL y precio) se
+    #    reutiliza; si no, se repite entera (duplicado + buena oferta)
+    try:
+        chk = revisar.revisar(d["titulo"], d["url"], float(d["precio"]),
+                              d.get("precio_anterior"),
+                              categoria=d.get("categoria"),
+                              usar_cache_min=revisar.CACHE_MIN)
+    except Exception as e:
         api(token, "sendMessage", chat_id=chat,
-            text="⛔ Ya está publicada en Chollometro. No la subo.")
+            text=f"⚠️ No puedo comprobar duplicados ({type(e).__name__}). No publico.")
+        return
+
+    if not chk["ok"]:
+        api(token, "sendMessage", chat_id=chat,
+            text="⛔ No la publico:\n" + chk["texto"][:400])
         return
 
     # 3) publicar
+    img = imagen_oferta(d)
     if d.get("promo"):
         m = re.search(r"(\d{1,2})\s*%", d["promo"])
         pct = int(m.group(1)) if m else 20
@@ -103,17 +173,23 @@ def verificar_y_publicar(token, chat, oferta_id):
             "actual": chollometro.eur(par),
             "habitual": chollometro.eur(antes),
             "descripcion": descripcion_cupon(d),
+            "imagen": img,
         }
-        res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True)
+        res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True,
+                            dup_confirmado=True)
     else:
+        habitual = d.get("precio_habitual") or d.get("precio_anterior")
         cand = {
             "url": chollometro.url_limpia(d["url"]),
-            "titulo": f"{d['titulo'][:95]} por {chollometro.eur(d['precio'])} €",
+            "titulo": f"{d['titulo'][:95]} por {chollometro.eur(d['precio'])} €"
+                      f" en {proponer.nombre_tienda(d['tienda'])}",
             "actual": chollometro.eur(d["precio"]),
-            "habitual": chollometro.eur(d.get("precio_anterior") or ""),
-            "descripcion": chollometro.descripcion(d),
+            "habitual": chollometro.eur(habitual) if habitual else "",
+            "descripcion": d.get("descripcion") or chollometro.descripcion(d),
+            "imagen": img,
         }
-        res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True)
+        res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True,
+                            dup_confirmado=True)
 
     ok = res.get("ok")
     datos = res.get("data")
@@ -131,7 +207,13 @@ def verificar_y_publicar(token, chat, oferta_id):
             texto += f"\n\n🔗 {url_oferta}"
         api(token, "sendMessage", chat_id=chat, text=texto)
     else:
-        motivo = detalle.get("texto") or res.get("error") or "sin confirmación"
+        estado = detalle.get("estado")
+        motivo = (MOTIVOS.get(estado) or detalle.get("texto")
+                  or res.get("error") or f"sin confirmación ({estado})")
+        if estado == "duplicada" and detalle.get("precio_previo"):
+            motivo = (f"ya hay una oferta parecida a "
+                      f"{detalle['precio_previo']:.2f} € ({detalle.get('fecha') or '?'}) "
+                      f"y no somos claramente más baratos")
         api(token, "sendMessage", chat_id=chat,
             text=f"⚠️ No puedo confirmar la publicación.\n{motivo[:300]}")
 
@@ -196,6 +278,7 @@ def main():
 
     print("escuchando botones...")
     while True:
+        quizas_buscar()
         try:
             r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates",
                              params={"offset": offset, "timeout": 30}, timeout=45)

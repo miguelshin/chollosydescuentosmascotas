@@ -11,7 +11,7 @@ _Actualizado: 13/12/2026_
 - [x] Blog estático en `docs/` publicado con GitHub Pages
 - [x] Subida automática al repo (`push_git.py`)
 - [x] Workflow de GitHub Actions (búsqueda, blog, avisos, 6 publicaciones/día)
-- [x] Detección de promos condicionales (2ª unidad, packs) y descarte de códigos digitales
+- [x] Detección de promos condicionales (2ª unidad, packs) y de códigos de descarga (se publican indicándolo)
 - [x] Repo limpio (scripts de prueba en `_archivo/` local)
 
 ## Pendiente

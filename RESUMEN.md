@@ -50,7 +50,12 @@ PC (opcional, solo para Chollometro)
 | `plantilla.py` | Texto de las publicaciones del canal |
 | `publicar_diario.py` | Publica N ofertas en el canal |
 | `sitio.py` | Genera el blog en `docs/` |
-| `chollometro.py` + `enviar_chollometro.py` | Borradores de Chollometro (enlace limpio) |
+| `chollometro.py` | Borradores de Chollometro (enlace limpio) |
+| `revisar.py` | **Control obligatorio** de toda propuesta (duplicado + buena oferta) |
+| `duplicados.py` | Lee Chollometro y detecta ofertas ya publicadas (precio y fecha) |
+| `precioreal.py` | Histórico de precios: habitual 90 días, mínimo 2 años, días más baratos |
+| `chollos_switch2.py` | Busca juegos/accesorios de Switch 2 con bajada real |
+| `gaming.py` | Compara el mismo producto entre GAME, Miravia y PcComponentes |
 | `detalles.py` | Extrae tipo, animal, formato y marca del título |
 | `db.py` | SQLite: historial de precios, cupones, publicaciones |
 | `afiliados.py` | Genera enlaces de afiliado (Awin, Tradedoubler, Amazon) |
@@ -121,9 +126,16 @@ python verificar_repo.py             # estado del repo
   en Chollometro.
 - **`precio_anterior_real`**: precio tachado de la tienda (Amazon) → válido.
 - **Chollometro rechaza**:
-  - Rebajas permanentes o "habituales" (caso Hogwarts).
-  - Códigos de descarga (`Code In The Box`, clave Steam).
-  - Duplicados: **mismo producto + precio similar + reciente** (≤60 días).
+  - Rebajas permanentes o "habituales" (el precio es el de siempre).
+  - Cupones de un solo uso.
+- **Códigos de descarga: SÍ se aceptan** si son de tienda oficial
+  (Game Key Card, `Code in a box`). Hay ofertas activas con cientos de grados.
+  Lo que no se acepta son cupones de un solo uso ni claves de tiendas no fiables.
+  Al publicarlos, decirlo en el título y en la descripción (no es cartucho).
+- **Duplicados (regla oficial)**: mismo enlace = mismo chollo.
+  - Anterior con <1 mes: se queda la nueva solo si es >5% y >1 € más barata.
+  - Anterior con >1 mes: se queda la nueva si el precio cambia.
+  - Si la anterior estaba agotada: se queda la nueva.
 - **Chollometro está saturado** en videojuegos; el nicho de mascotas funciona mejor.
 
 ---

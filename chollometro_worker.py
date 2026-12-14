@@ -17,6 +17,7 @@ Uso: python chollometro_worker.py   (dejar en segundo plano)
 import json
 import re
 import time
+from datetime import datetime
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -28,6 +29,38 @@ RES = BASE / "data" / "cdp_result.json"
 PERFIL.mkdir(parents=True, exist_ok=True)
 
 ultimo = 0
+
+MESES_ES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
+            "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9,
+            "octubre": 10, "noviembre": 11, "diciembre": 12}
+
+
+def _dias_desde_texto(txt):
+    """'16 de noviembre' o 'hace 3 sem' -> días transcurridos."""
+    t = (txt or "").lower()
+    m = re.search(r"hace\s+(\d+)\s*(minuto|hora|d[ií]a|semana|mes|año)", t)
+    if m:
+        n, u = int(m.group(1)), m.group(2)
+        if "min" in u or "hora" in u:
+            return 0
+        if "dia" in u or "día" in u:
+            return n
+        if "sem" in u:
+            return n * 7
+        if "mes" in u:
+            return n * 30
+        return n * 365
+    m = re.search(r"(\d{1,2})\s+de\s+([a-záéíóú]+)", t)
+    if m and m.group(2) in MESES_ES:
+        ahora = datetime.now()
+        try:
+            f = datetime(ahora.year, MESES_ES[m.group(2)], int(m.group(1)))
+            if f > ahora:
+                f = datetime(ahora.year - 1, MESES_ES[m.group(2)], int(m.group(1)))
+            return (ahora - f).days
+        except ValueError:
+            return None
+    return None
 
 
 def responder(payload):
@@ -150,6 +183,95 @@ with sync_playwright() as p:
                     textos: [...document.querySelectorAll('label,h1,h2,h3,legend')]
                         .map(e=>e.textContent.trim()).filter(Boolean).slice(0,30)
                 })""")
+            elif accion == "html_url":
+                page.goto(orden["url"], wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(int(orden.get("espera_ms") or 3000))
+                if orden.get("scroll"):
+                    for _ in range(3):
+                        page.mouse.wheel(0, 1400)
+                        page.wait_for_timeout(500)
+                data = {"url": page.url, "html": page.content()[:3000000]}
+            elif accion in ("ofertas_chollo", "tarjetas_chollo"):
+                from urllib.parse import quote_plus
+                page.goto(f"https://www.chollometro.com/search?q={quote_plus(orden['q'])}",
+                          wait_until="domcontentloaded")
+                page.wait_for_timeout(3000)
+                data = page.evaluate("""() => [...document.querySelectorAll('.threadListCard')]
+                    .map(c => {
+                        const q = s => c.querySelector(s);
+                        const txt = e => e ? (e.textContent || '').replace(/\\s+/g, ' ').trim() : null;
+                        const a = q('a.thread-title');
+                        const precio = q('.thread-price')
+                            || [...c.querySelectorAll('span[class*="text--b"]')]
+                                 .find(e => e.textContent.includes('€'));
+                        const tachado = q('.text--lineThrough');
+                        const badge = q('.textBadge');
+                        const tienda = q('a[data-t="merchantLink"]');
+                        const temp = q('.vote-temp');
+                        const chip = q('.chip span');
+                        const img = q('img.thread-image');
+                        const m = tachado ? txt(tachado).match(/([\\d.]+,\\d{2})/) : null;
+                        return {
+                            titulo: txt(a),
+                            href: a ? a.getAttribute('href') : null,
+                            precio_txt: txt(precio),
+                            anterior_txt: m ? m[1] : null,
+                            badge: txt(badge),
+                            tienda: txt(tienda),
+                            temperatura: txt(temp),
+                            estado: txt(chip),
+                            imagen: img ? img.getAttribute('src') : null,
+                            texto: txt(c)
+                        };
+                    }).filter(o => o.titulo && o.precio_txt)""")
+            elif accion == "html_cards":
+                from urllib.parse import quote_plus
+                page.goto(f"https://www.chollometro.com/search?q={quote_plus(orden['q'])}",
+                          wait_until="domcontentloaded")
+                page.wait_for_timeout(3000)
+                idx = orden.get("indices") or [0, 1, 2]
+                data = page.evaluate("""(idx) => {
+                    const cs = [...document.querySelectorAll('.threadListCard')];
+                    return idx.map(i => cs[i] ? cs[i].outerHTML : null);
+                }""", idx)
+            elif accion == "diag_chollo":
+                from urllib.parse import quote_plus
+                page.goto(f"https://www.chollometro.com/search?q={quote_plus(orden['q'])}",
+                          wait_until="domcontentloaded")
+                page.wait_for_timeout(3000)
+                data = page.evaluate("""() => {
+                    const titulos = [...document.querySelectorAll('a.thread-title')];
+                    return {
+                        tarjetas: document.querySelectorAll('.threadListCard').length,
+                        titulos: titulos.length,
+                        detalle: titulos.map(a => {
+                            const c = a.closest('[class*="threadListCard"], [class*="thread"]');
+                            return {
+                                titulo: (a.textContent||'').trim().slice(0,45),
+                                padre: c ? c.className : null,
+                                tiene_precio: !!a.parentElement.parentElement.querySelector('.thread-price')
+                            };
+                        })
+                    };
+                }""")
+            elif accion == "html_chollo":
+                from urllib.parse import quote_plus
+                page.goto(f"https://www.chollometro.com/search?q={quote_plus(orden['q'])}",
+                          wait_until="domcontentloaded")
+                page.wait_for_timeout(3000)
+                data = page.evaluate("""() => {
+                    const as = [...document.querySelectorAll('a[href*="/ofertas/"]')];
+                    const out = [];
+                    for (const a of as.slice(0, 3)) {
+                        let c = a;
+                        for (let i = 0; i < 5 && c; i++) {
+                            c = c.parentElement;
+                            if (c && c.textContent.trim().length > 90) break;
+                        }
+                        out.push(c ? c.outerHTML : a.outerHTML);
+                    }
+                    return out;
+                }""")
             elif accion == "comparar_chollo":
                 from urllib.parse import quote_plus
                 q = orden["q"]
@@ -265,17 +387,20 @@ with sync_playwright() as p:
                             return False
 
                         dup = False
-                        for texto in tarjetas:
-                            tl = texto.lower()
-                            if not all(p in tl for p in palabras):
-                                continue
-                            m = re.search(r"(\d+[.,]\d{2})\s*€", texto)
-                            if not m:
-                                continue
-                            precio_existente = float(m.group(1).replace(",", "."))
-                            if precio_obj and abs(precio_existente - precio_obj) > max(0.6, precio_obj * 0.05):
-                                continue
-                            if _reciente(texto):
+                        if not orden.get("dup_confirmado"):
+                            for texto in tarjetas:
+                                tl = texto.lower()
+                                if not all(p in tl for p in palabras):
+                                    continue
+                                # una oferta terminada no cuenta como duplicado
+                                if "terminó" in tl:
+                                    continue
+                                m = re.search(r"(\d+[.,]\d{2})\s*€", texto)
+                                if not m:
+                                    continue
+                                precio_existente = float(m.group(1).replace(",", "."))
+                                if precio_obj and abs(precio_existente - precio_obj) > max(0.6, precio_obj * 0.05):
+                                    continue
                                 dup = True
                                 break
 
@@ -295,10 +420,54 @@ with sync_playwright() as p:
                         page.get_by_role("button", name="¡Empecemos!").first.click(timeout=8000)
                         page.wait_for_timeout(6000)
 
-                        txt = page.inner_text("body").lower()
-                        if "ya se ha publicado" in txt or "duplicad" in txt:
-                            resumen.append({"url": cand["url"], "estado": "duplicada"})
-                            continue
+                        # Aviso de duplicado: se aplica la regla de Chollometro.
+                        #   - anterior con más de 1 mes  -> se publica la nueva
+                        #   - nuestra >5% y >1 € más barata -> se publica la nueva
+                        aviso = page.evaluate("""() => {
+                            const t = document.body.innerText;
+                            if (!/ya se ha publicado|ya esté publicado|duplicad/i.test(t))
+                                return null;
+                            const m = t.match(/([\\d.]+(?:,\\d{2})?)\\s*€\\s*([^\\n]{2,25}?)\\s*(?:Publicado|Actualizado)?\\s*(?:el|hace)\\s*([^\\n]{2,30})/);
+                            return {
+                                precio: m ? m[1] : null,
+                                tienda: m ? m[2].trim() : null,
+                                fecha: m ? m[3].trim() : null
+                            };
+                        }""")
+                        if aviso:
+                            previo = None
+                            try:
+                                previo = float(aviso["precio"].replace(".", "")
+                                               .replace(",", "."))
+                            except Exception:
+                                previo = None
+                            permitido = False
+                            # más de 1 mes desde la anterior
+                            dias = _dias_desde_texto(aviso.get("fecha"))
+                            if dias is not None and dias > 31:
+                                permitido = True
+                            # o claramente más barata (>5% y >1 €)
+                            if (previo and precio_obj
+                                    and (previo - precio_obj) > max(1.0, previo * 0.05)):
+                                permitido = True
+                            if permitido:
+                                try:
+                                    page.get_by_text(
+                                        "No, continuar con el siguiente paso"
+                                    ).first.click(timeout=6000)
+                                    page.wait_for_timeout(4000)
+                                except Exception:
+                                    resumen.append({"url": cand["url"],
+                                                    "estado": "duplicada",
+                                                    "precio_previo": previo,
+                                                    "fecha": aviso.get("fecha")})
+                                    continue
+                            else:
+                                resumen.append({"url": cand["url"],
+                                                "estado": "duplicada",
+                                                "precio_previo": previo,
+                                                "fecha": aviso.get("fecha")})
+                                continue
 
                         t = page.get_by_placeholder(
                             "Indica de qué producto o promoción se trata.").first
@@ -327,6 +496,47 @@ with sync_playwright() as p:
 
                         page.get_by_role("button", name="Siguiente").first.click(timeout=6000)
                         page.wait_for_timeout(2500)     # galería
+                        imagenes_antes = page.evaluate(
+                            "() => document.querySelectorAll("
+                            "'.threadSubmission-gallery--thumbnail img').length")
+                        imagen_anadida = False
+                        if orden.get("imagen") and not imagenes_antes:
+                            try:
+                                campo = page.locator('input[name="url"]').first
+                                campo.click(timeout=5000)
+                                campo.type(orden["imagen"], delay=8)
+                                page.wait_for_timeout(900)
+                                page.locator(
+                                    'button[data-t="uploadImgViaUrl"]'
+                                ).first.click(timeout=5000)
+                                page.wait_for_timeout(4000)
+                                imagen_anadida = page.evaluate(
+                                    "() => document.querySelectorAll("
+                                    "'.threadSubmission-gallery--thumbnail img')"
+                                    ".length") > 0
+                            except Exception:
+                                imagen_anadida = False
+                            # plan B: si la web no pudo descargarla por URL,
+                            # la descargamos aqui y subimos el archivo
+                            if not imagen_anadida:
+                                try:
+                                    import requests as _rq
+                                    ext = ".png" if ".png" in orden["imagen"].lower() else ".jpg"
+                                    ruta = BASE / "data" / f"img_subida_{int(time.time())}{ext}"
+                                    resp = _rq.get(orden["imagen"], timeout=25,
+                                                   headers={"User-Agent": "Mozilla/5.0"})
+                                    if resp.status_code == 200 and len(resp.content) > 1500:
+                                        ruta.write_bytes(resp.content)
+                                        page.set_input_files(
+                                            'input[type="file"][name="files[]"]',
+                                            str(ruta))
+                                        page.wait_for_timeout(5000)
+                                        imagen_anadida = page.evaluate(
+                                            "() => document.querySelectorAll("
+                                            "'.threadSubmission-gallery--thumbnail img')"
+                                            ".length") > 0
+                                except Exception:
+                                    pass
                         page.get_by_role("button", name="Siguiente").first.click(timeout=6000)
                         page.wait_for_timeout(2500)     # descripción
                         page.locator(".tiptap").first.click(timeout=6000)
@@ -359,15 +569,24 @@ with sync_playwright() as p:
                                 };
                             }""")
                             resumen.append({"url": cand["url"], "estado": "enviado",
+                                            "imagenes_antes": imagenes_antes,
+                                            "imagen_anadida": imagen_anadida,
                                             **info})
                             break
 
                         page.screenshot(path=str(BASE / "data" / "revision_auto.png"),
                                         full_page=True)
                         resumen.append({"url": cand["url"], "estado": "listo",
-                                        "titulo": cand["titulo"]})
+                                        "titulo": cand["titulo"],
+                                        "imagenes_antes": imagenes_antes,
+                                        "imagen_anadida": imagen_anadida})
                         break
                     except Exception as e:
+                        try:
+                            page.screenshot(path=str(BASE / "data" / "error_auto.png"),
+                                            full_page=False)
+                        except Exception:
+                            pass
                         resumen.append({"url": cand.get("url"), "estado": "error",
                                         "detalle": f"{type(e).__name__}"})
                         continue
@@ -501,6 +720,76 @@ with sync_playwright() as p:
             elif accion == "state":                data = {"url": page.url, "titulo": page.title(),
                         "logueado": page.get_by_text("Inicia sesión", exact=True).count() == 0,
                         "texto": page.inner_text("body")[:400]}
+            elif accion == "probe_galeria":
+                page.goto("https://www.chollometro.com/", wait_until="domcontentloaded")
+                page.wait_for_timeout(1800)
+                page.get_by_text("Comparte", exact=True).first.click(timeout=8000)
+                page.wait_for_timeout(2200)
+                page.get_by_text("Oferta o promoción", exact=True).first.click(timeout=8000)
+                page.wait_for_timeout(2200)
+                page.locator("#link").first.click(timeout=6000)
+                page.locator("#link").first.type(orden["url"], delay=15)
+                page.wait_for_timeout(700)
+                page.get_by_role("button", name="¡Empecemos!").first.click(timeout=8000)
+                page.wait_for_timeout(6000)
+                try:
+                    seguir = page.get_by_text("No, continuar con el siguiente paso")
+                    if seguir.count():
+                        seguir.first.click(timeout=5000)
+                        page.wait_for_timeout(4000)
+                except Exception:
+                    pass
+                t = page.get_by_placeholder(
+                    "Indica de qué producto o promoción se trata.").first
+                t.click(); t.fill(""); page.wait_for_timeout(250)
+                t.type(orden.get("titulo", "Prueba"), delay=12)
+                page.wait_for_timeout(600)
+                precios = page.get_by_placeholder("0.00")
+                precios.nth(0).click(); precios.nth(0).fill("")
+                page.wait_for_timeout(250)
+                precios.nth(0).type("10.00", delay=40)
+                page.wait_for_timeout(400)
+                precios.nth(1).click(); precios.nth(1).fill("")
+                page.wait_for_timeout(250)
+                precios.nth(1).type("20.00", delay=40)
+                page.wait_for_timeout(600)
+                page.evaluate("""() => {
+                    const c=[...document.querySelectorAll('button,label,span,div')]
+                        .filter(e=>e.textContent.trim()==='Online');
+                    if(c.length) c[c.length-1].click();
+                }""")
+                page.wait_for_timeout(900)
+                page.get_by_role("button", name="Siguiente").first.click(timeout=6000)
+                page.wait_for_timeout(3500)
+                antes = page.evaluate(
+                    "() => document.querySelectorAll("
+                    "'.threadSubmission-gallery--thumbnail img').length")
+                despues = antes
+                error_img = None
+                if orden.get("imagen"):
+                    try:
+                        campo = page.locator('input[name="url"]').first
+                        campo.click(timeout=5000)
+                        campo.type(orden["imagen"], delay=8)
+                        page.wait_for_timeout(900)
+                        page.locator(
+                            'button[data-t="uploadImgViaUrl"]'
+                        ).first.click(timeout=5000)
+                        page.wait_for_timeout(4000)
+                        despues = page.evaluate(
+                            "() => document.querySelectorAll("
+                            "'.threadSubmission-gallery--thumbnail img').length")
+                    except Exception as e:
+                        error_img = f"{type(e).__name__}: {e}"
+                data = {
+                    "url": page.url,
+                    "imagenes_antes": antes,
+                    "imagenes_despues": despues,
+                    "error_imagen": error_img,
+                    "textos": [e for e in page.evaluate(
+                        "() => [...document.querySelectorAll('p,label,span')]"
+                        ".map(e => (e.textContent || '').trim())") if e][-8:],
+                }
             elif accion == "goto":
                 page.goto(orden["url"], wait_until="domcontentloaded")
                 page.wait_for_timeout(1800)
