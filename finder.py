@@ -302,10 +302,8 @@ def variantes_iskaypet(url):
             if not m:
                 continue
             promo = None
-            pm = re.search(r"(-?\d{1,2}\s*%\s*(?:en\s*2[ªa]\s*ud[^,]*)|\d{1,2}\s*%\s*o\s*\d{1,2}\s*%)",
-                           aria, re.I)
-            if pm:
-                promo = pm.group(1)
+            if "promoción disponible" in aria.lower():
+                promo = aria.split("Promoción disponible", 1)[1].strip(" ,")
             out.append({"formato": m.group(1), "precio": to_float(m.group(2)),
                         "promo": promo})
     except Exception:

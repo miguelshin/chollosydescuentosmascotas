@@ -389,7 +389,29 @@
   "avisada": true,
   "formato": "3 kg",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 24.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 47.48,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 63.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 121.58,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "51f0aabaa197",
@@ -410,7 +432,29 @@
   "avisada": true,
   "formato": "3 kg",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 24.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 47.48,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 66.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 127.28,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "ccd2c00796d7",
@@ -431,7 +475,24 @@
   "avisada": true,
   "formato": "3 kg",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 23.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 57.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 110.18,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "8edba0dbb738",
@@ -3253,16 +3314,48 @@
   "titulo": "Pro Plan Adult Sterilized Pavo Pienso para gatos",
   "url": "https://www.tiendanimal.es/pro-plan-adult-sterilized-pavo-pienso-para-gatos/PRO12171894_M.html",
   "precio": 5.29,
-  "precio_anterior": null,
-  "descuento": null,
+  "precio_anterior": 6.22,
+  "descuento": 15,
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwb163b600/images/comida_gatos_purina_cat_purina_pro_plan_adult_sterilised_pavo_PRO12171894_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
-  "promo": "¡14% o 7% dto!",
+  "promo": null,
   "canal": "nicho",
   "avisada": true,
-  "formato": "400 g"
+  "formato": null,
+  "variantes": [
+   {
+    "formato": "400 g",
+    "precio": 5.29,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "1.5 kg",
+    "precio": 17.29,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 29.69,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 58.19,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 64.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 127.38,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "f09dda06e029",
@@ -3278,9 +3371,32 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g",
+  "formato": null,
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "85 g",
+    "precio": 6.97,
+    "promo": "-25% Dto."
+   },
+   {
+    "formato": "85 g",
+    "precio": 17.59,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 31.89,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 46.49,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "0d38d64e3463",
@@ -3298,7 +3414,19 @@
   "canal": "nicho",
   "avisada": true,
   "formato": "1.5 kg",
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "1.5 kg",
+    "precio": 11.39,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "2.8 kg",
+    "precio": 17.79,
+    "promo": "-15%>79€"
+   }
+  ]
  },
  {
   "id": "375da1f8e611",
@@ -3314,7 +3442,35 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "10 L"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "10 L",
+    "precio": 9.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "10 L",
+    "precio": 18.98,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "10 L",
+    "precio": 26.97,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "20 L",
+    "precio": 17.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "20 L",
+    "precio": 34.18,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "4e0ac3c316bd",
@@ -3330,7 +3486,51 @@
   "estado": "descartada",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "60 g",
+    "precio": 1.29,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "60 g",
+    "precio": 2.53,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "60 g",
+    "precio": 4.95,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "60 g",
+    "precio": 7.28,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 4.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "200 g",
+    "precio": 12.66,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 17.24,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 25.32,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "f093969ac3f4",
@@ -3346,7 +3546,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "4 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "4 kg",
+    "precio": 55.69,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 109.15,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 90.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 178.34,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "d35c8cb7e77e",
@@ -3362,7 +3585,25 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "40 g"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "40 g",
+    "precio": 1.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "40 g",
+    "precio": 7.64,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "40 g",
+    "precio": 11.22,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "033666f62f5d",
@@ -3378,7 +3619,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2.5 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2.5 kg",
+    "precio": 19.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "2.5 kg",
+    "precio": 37.98,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 64.99,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 123.48,
+    "promo": "-20% Dto."
+   }
+  ]
  },
  {
   "id": "f7100e57ec2d",
@@ -3412,7 +3676,25 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "85 g",
+    "precio": 5.59,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "85 g",
+    "precio": 16.1,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 31.53,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "eac6d545c236",
@@ -3428,7 +3710,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 44.09,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 86.42,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 91.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 179.32,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "795f932d7da1",
@@ -3444,7 +3749,45 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 19.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "5.6 kg",
+    "precio": 36.19,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "5.6 kg",
+    "precio": 70.93,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "12.2 kg",
+    "precio": 52.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "12.2 kg",
+    "precio": 103.86,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "18 kg",
+    "precio": 89.99,
+    "promo": "-15% Dto."
+   },
+   {
+    "formato": "18 kg",
+    "precio": 176.38,
+    "promo": "-15% Dto."
+   }
+  ]
  },
  {
   "id": "a20f71fbc3ce",
@@ -3463,7 +3806,29 @@
   "avisada": true,
   "formato": "3 kg",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 8.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 17.08,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "15 kg",
+    "precio": 19.99,
+    "promo": null
+   },
+   {
+    "formato": "15 kg",
+    "precio": 37.98,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "6bf1a0d37e9e",
@@ -3479,7 +3844,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 24.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 47.48,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 67.99,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 129.18,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "64da9c7fcc57",
@@ -3495,7 +3883,40 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "4.3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "4.3 kg",
+    "precio": 12.09,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "4.3 kg",
+    "precio": 23.7,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "8.6 kg",
+    "precio": 20.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "8.6 kg",
+    "precio": 40.16,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "17.2 kg",
+    "precio": 35.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "17.2 kg",
+    "precio": 70.54,
+    "promo": "-20% Dto."
+   }
+  ]
  },
  {
   "id": "8a9c9606018c",
@@ -3511,7 +3932,40 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "1.5 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "1.5 kg",
+    "precio": 21.19,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "1.5 kg",
+    "precio": 41.53,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 45.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 90.14,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 77.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 152.86,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "0ff1e383889a",
@@ -3527,7 +3981,41 @@
   "estado": "descartada",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 27.59,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "2 kg",
+    "precio": 54.08,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 36.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 71.52,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 74.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 146.98,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "faf5df451bfd",
@@ -3543,7 +4031,40 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 19.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "6 kg",
+    "precio": 46.69,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 73.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 144.04,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "17 kg",
+    "precio": 99.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "17 kg",
+    "precio": 195.98,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "0a84e573a0c7",
@@ -3559,7 +4080,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "85 g",
+    "precio": 1.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "85 g",
+    "precio": 17.52,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 34.33,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 67.23,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "e0e6940667ce",
@@ -3575,7 +4119,35 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 27.09,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "6 kg",
+    "precio": 61.79,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "6 kg",
+    "precio": 121.11,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 91.39,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 179.12,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "2130df65c48e",
@@ -3591,7 +4163,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 19.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 37.98,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "15 kg",
+    "precio": 57.99,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "15 kg",
+    "precio": 110.18,
+    "promo": "-20% Dto."
+   }
+  ]
  },
  {
   "id": "d1f765d897ef",
@@ -3607,7 +4202,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2.5 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2.5 kg",
+    "precio": 18.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "2.5 kg",
+    "precio": 36.08,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 55.99,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 106.38,
+    "promo": "-20% Dto."
+   }
+  ]
  },
  {
   "id": "b7087c20cf42",
@@ -3621,10 +4239,27 @@
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwa3e64233/images/TK-Pet-Arena-Aglomerante-Grey-de-Bentonita-para-gatos_TKP46053_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
   "estado": "pendiente",
-  "promo": "¡14% o 7% dto!",
+  "promo": null,
   "canal": "nicho",
   "avisada": true,
-  "formato": "15 kg"
+  "formato": null,
+  "variantes": [
+   {
+    "formato": "15 kg",
+    "precio": 13.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "15 kg",
+    "precio": 26.58,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "15 kg",
+    "precio": 37.77,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "380082bd8d4f",
@@ -3643,7 +4278,29 @@
   "avisada": true,
   "chollometro": true,
   "formato": "3 kg",
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 8.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "15 kg",
+    "precio": 25.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "15 kg",
+    "precio": 49.38,
+    "promo": "¡Pack Ahorro!"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 17.08,
+    "promo": "¡Pack Ahorro!"
+   }
+  ]
  },
  {
   "id": "926c187eae79",
@@ -3659,7 +4316,35 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "10 L"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "10 L",
+    "precio": 9.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "10 L",
+    "precio": 18.98,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "10 L",
+    "precio": 26.97,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "20 L",
+    "precio": 17.99,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "20 L",
+    "precio": 34.18,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "23cde3381698",
@@ -3694,7 +4379,30 @@
   "avisada": true,
   "motivo": "duplicada",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "formato": "10 kg",
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 44.09,
+    "promo": null
+   },
+   {
+    "formato": "3 kg",
+    "precio": 86.42,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 91.49,
+    "promo": "-20% en 2ª ud."
+   },
+   {
+    "formato": "10 kg",
+    "precio": 179.32,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "822cb3b0f679",
@@ -3712,7 +4420,30 @@
   "canal": "nicho",
   "avisada": true,
   "motivo": "duplicada",
-  "propuesta": true
+  "propuesta": true,
+  "formato": "3 kg",
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 24.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 47.48,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 67.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 129.18,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "ee152d21740a",
@@ -3729,7 +4460,40 @@
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "400 g"
+  "formato": "2 kg",
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "400 g",
+    "precio": 4.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "2 kg",
+    "precio": 16.99,
+    "promo": "-50% en 2ª ud."
+   },
+   {
+    "formato": "4 kg",
+    "precio": 29.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "4 kg",
+    "precio": 56.98,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 44.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "10 kg",
+    "precio": 85.48,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "0c8be0d5f668",
@@ -3746,7 +4510,30 @@
   "promo": "pack ahorro",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": "4 kg",
+  "variantes": [
+   {
+    "formato": "4 kg",
+    "precio": 55.69,
+    "promo": null
+   },
+   {
+    "formato": "4 kg",
+    "precio": 109.15,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 90.99,
+    "promo": null
+   },
+   {
+    "formato": "12 kg",
+    "precio": 178.34,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "c1b31264cca2",
@@ -3765,7 +4552,40 @@
   "avisada": true,
   "motivo": "duplicada",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "formato": "10 kg",
+  "variantes": [
+   {
+    "formato": "1.5 kg",
+    "precio": 21.19,
+    "promo": null
+   },
+   {
+    "formato": "1.5 kg",
+    "precio": 41.53,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 45.99,
+    "promo": null
+   },
+   {
+    "formato": "4 kg",
+    "precio": 90.14,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 77.99,
+    "promo": "-20% en 2ª ud."
+   },
+   {
+    "formato": "10 kg",
+    "precio": 152.86,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "a2ec35e5b132",
@@ -3781,7 +4601,40 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "4.3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "4.3 kg",
+    "precio": 12.09,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "4.3 kg",
+    "precio": 23.7,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "8.6 kg",
+    "precio": 20.49,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "8.6 kg",
+    "precio": 32.78,
+    "promo": "-20% Dto."
+   },
+   {
+    "formato": "17.2 kg",
+    "precio": 37.79,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "17.2 kg",
+    "precio": 60.46,
+    "promo": "-20% Dto."
+   }
+  ]
  },
  {
   "id": "7e749106f486",
@@ -3798,7 +4651,39 @@
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": "2 kg",
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 21.89,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "2 kg",
+    "precio": 42.9,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "6 kg",
+    "precio": 46.29,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "6 kg",
+    "precio": 90.73,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 73.39,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 143.84,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "06327a7c2fe9",
@@ -3815,7 +4700,29 @@
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2.5 kg"
+  "formato": "2.5 kg",
+  "variantes": [
+   {
+    "formato": "2.5 kg",
+    "precio": 21.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "2.5 kg",
+    "precio": 41.78,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 64.99,
+    "promo": "¡Regalo!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 123.48,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "d77ff260f2e2",
@@ -3831,7 +4738,40 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "10 L"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "10 L",
+    "precio": 7.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "10 L",
+    "precio": 15.18,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "10 L",
+    "precio": 21.57,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "16 L",
+    "precio": 10.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "16 L",
+    "precio": 16.48,
+    "promo": "-25% Dto."
+   },
+   {
+    "formato": "16 L",
+    "precio": 29.67,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "21d331d92d07",
@@ -3847,7 +4787,46 @@
   "estado": "descartada",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 19.49,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "5.6 kg",
+    "precio": 36.19,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "5.6 kg",
+    "precio": 70.93,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12.2 kg",
+    "precio": 52.99,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "12.2 kg",
+    "precio": 103.86,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "18 kg",
+    "precio": 89.99,
+    "promo": "-15% Dto."
+   },
+   {
+    "formato": "18 kg",
+    "precio": 176.38,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "0ba975f63729",
@@ -3864,7 +4843,29 @@
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": "2 kg",
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 22.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "2 kg",
+    "precio": 43.68,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "7 kg",
+    "precio": 45.99,
+    "promo": "¡Regalo!"
+   },
+   {
+    "formato": "7 kg",
+    "precio": 87.38,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "646b03a4ebe9",
@@ -3881,7 +4882,24 @@
   "promo": "40% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "10 L"
+  "formato": "10 L",
+  "variantes": [
+   {
+    "formato": "10 L",
+    "precio": 12.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "10 L",
+    "precio": 24.68,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "10 L",
+    "precio": 35.07,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "0558f61d6855",
@@ -3898,7 +4916,40 @@
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": "2 kg",
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 19.99,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "6 kg",
+    "precio": 46.69,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 73.49,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 144.04,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "17 kg",
+    "precio": 99.99,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "17 kg",
+    "precio": 195.98,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "f270afd5fe48",
@@ -3914,7 +4965,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 19.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 37.98,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 51.99,
+    "promo": "-15% Dto."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 98.78,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "2902899fbc1d",
@@ -3930,7 +5004,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 19.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 37.98,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 54.99,
+    "promo": "-15% Dto."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 104.48,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "838d28c5380a",
@@ -3946,7 +5043,40 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 27.59,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "2 kg",
+    "precio": 54.08,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 36.49,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "4 kg",
+    "precio": 71.52,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "10 kg",
+    "precio": 74.99,
+    "promo": "-25% Dto."
+   },
+   {
+    "formato": "10 kg",
+    "precio": 146.98,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "5a1af953df03",
@@ -3963,7 +5093,35 @@
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": "2 kg",
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 27.09,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "6 kg",
+    "precio": 61.79,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "6 kg",
+    "precio": 121.11,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 91.39,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "11.4 kg",
+    "precio": 179.12,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "1b7033b2dd23",
@@ -3980,7 +5138,34 @@
   "promo": "pack ahorro",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": "2 kg",
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 27.49,
+    "promo": null
+   },
+   {
+    "formato": "7 kg",
+    "precio": 61.49,
+    "promo": null
+   },
+   {
+    "formato": "7 kg",
+    "precio": 120.52,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "14 kg",
+    "precio": 99.99,
+    "promo": null
+   },
+   {
+    "formato": "14 kg",
+    "precio": 195.98,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "2a1db4f584ec",
@@ -3997,9 +5182,41 @@
   "promo": "20% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "1.5 kg",
+  "formato": "12 kg",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "variantes": [
+   {
+    "formato": "1.5 kg",
+    "precio": 17.49,
+    "promo": null
+   },
+   {
+    "formato": "1.5 kg",
+    "precio": 34.28,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "4 kg",
+    "precio": 40.49,
+    "promo": null
+   },
+   {
+    "formato": "4 kg",
+    "precio": 79.36,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 83.99,
+    "promo": "-20% en 2ª ud."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 164.62,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "21266ef69d42",
@@ -4016,7 +5233,24 @@
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2 kg"
+  "formato": "2 kg",
+  "variantes": [
+   {
+    "formato": "2 kg",
+    "precio": 21.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "7 kg",
+    "precio": 42.99,
+    "promo": "¡Regalo!"
+   },
+   {
+    "formato": "7 kg",
+    "precio": 81.68,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "12ff4b78d9e3",
@@ -4033,7 +5267,29 @@
   "promo": "pack ahorro",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": "85 g",
+  "variantes": [
+   {
+    "formato": "85 g",
+    "precio": 6.99,
+    "promo": null
+   },
+   {
+    "formato": "85 g",
+    "precio": 13.42,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 26.28,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 47.99,
+    "promo": null
+   }
+  ]
  },
  {
   "id": "ff5e81904f0f",
@@ -4050,7 +5306,29 @@
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": "85 g",
+  "variantes": [
+   {
+    "formato": "85 g",
+    "precio": 9.29,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "85 g",
+    "precio": 17.84,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 34.93,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 68.37,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "6c75aac1d298",
@@ -4066,7 +5344,50 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "60 g"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "60 g",
+    "precio": 1.29,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "60 g",
+    "precio": 2.53,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "60 g",
+    "precio": 3.87,
+    "promo": "-25% Dto."
+   },
+   {
+    "formato": "60 g",
+    "precio": 7.28,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 4.49,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "200 g",
+    "precio": 12.66,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 17.24,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 25.32,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "89cfd3bd69f2",
@@ -4083,7 +5404,25 @@
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "formato": "40 g",
+  "variantes": [
+   {
+    "formato": "40 g",
+    "precio": 1.99,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "40 g",
+    "precio": 7.64,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "40 g",
+    "precio": 11.22,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "8e084455bcf2",
@@ -4132,15 +5471,38 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "3 kg",
+    "precio": 17.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 34.18,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 42.99,
+    "promo": "-15% Dto."
+   },
+   {
+    "formato": "12 kg",
+    "precio": 81.68,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "e10dbde6f45d",
   "tienda": "kiwoko",
   "titulo": "Sanicat Cumpling Arena Aglomerante sin perfume para gatos",
   "url": "https://www.kiwoko.com/gatos/arenas-y-accesorios/arenas/aglomerante-bentonita/sanicat-cumpling-arena-aglomerante-sin-perfume-para-gatos/SAN80193_M.html",
-  "precio": 7.49,
-  "precio_anterior": 9.36,
+  "precio": 7.69,
+  "precio_anterior": 9.61,
   "descuento": 20,
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw1da4b191/images/higiene_gatos_sanicat_arena_clumping_SAN80193_M_ind_1.jpg?sw=275&sh=275&sm=fit",
@@ -4148,7 +5510,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "10 L"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "10 L",
+    "precio": 7.69,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "10 L",
+    "precio": 15.07,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "16 L",
+    "precio": 14.99,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "16 L",
+    "precio": 23.98,
+    "promo": "-20% Dto."
+   }
+  ]
  },
  {
   "id": "e7bd7dbd7a83",
@@ -4164,7 +5549,35 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "1.25 kg"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "1.25 kg",
+    "precio": 14.19,
+    "promo": "-30% dto. 2ª ud."
+   },
+   {
+    "formato": "3 kg",
+    "precio": 29.99,
+    "promo": "¡Regalo!"
+   },
+   {
+    "formato": "3 kg",
+    "precio": 58.78,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "7 kg",
+    "precio": 54.99,
+    "promo": "-15% Dto."
+   },
+   {
+    "formato": "7 kg",
+    "precio": 107.78,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "febeaadf488a",
@@ -4181,7 +5594,29 @@
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
-  "formato": "2.5 kg"
+  "formato": "2.5 kg",
+  "variantes": [
+   {
+    "formato": "2.5 kg",
+    "precio": 19.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "2.5 kg",
+    "precio": 37.98,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 58.99,
+    "promo": "¡Regalo!"
+   },
+   {
+    "formato": "12 kg",
+    "precio": 112.08,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "323c537a919d",
@@ -4197,7 +5632,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "400 g"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "400 g",
+    "precio": 2.99,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "400 g",
+    "precio": 34.8,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "400 g",
+    "precio": 48.08,
+    "promo": "¡+ de 30% dto!"
+   },
+   {
+    "formato": "400 g",
+    "precio": 132.04,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "d8bf74c667e9",
@@ -4213,7 +5671,30 @@
   "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "85 g",
+    "precio": 1.29,
+    "promo": "-40% dto. 2ª ud."
+   },
+   {
+    "formato": "85 g",
+    "precio": 11.61,
+    "promo": "-25% Dto."
+   },
+   {
+    "formato": "85 g",
+    "precio": 29.41,
+    "promo": "¡Pack ahorro!"
+   },
+   {
+    "formato": "85 g",
+    "precio": 56.97,
+    "promo": "¡Pack ahorro!"
+   }
+  ]
  },
  {
   "id": "d9f6726f36e4",
@@ -5524,7 +7005,51 @@
   "fecha": "2026-12-13T21:35:22",
   "estado": "pendiente",
   "anterior_estimado": true,
-  "canal": "nicho"
+  "canal": "nicho",
+  "formato": null,
+  "promo": null,
+  "variantes": [
+   {
+    "formato": "60 g",
+    "precio": 1.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "60 g",
+    "precio": 2.92,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "60 g",
+    "precio": 5.72,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "60 g",
+    "precio": 8.4,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 4.49,
+    "promo": "-15%>79€"
+   },
+   {
+    "formato": "200 g",
+    "precio": 12.66,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 17.24,
+    "promo": "¡Envío gratis!"
+   },
+   {
+    "formato": "200 g",
+    "precio": 25.32,
+    "promo": "¡Envío gratis!"
+   }
+  ]
  },
  {
   "id": "f4f616d26ce9",

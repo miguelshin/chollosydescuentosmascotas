@@ -167,9 +167,13 @@ def descripcion(d):
     variantes = d.get("variantes") or []
     if len(variantes) > 1:
         lineas = []
-        for v in variantes[:5]:
-            if v.get("precio"):
-                lineas.append(f"{v['formato']} a {eur(v['precio'])} €")
+        for v in variantes[:6]:
+            if not v.get("precio"):
+                continue
+            trozo = f"{v['formato']} a {eur(v['precio'])} €"
+            if v.get("promo"):
+                trozo += f" ({v['promo']})"
+            lineas.append(trozo)
         if lineas:
             partes.append("Precios por tamaño en la ficha: " + "; ".join(lineas) + ".")
     if a["etapa"]:
