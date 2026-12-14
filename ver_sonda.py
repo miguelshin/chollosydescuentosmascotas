@@ -40,3 +40,5 @@ log = requests.get(f"{raiz}/actions/jobs/{job['id']}/logs", headers=h,
 for linea in log.splitlines():
     if "RESULTADO" in linea:
         print(linea.split("RESULTADO", 1)[1].strip()[:160])
+    elif "PW " in linea:
+        print(linea.split("PW ", 1)[1].strip()[:160])
