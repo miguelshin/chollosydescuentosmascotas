@@ -47,9 +47,27 @@ def guardar_ofertas(ofertas):
                        encoding="utf-8")
 
 
+def descargar_pending_github():
+    """Trae data/pending.json del repo (para propuestas creadas en Actions)."""
+    try:
+        c = yaml.safe_load((BASE / "config.yaml").read_text(encoding="utf-8"))["github"]
+        url = (f"https://raw.githubusercontent.com/{c['owner']}/{c['repo']}/"
+               f"{c.get('branch', 'main')}/data/pending.json")
+        r = requests.get(url, timeout=20)
+        if r.status_code == 200:
+            PENDING.write_text(r.text, encoding="utf-8")
+            print("pending sincronizado desde GitHub")
+    except Exception as e:
+        print("no se pudo sincronizar:", type(e).__name__)
+
+
 def verificar_y_publicar(token, chat, oferta_id):
     ofertas = cargar_ofertas()
     d = next((o for o in ofertas if o["id"] == oferta_id), None)
+    if not d:
+        descargar_pending_github()
+        ofertas = cargar_ofertas()
+        d = next((o for o in ofertas if o["id"] == oferta_id), None)
     if not d:
         api(token, "sendMessage", chat_id=chat, text="No encuentro esa oferta.")
         return

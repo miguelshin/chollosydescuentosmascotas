@@ -88,14 +88,13 @@ def main():
                              -(d.get("descuento") or 0)))
 
     for d in cand[:8]:
-        # comparar con lo que ya hay en Chollometro
+        # comparar con lo que ya hay en Chollometro (si el PC está disponible)
         r = puente.enviar("comparar_chollo",
                           q=" ".join(d["titulo"].split()[:4]),
-                          precio=float(d["precio"]))
+                          precio=float(d["precio"]), espera=10)
         info = r.get("data") or {}
         if not r.get("ok"):
-            print("error consultando Chollometro, se omite")
-            continue
+            info = {}   # sin PC: se propone igualmente, sin comparación
 
         if info.get("existe") and not info.get("mas_barato"):
             print(f"ya existe y no somos más baratos: {d['titulo'][:45]}")
@@ -115,7 +114,9 @@ def main():
 
         texto = ("¿Publicamos esta en Chollometro?\n\n" + texto_oferta(d) + nota
                  + f"\n\n🔗 Oferta original:\n{d['url']}"
-                 + "\n\nAl pulsar Publicar comprobaré precio y duplicado otra vez.")
+                 + "\n\n🖥️ Si tu PC está apagado, el botón no responderá: "
+                   "copia el borrador y publícalo a mano."
+                 + "\nAl pulsar Publicar comprobaré precio y duplicado otra vez.")
         kb = {"inline_keyboard": [[
             {"text": "✅ Publicar", "callback_data": f"pub:{d['id']}"},
             {"text": "⏭ Otra", "callback_data": "otra"},

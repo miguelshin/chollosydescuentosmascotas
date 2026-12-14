@@ -46,9 +46,14 @@ jobs:
         continue-on-error: true
         run: python sitio.py
 
-      - name: Borradores de Chollometro
+      - name: Propuestas para Chollometro
         continue-on-error: true
-        run: python enviar_chollometro.py --n 3 --verificar
+        run: |
+          python proponer.py
+          sleep 3
+          python proponer.py
+          sleep 3
+          python proponer.py
 
       - name: Guardar estado y blog
         if: always()

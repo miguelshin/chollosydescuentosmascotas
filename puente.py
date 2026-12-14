@@ -9,7 +9,7 @@ CMD = BASE / "data" / "cdp_cmd.json"
 RES = BASE / "data" / "cdp_result.json"
 
 
-def enviar(accion, **params):
+def enviar(accion, espera=300, **params):
     """Envía una orden y espera el resultado. Devuelve dict ok/data/error."""
     actual = 0
     if CMD.exists():
@@ -21,7 +21,7 @@ def enviar(accion, **params):
     CMD.write_text(json.dumps({"id": nuevo, "action": accion, **params},
                               ensure_ascii=False), encoding="utf-8")
 
-    for _ in range(600):           # hasta 5 minutos
+    for _ in range(int(espera * 2)):
         time.sleep(0.5)
         if not RES.exists():
             continue
