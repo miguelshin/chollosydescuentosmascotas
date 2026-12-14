@@ -57,15 +57,11 @@ def titulo_chollo(d):
     if formato and formato.lower() not in nombre.lower():
         nombre = f"{nombre} ({formato})"
 
-    if len(nombre) > 90:
-        nombre = nombre[:87].rsplit(" ", 1)[0] + "..."
-
-    precio = eur(d["precio"])
-    tienda = TIENDAS.get(d["tienda"], d["tienda"].capitalize())
-    if d.get("precio_anterior"):
-        antes = eur(d["precio_anterior"])
-        return f"{nombre} por {precio}€ (antes {antes}€) en {tienda}"
-    return f"{nombre} por {precio}€ en {tienda}"
+    if len(nombre) > 110:
+        nombre = nombre[:107].rsplit(" ", 1)[0] + "..."
+    # Formato que pide Chollometro: SOLO el nombre del producto.
+    # Nada de "(antes XX,XX €)", ni tienda, ni texto promocional.
+    return nombre
 
 
 CONSEJOS = {

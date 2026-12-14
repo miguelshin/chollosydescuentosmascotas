@@ -109,57 +109,41 @@ def _es_digital(titulo):
 
 
 def descripcion_gaming(d, chk):
-    """Descripción para publicar en Chollometro (sin la cabecera del borrador)."""
+    """Descripción breve y concreta (sin plantilla repetitiva)."""
     v = chk.get("precioreal") or {}
     tienda = nombre_tienda(d.get("tienda"))
     precio = d["precio"]
     habitual, de_tienda = habitual_de(d, chk)
+    partes = []
 
-    lineas = []
-    pct_tienda = round((1 - precio / habitual) * 100) if habitual and habitual > precio else None
-    if pct_tienda:
+    if habitual and habitual > precio:
+        pct = round((1 - precio / habitual) * 100)
         if de_tienda:
-            lineas.append(f"• Precio de la tienda: {chollometro.eur(precio)} € frente a "
-                          f"{chollometro.eur(habitual)} € ({pct_tienda}% menos).")
+            partes.append(f"En {tienda} está a {chollometro.eur(precio)} €, "
+                          f"un {pct}% menos que su precio anterior "
+                          f"({chollometro.eur(habitual)} €).")
         else:
-            lineas.append(f"• Precio habitual (mediana de los últimos 90 días en las "
-                          f"tiendas que seguimos): {chollometro.eur(habitual)} €. "
-                          f"Ahora está un {pct_tienda}% por debajo.")
+            partes.append(f"Ahora cuesta {chollometro.eur(precio)} €, un {pct}% "
+                          f"por debajo de su precio habitual "
+                          f"({chollometro.eur(habitual)} €).")
 
     minimo = v.get("minimo_2a")
-    if minimo:
-        if abs(minimo - precio) <= 0.05:
-            lineas.append("• precioreal lo registra como el precio más bajo de los "
-                          "últimos 2 años para esta versión.")
-        elif minimo < precio:
-            txt = f"• Mínimo de los últimos 2 años: {chollometro.eur(minimo)} €"
-            if v.get("fecha_minimo"):
-                txt += f" ({v['fecha_minimo']})"
-            lineas.append(txt + ".")
-
-    dias = v.get("dias_mas_barato")
-    if dias is not None:
-        if dias == 0:
-            lineas.append("• Es el precio más bajo de los últimos 90 días.")
-        elif dias <= 3:
-            lineas.append(f"• Solo {dias} de los últimos 90 días estuvo más barato.")
+    if minimo and abs(minimo - precio) <= 0.05:
+        partes.append("Es su precio más bajo registrado en los últimos dos años.")
+    elif minimo and minimo < precio:
+        fecha = f" ({v['fecha_minimo']})" if v.get("fecha_minimo") else ""
+        partes.append(f"Su mínimo de los últimos dos años fue "
+                      f"{chollometro.eur(minimo)} €{fecha}.")
 
     if "game key" in (d["titulo"] or "").lower():
-        lineas.append("• Game Key Card: incluye un código de descarga, no un "
-                      "cartucho. Hay que descargarlo en la consola.")
-    elif _es_digital(d["titulo"]) and "game key" not in (d["titulo"] or "").lower():
-        lineas.append("• Formato digital: se entrega un código de descarga "
-                      "para la consola, no un cartucho.")
+        partes.append("Ojo: es un código de descarga, no un cartucho.")
+    elif _es_digital(d["titulo"]):
+        partes.append("Es la versión digital (código de descarga).")
 
-    mejor = v.get("mejor_nueva")
-    if mejor and mejor.get("tienda") and mejor["tienda"] != d.get("tienda"):
-        lineas.append(f"• Mejor precio entre las tiendas que sigue precioreal: "
-                      f"{chollometro.eur(mejor['precio'])} € en "
-                      f"{nombre_tienda(mejor['tienda'])}.")
+    if tienda and not d.get("envio_gratis"):
+        partes.append("Envío no incluido.")
 
-    envio = "" if d.get("envio_gratis") else " (envío no incluido)"
-    return (f"En {tienda}{envio}.\n\n" + "\n".join(lineas)
-            + "\n\nPrecio comprobado hoy y puede variar.")
+    return " ".join(partes) + " Precio comprobado hoy."
 
 
 def texto_gaming(d, chk):
@@ -175,15 +159,12 @@ def texto_gaming(d, chk):
             x in nombre.lower() for x in ("código", "codigo", "game key", "digital")):
         sufijo = " (código de descarga)"
 
-    cola = f" por {chollometro.eur(precio)}€"
-    if habitual and habitual > precio:
-        cola += f" (antes {chollometro.eur(habitual)}€)"
-    cola += f" en {tienda}"
-
-    margen = 140 - len(sufijo) - len(cola)
+    # Título solo con el nombre del producto (+ formato si aporta algo).
+    # Sin precio, sin "(antes …)" y sin tienda: lo pide el formato de Chollometro.
+    margen = 125 - len(sufijo)
     if len(nombre) > margen:
         nombre = nombre[:margen].rsplit(" ", 1)[0].rstrip(" ,-")
-    titulo = nombre + sufijo + cola
+    titulo = nombre + sufijo
 
     return (f"TÍTULO ({len(titulo)}/140):\n{titulo}\n\n"
             f"PRECIO ACTUAL:\n{chollometro.eur(precio)}\n\n"
