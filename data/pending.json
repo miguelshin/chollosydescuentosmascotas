@@ -3444,7 +3444,8 @@
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "3 kg"
+  "formato": "3 kg",
+  "chollometro": true
  },
  {
   "id": "6bf1a0d37e9e",

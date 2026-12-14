@@ -327,8 +327,19 @@ with sync_playwright() as p:
                                         .includes('compartir una oferta'));
                                 if(b.length) b[b.length-1].click();
                             }""")
-                            page.wait_for_timeout(5000)
-                            resumen.append({"url": cand["url"], "estado": "enviado"})
+                            page.wait_for_timeout(6000)
+                            info = page.evaluate("""() => {
+                                const links=[...document.querySelectorAll(
+                                    'a[href*="/ofertas/"]')].map(a=>a.href);
+                                const texto=document.body.innerText;
+                                return {
+                                    url_oferta: links[0] || null,
+                                    moderacion: /en moderaci[oó]n|siendo revisad|en revisi[oó]n/i.test(texto),
+                                    texto: texto.slice(0, 220)
+                                };
+                            }""")
+                            resumen.append({"url": cand["url"], "estado": "enviado",
+                                            **info})
                             break
 
                         page.screenshot(path=str(BASE / "data" / "revision_auto.png"),

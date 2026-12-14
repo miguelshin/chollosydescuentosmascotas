@@ -116,14 +116,24 @@ def verificar_y_publicar(token, chat, oferta_id):
         res = puente.enviar("flujo_auto", candidatos=[cand], publicar=True)
 
     ok = res.get("ok")
-    if ok:
+    datos = res.get("data")
+    detalle = datos[0] if isinstance(datos, list) and datos else (datos or {})
+    enviado = bool(ok and detalle.get("estado") == "enviado")
+    url_oferta = detalle.get("url_oferta")
+
+    if enviado:
         d["chollometro"] = True
         guardar_ofertas(ofertas)
-        api(token, "sendMessage", chat_id=chat,
-            text=f"✅ Publicada en Chollometro y enviada a moderación:\n{d['titulo'][:80]}")
+        aviso = ("✅ Publicada y enviada a moderación"
+                 if detalle.get("moderacion") else "✅ Publicada")
+        texto = f"{aviso}:\n{d['titulo'][:80]}"
+        if url_oferta:
+            texto += f"\n\n🔗 {url_oferta}"
+        api(token, "sendMessage", chat_id=chat, text=texto)
     else:
+        motivo = detalle.get("texto") or res.get("error") or "sin confirmación"
         api(token, "sendMessage", chat_id=chat,
-            text=f"❌ Fallo al publicar: {res.get('error')}")
+            text=f"⚠️ No puedo confirmar la publicación.\n{motivo[:300]}")
 
 
 def detalles_nombre(d):
