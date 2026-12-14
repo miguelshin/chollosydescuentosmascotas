@@ -116,7 +116,8 @@
   "imagen": null,
   "fecha_publicada": "2026-12-10T20:34:39",
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "38d8faf52e7a",
@@ -151,7 +152,8 @@
   "imagen": null,
   "fecha_publicada": "2026-12-10T20:34:47",
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "05ea30319eae",
@@ -183,7 +185,8 @@
   "imagen": null,
   "fecha_publicada": "2026-12-10T20:34:45",
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "18906ee2ae0c",
@@ -201,7 +204,8 @@
   "imagen": null,
   "fecha_publicada": "2026-12-10T20:34:42",
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "f94c5664d570",
@@ -315,7 +319,8 @@
   "imagen": null,
   "fecha_publicada": "2026-12-10T20:34:41",
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "334576f0c271",
@@ -348,7 +353,8 @@
   "palabra_clave": "cepillo perro",
   "avisada": true,
   "publicada": true,
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "d69eca957550",
@@ -382,7 +388,8 @@
   "promo": "50% en la 2ª unidad",
   "avisada": true,
   "formato": "3 kg",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "51f0aabaa197",
@@ -402,7 +409,8 @@
   "promo": "50% en la 2ª unidad",
   "avisada": true,
   "formato": "3 kg",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "ccd2c00796d7",
@@ -422,7 +430,8 @@
   "promo": "50% en la 2ª unidad",
   "avisada": true,
   "formato": "3 kg",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "8edba0dbb738",
@@ -1412,7 +1421,8 @@
   "precio_minimo": null,
   "minimo_historico": false,
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "2645cb7bcbc9",
@@ -1522,7 +1532,8 @@
   "precio_minimo": null,
   "minimo_historico": false,
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "b39cc129057b",
@@ -1544,7 +1555,8 @@
   "avisada": true,
   "publicada": true,
   "mensaje_id": 22,
-  "fecha_publicada": "2026-12-12T18:28:02"
+  "fecha_publicada": "2026-12-12T18:28:02",
+  "propuesta": true
  },
  {
   "id": "b6af7834cb02",
@@ -2336,7 +2348,8 @@
   "minimo_historico": false,
   "chollometro": true,
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "propuesta": true
  },
  {
   "id": "2c56d75e469f",
@@ -2355,7 +2368,8 @@
   "precio_minimo": null,
   "minimo_historico": false,
   "chollometro": true,
-  "avisada": true
+  "avisada": true,
+  "propuesta": true
  },
  {
   "id": "a57ec1032004",
@@ -3265,7 +3279,8 @@
   "canal": "nicho",
   "avisada": true,
   "formato": "85 g",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "0d38d64e3463",
@@ -3282,7 +3297,8 @@
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "1.5 kg"
+  "formato": "1.5 kg",
+  "propuesta": true
  },
  {
   "id": "375da1f8e611",
@@ -3379,7 +3395,8 @@
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "formato": "1.5 kg"
+  "formato": "1.5 kg",
+  "propuesta": true
  },
  {
   "id": "3448fbc168ea",
@@ -3445,7 +3462,8 @@
   "canal": "nicho",
   "avisada": true,
   "formato": "3 kg",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "6bf1a0d37e9e",
@@ -3624,7 +3642,8 @@
   "canal": "nicho",
   "avisada": true,
   "chollometro": true,
-  "formato": "3 kg"
+  "formato": "3 kg",
+  "propuesta": true
  },
  {
   "id": "926c187eae79",
@@ -3674,7 +3693,8 @@
   "canal": "nicho",
   "avisada": true,
   "motivo": "duplicada",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "822cb3b0f679",
@@ -3691,7 +3711,8 @@
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
-  "motivo": "duplicada"
+  "motivo": "duplicada",
+  "propuesta": true
  },
  {
   "id": "ee152d21740a",
@@ -3743,7 +3764,8 @@
   "canal": "nicho",
   "avisada": true,
   "motivo": "duplicada",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "a2ec35e5b132",
@@ -3976,7 +3998,8 @@
   "canal": "nicho",
   "avisada": true,
   "formato": "1.5 kg",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "21266ef69d42",
@@ -5517,7 +5540,8 @@
   "estado": "pendiente",
   "anterior_estimado": true,
   "canal": "nicho",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "a3c951661364",
@@ -5534,7 +5558,8 @@
   "promo": "30% en la 2ª unidad",
   "formato": "4 kg",
   "canal": "nicho",
-  "chollometro": true
+  "chollometro": true,
+  "propuesta": true
  },
  {
   "id": "1d9f5af5285e",

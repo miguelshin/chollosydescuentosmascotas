@@ -163,6 +163,15 @@ def descripcion(d):
         partes.append(f"El precio y la promoción corresponden al formato "
                       f"{a['formato']}; en la ficha hay otros tamaños con sus "
                       f"propios precios.")
+
+    variantes = d.get("variantes") or []
+    if len(variantes) > 1:
+        lineas = []
+        for v in variantes[:5]:
+            if v.get("precio"):
+                lineas.append(f"{v['formato']} a {eur(v['precio'])} €")
+        if lineas:
+            partes.append("Precios por tamaño en la ficha: " + "; ".join(lineas) + ".")
     if a["etapa"]:
         partes.append(f"Indicado para: {', '.join(a['etapa'])}.")
 

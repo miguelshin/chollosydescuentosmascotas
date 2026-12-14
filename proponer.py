@@ -75,6 +75,7 @@ def main():
     cand = [d for d in ofertas
             if d.get("categoria") == "mascotas"
             and not d.get("chollometro")
+            and not d.get("propuesta")
             and not d.get("publicada")
             and d["id"] not in ya
             and (not permitidas or d.get("tienda") in permitidas)
@@ -96,9 +97,21 @@ def main():
         if not r.get("ok"):
             info = {}   # sin PC: se propone igualmente, sin comparación
 
-        if info.get("existe") and not info.get("mas_barato"):
-            print(f"ya existe y no somos más baratos: {d['titulo'][:45]}")
-            continue
+        # duplicado real: mismo enlace de tienda, o título+precio parecido y reciente
+        if info.get("existe"):
+            fecha = (info.get("fecha") or "").lower()
+            vieja = bool(re.search(r"(hace\s+[3-9]\s+mes|hace\s+\d+\s+año|hace\s+1\s+año)", fecha))
+            mismo = info.get("mismo_enlace")
+            parecido = False
+            try:
+                p_exist = float(info.get("precio") or 0)
+                parecido = p_exist and abs(p_exist - float(d["precio"])) <= max(0.6, float(d["precio"]) * 0.05)
+            except Exception:
+                pass
+            if (mismo or parecido) and not vieja and not info.get("mas_barato"):
+                print(f"ya existe ({'mismo enlace' if mismo else 'mismo precio'}): "
+                      f"{d['titulo'][:45]}")
+                continue
 
         nota = ""
         if info.get("existe") and info.get("mas_barato"):
@@ -135,6 +148,13 @@ def main():
         if d["id"] not in enviadas:
             enviadas.append(d["id"])
         ENVIADAS.write_text(json.dumps(enviadas), encoding="utf-8")
+
+        # marcar en la bandeja (esto sí se sincroniza con GitHub)
+        for o in ofertas:
+            if o["id"] == d["id"]:
+                o["propuesta"] = True
+        PENDING.write_text(json.dumps(ofertas, ensure_ascii=False, indent=1),
+                           encoding="utf-8")
         return
 
     print("No hay ofertas nuevas que proponer.")

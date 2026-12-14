@@ -680,6 +680,9 @@ def buscar_iskaypet(cfg_tienda, q):
                 d = make_deal(nombre, titulo, url_p, precio, ant, desc,
                               imagen=imagen)
                 if d:
+                    vars_ = variantes_iskaypet(url_p)
+                    if len(vars_) > 1:
+                        d["variantes"] = vars_[:8]
                     if promo:
                         d["promo"] = promo
                         m_pct = re.search(r"(\d{1,2})", promo)

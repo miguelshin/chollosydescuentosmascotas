@@ -172,22 +172,39 @@ with sync_playwright() as p:
                     url = "https://www.chollometro.com" + candidatos[0]["h"]
                     page.goto(url, wait_until="domcontentloaded")
                     page.wait_for_timeout(2500)
-                    importes = page.evaluate("""() => {
-                        const t = document.body.innerText;
-                        return (t.match(/\\d{1,3}[.,]\\d{2}\\s*€/g) || []).slice(0, 6);
+                    datos_pag = page.evaluate("""() => {
+                        const texto = document.body.innerText;
+                        const importes = (texto.match(/\\d{1,3}[.,]\\d{2}\\s*€/g) || []).slice(0, 6);
+                        const externo = [...document.querySelectorAll('a[href^="http"]')]
+                            .map(a => a.href)
+                            .filter(h => !h.includes('chollometro.com'))
+                            .find(h => /kiwoko|tiendanimal|amazon\\.|zooplus|medpets/i.test(h)) || null;
+                        const fecha = (texto.match(/Publicado ([^\\n]{0,40})/i) || [])[1] || null;
+                        return {importes, externo, fecha};
                     }""")
                     precios = []
-                    for imp in importes:
+                    for imp in datos_pag.get("importes", []):
                         try:
                             precios.append(float(imp.replace("€", "").replace(".", "")
                                                  .replace(",", ".").strip()))
                         except Exception:
                             pass
                     precio_existente = min(precios) if precios else None
+
+                    def limpia(u):
+                        if not u:
+                            return ""
+                        return re.sub(r"^https?://(www\.)?", "", u.split("?")[0]).rstrip("/")
+
+                    mismo_enlace = bool(datos_pag.get("externo")
+                                        and limpia(datos_pag["externo"]) == limpia(orden.get("url")))
                     mas_barato = bool(precio_existente and precio_obj
                                       and precio_obj <= precio_existente * 0.92)
                     data = {"existe": True, "titulo": candidatos[0]["t"][:90],
                             "precio": precio_existente, "mas_barato": mas_barato,
+                            "mismo_enlace": mismo_enlace,
+                            "enlace": datos_pag.get("externo"),
+                            "fecha": datos_pag.get("fecha"),
                             "url": url}
             elif accion == "buscar_chollo":
                 from urllib.parse import quote_plus
