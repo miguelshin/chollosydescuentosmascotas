@@ -329,11 +329,14 @@ with sync_playwright() as p:
                             }""")
                             page.wait_for_timeout(6000)
                             info = page.evaluate("""() => {
+                                const href = location.href;
                                 const links=[...document.querySelectorAll(
                                     'a[href*="/ofertas/"]')].map(a=>a.href);
                                 const texto=document.body.innerText;
+                                const propia = href.includes('/ofertas/')
+                                    ? href : null;
                                 return {
-                                    url_oferta: links[0] || null,
+                                    url_oferta: propia || links[0] || null,
                                     moderacion: /en moderaci[oó]n|siendo revisad|en revisi[oó]n/i.test(texto),
                                     texto: texto.slice(0, 220)
                                 };
