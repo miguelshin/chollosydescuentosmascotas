@@ -155,6 +155,12 @@ def descubrir(min_pct=MIN_PCT, paginas=2, desde=1):
 
 def mejor_oferta(ficha):
     """Oferta nueva, de tienda de confianza, al mejor precio."""
+    validas = ofertas_validas(ficha)
+    return validas[0] if validas else None
+
+
+def ofertas_validas(ficha):
+    """Ofertas de la ficha que merece la pena verificar, de más barata a más cara."""
     # en AliExpress y Miravia todo es marketplace: no se puede descartar por eso
     marketplace_ok = {"aliexpress", "miravia"}
     validas = [o for o in ficha["ofertas"]
@@ -163,20 +169,11 @@ def mejor_oferta(ficha):
                and o["tienda"] in tiendas.TIENDAS
                and o["salida"]
                and o["stock"] != "out"]
-    return validas[0] if validas else None
+    return validas
 
 
-def evaluar(cand):
-    """Verifica un candidato en la tienda. Devuelve dict o None."""
-    try:
-        ficha = precioreal.ficha(cand["url"])
-    except Exception as e:
-        return {"error": f"ficha precioreal: {type(e).__name__}", **cand}
-
-    of = mejor_oferta(ficha)
-    if not of:
-        return None
-
+def _validar_oferta(cand, of):
+    """Abre la tienda de esta oferta y devuelve dict con el resultado."""
     try:
         final, html = tiendas.resolver(of["salida"])
     except Exception as e:
@@ -214,13 +211,14 @@ def evaluar(cand):
                          r"|almac[eé]n (de )?espa|spain warehouse", texto):
             return {"error": "AliExpress sin envío desde España confirmado", **cand}
 
-    # MediaMarkt: si no está disponible no muestra bloque de precio, así que
-    # el control de "sin precio" de más arriba ya lo descarta
-
     # el nombre de precioreal a veces omite la plataforma ("Undisputed");
-    # si la tienda lo titula más completo, se usa el de la tienda
+    # solo se amplía con el de la tienda si el candidato NO trae ya plataforma
+    # (si no, "Mario Wonder - Nintendo Switch" pasaría a "...Switch 2 Edition")
     nombre = cand["nombre"]
-    if (titulo_tienda and nombre.lower() in titulo_tienda.lower()
+    trae_plataforma = any(x in nombre.lower() for x in
+                          ("switch", "ps5", "ps4", "playstation", "xbox", "nintendo"))
+    if (not trae_plataforma and titulo_tienda
+            and nombre.lower() in titulo_tienda.lower()
             and len(titulo_tienda) <= len(nombre) + 45):
         nombre = titulo_tienda
 
@@ -235,6 +233,27 @@ def evaluar(cand):
         "ficha": cand["url"],
         "imagen": tiendas.imagen_de(html, final),
     }
+
+
+def evaluar(cand):
+    """Verifica un candidato en la tienda. Prueba las ofertas de la ficha de
+    más barata a más cara hasta que una se confirme en la tienda real."""
+    try:
+        ficha = precioreal.ficha(cand["url"])
+    except Exception as e:
+        return {"error": f"ficha precioreal: {type(e).__name__}", **cand}
+
+    validas = ofertas_validas(ficha)
+    if not validas:
+        return None
+
+    ultimo = None
+    for of in validas[:4]:
+        res = _validar_oferta(cand, of)
+        if not res.get("error"):
+            return res
+        ultimo = res
+    return ultimo
 
 
 def main():
