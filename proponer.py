@@ -194,12 +194,50 @@ def _gancho(titulo):
     return ""
 
 
+def _tipo_producto(titulo):
+    t = (titulo or "").lower()
+    for claves, tipo in (
+            (("aspirador", "roborock", "roomba", "dreame"), "aspiradora"),
+            (("televisor", "smart tv", "bravia", "qled", "qned"), "televisor"),
+            (("portátil", "portatil", "notebook", "macbook", "omnibook"), "portátil"),
+            (("móvil", "movil", "5g", "smartphone", "iphone", "galaxy"), "móvil"),
+            (("tablet", "ipad"), "tablet"),
+            (("monitor",), "monitor"),
+            (("auricular", "altavoz", "soundbar"), "audio"),
+            (("mando", "cargador", "funda", "webcam"), "accesorio"),
+            (("consola",), "consola")):
+        if any(c in t for c in claves):
+            return tipo
+    return "videojuego"
+
+
 def descripcion_gaming(d, chk):
     """Descripción breve, con gancho y en positivo (para retocar a mano)."""
     v = chk.get("precioreal") or {}
     tienda = nombre_tienda(d.get("tienda"))
     precio = d["precio"]
     habitual, de_tienda = habitual_de(d, chk)
+
+    # 1) capa de IA: una descripción distinta y concreta para cada producto
+    try:
+        import ia as _ia
+        if _ia.disponible():
+            texto_ia = _ia.descripcion(d["titulo"], {
+                "precio": chollometro.eur(precio),
+                "habitual": chollometro.eur(habitual) if habitual else None,
+                "minimo": (chollometro.eur(v["minimo_2a"])
+                           if v.get("minimo_2a") else None),
+                "tienda": tienda,
+                "envio_gratis": d.get("envio_gratis"),
+                "digital": _es_digital(d["titulo"]),
+                "tipo": _tipo_producto(d["titulo"]),
+            })
+            if texto_ia:
+                return texto_ia
+    except Exception:
+        pass
+
+    # 2) respaldo sin IA: plantilla por tipo de producto
     partes = []
 
     gancho = _gancho(d["titulo"])
