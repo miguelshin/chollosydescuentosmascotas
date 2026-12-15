@@ -113,14 +113,20 @@ def en_silencio(ahora=None):
 
 
 def avisar(token, chat, texto):
-    """Mensaje informativo al chat privado (búsquedas y resultados)."""
-    try:
-        requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                      json={"chat_id": chat, "text": texto,
-                            "disable_web_page_preview": True},
-                      timeout=20)
-    except Exception as e:
-        log(f"no pude avisar: {type(e).__name__}")
+    """Mensaje informativo al chat privado (buscando / nada encontrado)."""
+    for intento in range(3):
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                              json={"chat_id": chat, "text": texto,
+                                    "disable_web_page_preview": True},
+                              timeout=20)
+            if r.status_code == 200:
+                return True
+            log(f"avisar: HTTP {r.status_code}")
+        except Exception as e:
+            log(f"no pude avisar ({type(e).__name__}), intento {intento + 1}")
+        time.sleep(2 + intento)
+    return False
 
 
 def pasada(token, chat):
