@@ -164,16 +164,27 @@ def main():
         return
 
     token, chat = proponer.cargar_cfg()
+    from vigilar_ofertas import avisar
+    try:
+        from zoneinfo import ZoneInfo
+        hora = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%H:%M")
+    except Exception:
+        hora = datetime.now().strftime("%H:%M")
+    avisar(token, chat, f"🔎 Buscando ofertas (nube)… ({hora})")
     try:
         cands = ofertas_tech.descubrir(args.min, args.paginas, args.desde)
     except Exception as e:
         log(f"descubrir falló: {type(e).__name__}")
+        avisar(token, chat, "— No se encontró nada (nube): fallo al buscar.")
         return
     log(f"{len(cands)} candidatos")
     estado["pagina"] = (args.desde + args.paginas - 1) % 20 + 1
     guardar_estado(estado)
     if not cands:
+        avisar(token, chat, "— No se encontró nada (nube) que pase el filtro.")
         return
+
+    enviadas = 0
 
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
@@ -262,8 +273,12 @@ def main():
             estado["ultima"] = d["fecha"]
             guardar_estado(estado)
             log(f"propuesta enviada: {of['tienda']} {precio:.2f} € {nombre[:50]}")
+            enviadas += 1
 
         browser.close()
+
+    if enviadas == 0:
+        avisar(token, chat, "— No se encontró nada (nube) que pase el filtro.")
 
 
 if __name__ == "__main__":
