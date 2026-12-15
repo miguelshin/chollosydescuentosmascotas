@@ -7375,5 +7375,22 @@
   "fecha": "2026-12-15T12:54:04",
   "estado": "pendiente",
   "propuesta": true
+ },
+ {
+  "id": "c583742638f5",
+  "tienda": "mediamarkt",
+  "titulo": "Acer Aspire Lite 15",
+  "url": "https://www.mediamarkt.es/es/product/_portatil-acer-aspire-lite-15-al15-48p-r6r1-156-full-hd-amd-ryzentm-7-5825u-8gb-ram-512gb-ssd-radeontm-onboard-graphics-sin-so-sin-cargador-1624376.html",
+  "precio": 371.07,
+  "precio_anterior": null,
+  "precio_habitual": 499.0,
+  "descuento": null,
+  "categoria": "gaming",
+  "descripcion": "Este Acer Aspire Lite 15 es un equipo versátil y equilibrado que viene de perlas para teletrabajar o estudiar a diario sin gastar de más. Ahora mismo te lo llevas con un descuento del 26%, lo que supone un ahorro directo de casi 128 euros respecto a su precio habitual. Además, el envío a casa te sale totalmente gratis. ¡Corre que vuela antes de que suba!",
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190980976/fee_786_587_png",
+  "envio_gratis": true,
+  "fecha": "2026-12-15T13:09:37",
+  "estado": "pendiente",
+  "propuesta": true
  }
 ]

@@ -30397,13 +30397,12 @@
   }
  },
  "a481222c8e9cdf00": {
-  "fecha": "2026-12-15T07:36:25",
+  "fecha": "2026-12-15T13:09:36",
   "resultado": {
-   "ok": false,
-   "motivos": [
-    "ya hay ofertas activas de este producto a 238.84 € y la nuestra no es claramente más barata"
-   ],
+   "ok": true,
+   "motivos": [],
    "notas": [
+    "solo hay ofertas terminadas: se puede repetir",
     "cerca de su mínimo de 2 años (341.10 €, 13 de septiembre de 2026)"
    ],
    "chollometro": {
@@ -30411,19 +30410,6 @@
     "duplicado": false,
     "duplicado_dato": null,
     "ofertas": [
-     {
-      "titulo": "Portátil Acer Aspire Lite 15 AL15-47P-R5V2 15.6\" Full HD (AMD Ryzen 3 5400U, 8GB DDR4 Ampliable, 256GB SSD, Sin SO, Sin Cargador)",
-      "precio": 238.84,
-      "precio_anterior": null,
-      "descuento": 17,
-      "tienda": "MediaMarkt",
-      "temperatura": 268,
-      "imagen": "https://static.chollometro.com/threads/raw/EVI0P/2116164_1/re/202x202/qt/70/2116164_1.jpg",
-      "estado": "Publicado hace 19 h",
-      "activa": true,
-      "href": "/ofertas/portatil-acer-aspire-lite-15-al15-47p-r5v2-156-full-hd-amd-ryzen-3-5400u-8gb-ddr4-ampliable-256gb-ssd-sin-so-sin-cargador-2116164",
-      "url": "https://www.chollometro.com/ofertas/portatil-acer-aspire-lite-15-al15-47p-r5v2-156-full-hd-amd-ryzen-3-5400u-8gb-ddr4-ampliable-256gb-ssd-sin-so-sin-cargador-2116164"
-     },
      {
       "titulo": "Portátil - Acer Aspire Lite 15 AL15-32P-C997, 15.6\" Full-HD, Intel Celeron",
       "precio": 174.5,
@@ -30436,6 +30422,19 @@
       "activa": false,
       "href": "/ofertas/portatil-acer-aspire-lite-15-al15-32p-c997-156-full-hd-intel-celeron-1963439",
       "url": "https://www.chollometro.com/ofertas/portatil-acer-aspire-lite-15-al15-32p-c997-156-full-hd-intel-celeron-1963439"
+     },
+     {
+      "titulo": "Portátil Acer Aspire Lite 15 AL15-47P-R5V2 15.6\" Full HD (AMD Ryzen 3 5400U, 8GB DDR4 Ampliable, 256GB SSD, Sin SO, Sin Cargador)",
+      "precio": 238.84,
+      "precio_anterior": null,
+      "descuento": 17,
+      "tienda": "MediaMarkt",
+      "temperatura": 275,
+      "imagen": "https://static.chollometro.com/threads/raw/EVI0P/2116164_1/re/202x202/qt/70/2116164_1.jpg",
+      "estado": "Terminó hace 4 h",
+      "activa": false,
+      "href": "/ofertas/portatil-acer-aspire-lite-15-al15-47p-r5v2-156-full-hd-amd-ryzen-3-5400u-8gb-ddr4-ampliable-256gb-ssd-sin-so-sin-cargador-2116164",
+      "url": "https://www.chollometro.com/ofertas/portatil-acer-aspire-lite-15-al15-47p-r5v2-156-full-hd-amd-ryzen-3-5400u-8gb-ddr4-ampliable-256gb-ssd-sin-so-sin-cargador-2116164"
      },
      {
       "titulo": "Acer Aspire Lite 15 AL15-48P-R6R1, 15.6\" Full-HD, AMD Ryzen 7 5825U, 8GB RAM, 512GB SSD, Radeon Onboard Graphics",
@@ -30555,25 +30554,11 @@
       "url": "https://www.chollometro.com/ofertas/15-app-acer-aspire-lite-16-al16-53p-16-wuxga-intel-core-ultra-5-115u-16gb-ram-512-gb-ssd-windows-11-home-2019302"
      }
     ],
-    "activas": [
-     {
-      "titulo": "Portátil Acer Aspire Lite 15 AL15-47P-R5V2 15.6\" Full HD (AMD Ryzen 3 5400U, 8GB DDR4 Ampliable, 256GB SSD, Sin SO, Sin Cargador)",
-      "precio": 238.84,
-      "precio_anterior": null,
-      "descuento": 17,
-      "tienda": "MediaMarkt",
-      "temperatura": 268,
-      "imagen": "https://static.chollometro.com/threads/raw/EVI0P/2116164_1/re/202x202/qt/70/2116164_1.jpg",
-      "estado": "Publicado hace 19 h",
-      "activa": true,
-      "href": "/ofertas/portatil-acer-aspire-lite-15-al15-47p-r5v2-156-full-hd-amd-ryzen-3-5400u-8gb-ddr4-ampliable-256gb-ssd-sin-so-sin-cargador-2116164",
-      "url": "https://www.chollometro.com/ofertas/portatil-acer-aspire-lite-15-al15-47p-r5v2-156-full-hd-amd-ryzen-3-5400u-8gb-ddr4-ampliable-256gb-ssd-sin-so-sin-cargador-2116164"
-     }
-    ],
+    "activas": [],
     "mas_barata": null,
-    "minimo_activo": 238.84,
+    "minimo_activo": null,
     "minimo_historico": 174.5,
-    "resumen": "hay ofertas activas a 238.84 €"
+    "resumen": "solo hay ofertas terminadas (Terminó hace 4 h), se puede repetir"
    },
    "precioreal": {
     "buena": true,
@@ -30595,7 +30580,7 @@
      "stock": "in",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.nli969guwZFlliraShpRcHlmkgZcB2FiEK9UTfL9p-WGieYPfChXLXt1m5fXgmVenQwnbbsR-lBfU7UdQ1vAtq0pFlavYIhw79V1R47xAw04z3t745GjYTrqoV2WboSqc1ul8-IRoODUEf-8KsfygcaCJ7fSvhd8i6HiMbIYhq5kI-R7KthqGiy_rfh2aj0tySJH4iGvhCsVWGSmROsFAgqPfDsjfb_dheC_molJifBKCOFGk1Qp3hFLFKbBAa-SXQdM_cfJeRN5jPapDJs2xrnBRWA8MVe7hnaEMcIkDfGRKpu6T2mTUcMddBOIwi7oI3jZuf-42Mt4_JQBfr4tF9qveN3lh8PvwK5_D0KMfg1AtRzeWJ9O1xXNBGcmtLvgdAWK4oS_x22LNgaT7KI"
+     "salida": "/comparador/salir/v1.SCdO6KjHaR1an-hoI-AZkjCbglw30w5QDGMIXFqclC7oZtaJsAskXoudvQHJilbfLvrxkTTAHVSFJPZkaJsXc5LeCi2-RiDsoLJQvVfKxOMC1n25uukHcsR04LdI5063KWNhrixnU2B9JyzREKhizIwkMuEKmG9xWnFHJxKdIaOM4_COrwJOXkrJta5SE4noBzfEW-DtvTCo_bBOg4KmSuNvkwi7HTqIbhQ1hgqH9x63Wi_Kfd3VGeti10k04aIbg8cGKKapnOoQHa1j71byYX1SjtwedrebW7BBXPtz_VKDstUV9cgoASm5YEjcGtS4TmwWFsfsNBA6LNUHDRm6xNmI9MH60lM4W0l1JLs6y3_FeqY8-30M5qcVuPCGZqAKvuynJUxU2APRPAMPrpk"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -30607,7 +30592,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.nli969guwZFlliraShpRcHlmkgZcB2FiEK9UTfL9p-WGieYPfChXLXt1m5fXgmVenQwnbbsR-lBfU7UdQ1vAtq0pFlavYIhw79V1R47xAw04z3t745GjYTrqoV2WboSqc1ul8-IRoODUEf-8KsfygcaCJ7fSvhd8i6HiMbIYhq5kI-R7KthqGiy_rfh2aj0tySJH4iGvhCsVWGSmROsFAgqPfDsjfb_dheC_molJifBKCOFGk1Qp3hFLFKbBAa-SXQdM_cfJeRN5jPapDJs2xrnBRWA8MVe7hnaEMcIkDfGRKpu6T2mTUcMddBOIwi7oI3jZuf-42Mt4_JQBfr4tF9qveN3lh8PvwK5_D0KMfg1AtRzeWJ9O1xXNBGcmtLvgdAWK4oS_x22LNgaT7KI"
+      "salida": "/comparador/salir/v1.SCdO6KjHaR1an-hoI-AZkjCbglw30w5QDGMIXFqclC7oZtaJsAskXoudvQHJilbfLvrxkTTAHVSFJPZkaJsXc5LeCi2-RiDsoLJQvVfKxOMC1n25uukHcsR04LdI5063KWNhrixnU2B9JyzREKhizIwkMuEKmG9xWnFHJxKdIaOM4_COrwJOXkrJta5SE4noBzfEW-DtvTCo_bBOg4KmSuNvkwi7HTqIbhQ1hgqH9x63Wi_Kfd3VGeti10k04aIbg8cGKKapnOoQHa1j71byYX1SjtwedrebW7BBXPtz_VKDstUV9cgoASm5YEjcGtS4TmwWFsfsNBA6LNUHDRm6xNmI9MH60lM4W0l1JLs6y3_FeqY8-30M5qcVuPCGZqAKvuynJUxU2APRPAMPrpk"
      },
      {
       "tienda": "pccomponentes",
@@ -30617,7 +30602,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.PHPUOaE2k28EEdWl09NoBT0j8Rn3kxs_JT0TXcenXlAU0p2oz4E_b8yo1c2kRK8JVJIFN1pl1lgfKXoQ38VPPkZTJNPt8SVNZBX4bBDTcEars2pcj4bwQpHwdfayaqE-Lj-rdEye4jH23di4OuD4QnQa8HFwms0g_Q0R3jWK2V-yCyR4mu0FyZ9iFKLcwcW2gSRxNXEImxurR2PsHukTWJK0BsL9TLqEIRACRKowT9xYNvwGk0xLqOwpHbbJL8TR2Nv9m9Qj4quRlHV3a5BLpzrmIXqLFEYCy1CBFta3VxiR_nH4MKyt4Og"
+      "salida": "/comparador/salir/v1.cfiBJOUybs7TNry9cX4M_k7H_HkYE-A4_LVJbVoWsH2RUWXsOczyQqf_xBuJLLz6AdkDiXUWyAuhjxmNLFKSWjjsMLKAQGj1_X_ITe1ls_SNFOvtnYxz3nYRctECl4lFTG76yYYEBYRePSmjDsXRUIrHweszN6dT-PR_5QaSKcBAtZfJ0RZJR9f4QtriHnPzvobJKWcaLy5OyscUdAIRUJ1UGtcTGXRR0w2AgcuAaFBhsonoNdYOemuFe3y2ttsR-GUgK5-oVTTucrRW0V2T3yznLudy6HrDmBb-h-H77-wgTSDyIfD6XXg"
      },
      {
       "tienda": "appinformatica",
@@ -30627,7 +30612,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.B9keKl7mbEXzM1ZpnZD7vQ_SBH8st7S4n-ruyCpIOVkBYJ2r5PiV3IR0zRRf9MmSUSahXjONYHfCWtRA_f2uXQs6s4ee1cAzNVZKuodA23etLGAE0VQdsynFkdY_z8mbTLBPrHD66B5l-9WYAYjRcp-apYwwQToVJEkcX2_k747-3Wa6GccrJgTh9yNo_sM8MhNhr5cbzmzjXSAHdDNc8Lur9OxE6-V5T_jRCiw3DGAGbjdGZEjUdNntsWE0CW-x-u06dhwHPWgPzG2R_9uzIcuhf9LvYT8N"
+      "salida": "/comparador/salir/v1._OEAC3KGD0ZJ7Zn3uTavOSfsCVymUFRMxQ55_wb_wIPEqpdQC4HXukFgaZewhAFPJ_tli7bVvxGWXTa6lc4_iYLiXdV3RQYLaSfiZp7zM9Ft519d_UmsBdX7WPtdQ9ecryOXDbdYI-bTSA7-kVPls71xfmjKx4y8xhm8UTRXKuGFvwCAdaYgqR89-vlAby7cvP09idTyoYtI2C1M8ON5-GcBgHGmIG9i2pBKbDlr5TwEnzAnFFUeZE_VydDwbOv5HLpFYTQfBuzpaDa2Ke5p0kuThoE4y4Yl"
      },
      {
       "tienda": "beep",
@@ -30637,7 +30622,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.h8V2aByP2agRVI4EmxThTyvkuOai5D27ZnnbXxLeJySA-9g2Otfdjgvh7s5_2gHHYNvV7UzD27RF0epbXkuZ2-jhdOtrtYb_6C4eUSnPfe79tijntiKnwmw_QJoE7at6gowKS2phEkvslCAe7F_Iorh2C5kDBMi6pyRIuGAi6HS8KTd5iiu3uoaY8FbGLlCP2fUVZ05BcVJ6S1-8_oWNL5Yb01losV4XrPpCX9wCQvuF0YNiVLKzUKpnTh-kbSJNjR13"
+      "salida": "/comparador/salir/v1.2bVb6HmuwOLa2SVTa-0Og_F6WLxJ58IXynDYiXjhN5sp92bqcyXcbhwJmRJlEn0lTQ7rB6QH1nYbbCmrFIRPFHb2RCFtBTGxrMgouEobOhJfxzTXk3Y-j9BE6jIspfeIgX8Y63Kz38U--tsvcJdNMYdEsFXSRTTdZ9glu1X9sgMjnC7H8B4PMZ11I_JUc36xvvevfz7Vehm6rm17PUiVAJI9WOz6S6TEdmDQC30o2OR6xEDesyEeG_iK80HyRQEJL9Lb"
      },
      {
       "tienda": "pcbox",
@@ -30647,7 +30632,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.CQMfTrXkG2sad8Pto3OlMzk9AZF3kt54ZS_tDU3ooP20TguuOMXZ9R8riaGUAAX_mp_8EBubxGAc4N8NyEZnK0plqx444ZWicb1ipEF0c9E6THdcL7JQUjGSXgYyy0h1E6TQCpujd7aQEoySsLfJirOtku_KNJNBgmJBfGbOCI84ygWjuVjlhmHRgFc04URRpEUzSOQ_wREAoRGYSV_YCxVivBYA_PiKOY6KMl2KtNuLL_IubR5Qc684Xv3HJCgsbEawau0-"
+      "salida": "/comparador/salir/v1.YtDahgWuzTAyvRoNuJgHyby7MPs9CTlubjVROFU3HxR0DDckzIeoZY5YSYO2j8tKjXBc_Qjzkg7pZ5eapHZsSd4Co2l9VzN4x9z9geBrx-cMZI8XXSuns1Uwy5YmyrXtBtiacqSc14lZrSNbTVPqDteNdZbZswv7EcYAcdw5BoUtzYXRiXAb0gm3IqyZWXpvf4dwa_I1P1Zz23wUXOQF2HuHMzGB65jr4ovoVgzZhgi2qyNWSOhge014mFtzOsJe1OfuHar8"
      },
      {
       "tienda": "bixoto",
@@ -30657,7 +30642,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.fwFte3qyU7Agz2qZKGKcVPM2simFjL5cqdzIOqLL9FL9p7f2iTyOniXgjkPfLub_qxyY3DNWehtES76U5mTxW70szJPJ-qRlemYVvwqRk2dAp1sp76aSKt__54X0y5hJBznx8IZPSxTicErW4dfTl3nbWb5vyX0JcYt5N76qfxmYD4pL9-R4e07JzjxlWiSWWvBLEQkrX-vFUMltXbl9EBZP1NK2edWaRUQcI63ZADkFT5aa2tcF"
+      "salida": "/comparador/salir/v1.aeAVdGXl7wEkglgPWw6QYu9AD1pALBHsgl8-B8MdWdUafmEJLKl3lDd8I4DiMEOKXUoH0bfW7H5e6YzJBFORMWiHIQvXrM9u1_UAsE6OZx2suIDNpIUJQyFH6W7d8e-MvSuwVmiygVdT71syaUM7uNtu9_QhVTo-wVPP3Ium8urVQq_sThb0V9SE_aH43cGn3sGyL4vZbjnT_Z7_hchk9BQa7zMATW17v-Xg4xYOQueIxm1OaKXB"
      },
      {
       "tienda": "electropolis",
@@ -30667,7 +30652,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.4fQZYWAG-aCRoW826rZ7RzC8pt89pzCW00y_wvO7ZTFI2ySzyGEoUTzJ1Ai-mpmxFRjovxULBiz87iGOse0dIkSfC_g2RB2Xy2VsbrsuKELyQ2B3108wshCtxgiaYkAg1cbFnxu4GUSp1O8mUqAvxtxFnnG0r12DBaVFe5MM_tUc9kcCjmMjuhkFD5OZhwoOv1DkRoG4p8yDKAqQOjE5mXqPf0yRh44SprOkDzDvFFCkRYMTw0ZZTQweFnCe5OfiRRGsqwgv5c35kctfTgsWjoXrP8urnGQmq1V5eSpeTtrjt0iKmf09"
+      "salida": "/comparador/salir/v1.fwk_gMB0DewZ3s5loAY0quGlXTTQiLNn_q-VSfe3PVCj4x7QylQwokV-Ms_BzTX8Q83R3FGIQfjdebrC_obpadcRYG5o4AFs7zYW5f1In9-7CvT5e-z-pCs-Y9roUh5MFxq1gVEXeU7UPJR5A5m2Mj3h_oI4Hm_p3-bwBNJ7kegpGFMiaTBudxcmJ0jWo0nXnkSFulruZNmS1qL2UIZM2bf3haZpzZt2ZMZUFUiK4GHFr89utpMKpwWegxE4S0ZvFFEi5SiiOFgLzF5FFHBeDWSvMv8QbgwAHBFBIbbZAjxPYse0JwKx"
      },
      {
       "tienda": "bixoto",
@@ -30677,11 +30662,11 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.vrvldXpXTr9L6crBAOam4b3IYrFbJoORPuty8jzI10iJ9pdYIvmcn4CTVyqx0y8kk36ZeaJ0Yb38_sn1nu379qbyYxMn2H9K5cMb3ixj-0qsura8IBCnFvQLyIzKBI8FNfwo2xxYLbWGsUR0I7Uv5KgWCL2UBKkpkOZjMGuljGMpstXn-sIY4mc6x8X8F6bx2fF3LUbUDJ0zWwq9h3tjmLmUujxjo2yu01NbWy-0inLxVf_wjlDUP-bgrMIdozNShvetrsoYdhTVtWmQWt_lFw"
+      "salida": "/comparador/salir/v1.UNwU7t4xioxqHmu3ml7yQnNNm_ZtTvwlnEzj9ARmG4am47U2WpVUxbJHC4nU_wFmbrCdalgCQa7kIVc71Wl1-bD0_mKwA-sDjDYbbLaGy-CeUoqg6El16WZl9ftnTyP0YFe09iMzIvbE-T-UJOBpSlQocO49I6vqh6fkUALtlMQe7aS2OozGfr3mj9dTKC2buGOSwXrcnwg2y7Q5RtxYHPhj0CnP6lLWyZzodcQJ7dVX3p83QjvyaMBfKNxAjz0LKgZDVUHnqkyBTBX3avzpZA"
      }
     ]
    },
-   "texto": "❌ ya hay ofertas activas de este producto a 238.84 € y la nuestra no es claramente más barata\n• cerca de su mínimo de 2 años (341.10 €, 13 de septiembre de 2026)",
+   "texto": "• solo hay ofertas terminadas: se puede repetir\n• cerca de su mínimo de 2 años (341.10 €, 13 de septiembre de 2026)",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/acer-aspire-lite-15-ab148eed"
   }
  },
@@ -43523,7 +43508,7 @@
   }
  },
  "42c94a360232d125": {
-  "fecha": "2026-12-15T12:54:43",
+  "fecha": "2026-12-15T13:10:03",
   "resultado": {
    "ok": false,
    "motivos": [
@@ -43918,7 +43903,7 @@
      "stock": "out",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.oZx_ogr3sznYEPOEOGY5IHdT5qK-B8d9atBzFcWOTu_JGukWnz9_IEl7Jz2kaKl8WFl-vUTS_iwjwgSi1KywO-FIVG4o170lUzeF8-vC02BFQrvs6XWma2Ow2QFtujrnVR-IJvT2pAFBoklstbhzb08WfAWp6k4TtYA16V3afTXR7y1XA18dshxpbCIh0qBSdz1lLw_U0t2psGQYxqhq-rZE1rYerlP11AS6PIXoU2uIdX_UE9gk7aUvi5qB_l6MdxiL43IXAzuVbTJJuIlJH_eIEq_piwy7t-80Wxxz-G4pmhLgG3VDVbs88YWHr43H5Lb9v7gthl7UYpmSO15ShA"
+     "salida": "/comparador/salir/v1.NqJMmrUulHlgxQRnn5BQMLCpCoMf-Oar7U5iUOv4tNilAVjYlHzT015Q_eXk6L_tDmTe2KSL0wOWc4uKp6Apo6jH24wzmfyz4YuEtKXscDDbFClBJ8LkcjJd3re92VJVAW93HxAtGzfmydmO49-D4Yquz3czvMzv4oikL-yiaLYBtRWV7_GEbgWPrd0m0forWX2jVpURC1kmqlnRgsSO-miRFZufCnb4k96LetjbGkrSIKwl8luP6zaDt00z9IgB2bnvJDbSCkIeG6hem9Pog3rOANS1JtvfbeyO2u1c8gcFMaR5kph7OHCMMDueB4XLZq8WIqJUNNju71j_YhgUWw"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -43930,7 +43915,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.oZx_ogr3sznYEPOEOGY5IHdT5qK-B8d9atBzFcWOTu_JGukWnz9_IEl7Jz2kaKl8WFl-vUTS_iwjwgSi1KywO-FIVG4o170lUzeF8-vC02BFQrvs6XWma2Ow2QFtujrnVR-IJvT2pAFBoklstbhzb08WfAWp6k4TtYA16V3afTXR7y1XA18dshxpbCIh0qBSdz1lLw_U0t2psGQYxqhq-rZE1rYerlP11AS6PIXoU2uIdX_UE9gk7aUvi5qB_l6MdxiL43IXAzuVbTJJuIlJH_eIEq_piwy7t-80Wxxz-G4pmhLgG3VDVbs88YWHr43H5Lb9v7gthl7UYpmSO15ShA"
+      "salida": "/comparador/salir/v1.NqJMmrUulHlgxQRnn5BQMLCpCoMf-Oar7U5iUOv4tNilAVjYlHzT015Q_eXk6L_tDmTe2KSL0wOWc4uKp6Apo6jH24wzmfyz4YuEtKXscDDbFClBJ8LkcjJd3re92VJVAW93HxAtGzfmydmO49-D4Yquz3czvMzv4oikL-yiaLYBtRWV7_GEbgWPrd0m0forWX2jVpURC1kmqlnRgsSO-miRFZufCnb4k96LetjbGkrSIKwl8luP6zaDt00z9IgB2bnvJDbSCkIeG6hem9Pog3rOANS1JtvfbeyO2u1c8gcFMaR5kph7OHCMMDueB4XLZq8WIqJUNNju71j_YhgUWw"
      },
      {
       "tienda": "miravia",
@@ -43940,7 +43925,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.aeK4M8ji9TPgVfIZUu3r6_lLicCteckUtFonHMlhBDY3jWme_EQ6WiSV1f6AzEBa0NAQFU5yIdL3NZvWsWDEFNP6ahxxkdAaFVPyRkqobpea9RabxVQjp4BgwSzbPeEKKPn9o3Uipo8aQ-d1T5fmyZm9IDiiAXnsqmfH9_1ACNqOfZDeAshVZn93jSE0vla2miuwBINsPt5dleviyEb4oboqSHPjWnY8Ht0jLp1GQ7am1w98wCha_1vCXOWUSZc"
+      "salida": "/comparador/salir/v1.PswxbLDxjm7YryjmRtorvqx8wtgXeGBbfJ0B1no8S7lWjpMMSdM-3PiOvOXS9t5ixhd-iMHjZNiis2B5FG6tPxwkU7QutClNBe0xxpgrtwAE50U-FnRWVygJc6-ufEJJPmt7DQ-dh9_402k0U5kzEj84XHW1XXmiZAeRDpj8uUA27GLpnnK_dXRyfVvl5xzamXsZFQqM_1dskQ8CuGYN_9rDvvOQ1d-1N355aZvsiftA7c8FMPuVo_TCAb0qpLM"
      },
      {
       "tienda": "primor",
@@ -43950,7 +43935,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.h3-firNAijLyBQ2CVxHbVl_BNHfwOvI4tJ9rDoeSL8Q-s14Eswlk1R_QVzhMPLGOVXaKVhxfjlfmMJGLe4WQJqf5yyoOp1FiXjHn97oK9WebKBgIOyMj3DE5SfAbe-1nFC-rYITfbmHRaeHVDk5W4KC1B5-zGWtJXUj1no_2iQNNJ988jwmpMAHcMhdoakPSooD1UQhFfTBjZNHKb8PDy3voub0ffk-53thgrZBVQfoFbbzjUngP90aU8m8ISiGeYClSNYCFgsBjyw"
+      "salida": "/comparador/salir/v1.nFobkPpzJXxeC-FN5obkvrIskdcAe6Ht7cKNKxyDyyieHwE2UZ4YdU_L7TSfrAM1LVmNVy_KavRlHmgrS4n5sBNUP5x_O67WgQDVRlXMj730jeEF61hqEvgGc5AvOrEFwZoOOIuHiKHXYNq6cfbcxGssnlNHWuEobE551JRPMc0OsabDAOtm-uGNWjtSS1-TMAqyF9s4kNJmXg9y6dzVgRr-10UcIOj2ChNtgNAe0uVX8KUKc0MFITAYRwKJ8lpW5OtsY3F30ufhVA"
      },
      {
       "tienda": "outletpc",
@@ -43960,7 +43945,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.zt-oAiSlZvXYLREWiLKkYSbHoWCdjLjRn8U7w9gJe4jOdm_vqFhK6lbiuuidaXeUVJmYGn5Ffmv4y0g-WPH74OUJxUGAkcy3heBMlv05UZZ32h5PutBoc8nuuennuJxjRA8JNmZ-VLkc4DSTtC8hamlbTd2FF8GVOOkBvhpB7RN2EgF2t1H3LtV1nvCquOjedHp5h2-99X6etIDAKrW5bgFs0Lqdl8g6VXn_a_rZpmahLpRwW35phm2snMdgUWCz15eZO99AamvJ1ccgJhv9xy1pSmwjABAzI9i87e5t6xqsccuXTF5Z-GldTaQ2"
+      "salida": "/comparador/salir/v1.f1xd2oGE0ZztMPwu4V-____se6ZmVX5-ip8Xd5hFcoieZjJOvTkynW5YTnxt5W4U1Uj8m9qwswI-KtjKn7y_G-NnDG0cfmOsmamrL69106Mr7wHjIOdS1stI7Snv6oJtgjnTcec0U367KFJ1Q_n8JvDV7174bN9r-lbz59SrDck0wfKVJ5eot0_7B_mHc1YUg5ZjuQ68NHpZ0Qrr8vw8HTqC_MgYGSMMmcXBik5JJQTxpiuTnjxysJslYr5YRJUnpgkbZXi0JuaCgNjkIm3FcPNV7qhpuYfnxnr2GkJiLBwRS3G99qMq8WfaPBzh"
      },
      {
       "tienda": "miravia",
@@ -43970,7 +43955,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.jSptb07hUIOcu0eoedJY4cIPhhKSJhEGMEUhXsyoWdlPVQEGP1x0Wu1d9pzmqGWndNKFd39V4GU7r9uwp-i18CZTd3yomoTqqvSIBkCVPK5EHdcj6UBF5riUOl_7CDVGtTGjAWC5_cfO-pqsczqFny4cpP5U7LVV4V-kHknMU2oqciXZf9ckWxXsvG2hwUy99qKcBo9mwhktaLeZMhmxRoE2tk_pil16ffh9pltlqdmVnqBzixDcIHg5LKnCTE0"
+      "salida": "/comparador/salir/v1.Z7VVH8KEqSROC3hwGtlWu_FVlDfPE5exIylLrrYBr64dhVjawwmDZsn2t5ufLbkxPIGBSgwUKBLGfCs5Gt2YQd6pRJRxBlzEKcdB6nzBRuv6GunXCPESqeY0G35HXeDaMLYTRrPcn1XfP3v2zvGFW63ftSOWe0cEVgbFAj78h6pr2RQoJcDmf6psS14esxFTicKck4DrU25naBHQOR3cqOgJOPYv6tYfyp2eEEgWOlC4VNCTjt2P1QfbyZWzw0I"
      },
      {
       "tienda": "amazon",
@@ -43980,7 +43965,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.4DyfhgHGUkq88DXKN3iAMJDWlPQef6MToe9iAMmvtFJEhFB4KmmpVYjs2QScST_LJjsQLk2G87BALWjwRB1B0fi9bFqIYM1qKlF9X8GRU4DJavbIEDxYkBxAnuY_DcbI0fMGU9UbhvAeFuFSm_OJfrcTSWrM9CdbrG7uW9VsnIFCh9tTgfagjo2LOtu34pG35ZVRLmQMwmE3JZM-ZM9d0flp4J7Ui4vIdqsJRXXkFey9LPNAJruXEP4uPyqPQFPbN6LV-Yrr0bY"
+      "salida": "/comparador/salir/v1.ZOaF3uHcHL7wHISFZPe-pNFapCNyjeQw57LPxvYvk_0wd281CmDM46OtwmVqXYloOzEN0UfKMVyC6SL5IJRsTSwK4RDjOGSI6LRUP6VQ5tcEYwGryxNZhresx8wSM-LRwciXl76GjjdMMZkwCPzZl84PJdAK88TylMxGyxaxca41eHcVzyfsjg0AxlgzkWH-WPr_cNZs3YWVTd_xN2pKtWe5MeJMEQoNj_Gq6b-w19QH9mfh9MOhhY5AEpe-HmvuscR8bAU3ock"
      },
      {
       "tienda": "alcampo",
@@ -43990,7 +43975,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.OJTWhb87hHbNf_rVO6XOqyM01Ap3n8d3VkLQYtCotsvL6Jd2v_rmcdIDK4EgF8xVQYGEzbiEKW25W81j-UWgiR1wTXukkiFxPWE_hHY3_PuurXXQksv9wi_4T6NkIAS1HlIIDPCwY9wENJhNLKjECudOHJoJNclu6cHNQT6hhLYwxuGrNDIKoYBhQpsDzdvyyLl71eCiauc6y70xmkK5m3ec51qSjhTI3yo-LBqaftGMfeff0mxufZ8LhWpIkitSM6fIIkcSfCMnLRjzyf-ztiDkb0wbba8RqJBLMWtJ-dE"
+      "salida": "/comparador/salir/v1.SmiOZGbsvWnicWVMsRuT3e4uwhqxSX7rVbs5PjCEZ35MbpbUgYI4yM7ISuKfOI41TFrlxP8OFse1dTWERo4jWRDzVMjgDGwD9LmCJAI2j4o3z6B2IVvaK8Jt9FjoDsP8tXwJ4wnZUDSXO9nYpHqCjrBnCIXOg07Di6_IdTmMUQTEPU9UevV45LUc8sA0iHRydeUuOPyCWuQYXvGhCOTAUrFH9Qibbof_62V1RFGEK2rdspSbUBKZzium0ZhM6O96NYD8fp1boJnBfSdYBjzI9NIeFLPokDG0RghUWgVsrs8"
      },
      {
       "tienda": "atida",
@@ -44000,7 +43985,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.9eOO2pnz6IRuyFP1RQ9-4bSamCu4nn-0-xqSwb1zVrJI6J8J38AVkVLcoH8dgzmHzz8uA3hwV4zRoZCmUPUwwDrm_ivG0EahYnT40qG9c0E3S5fwXc7eJZEKLMrVLx_9d9LRmhuAfrx_bJnEVLLTZPOIavZpKFv4rzzmm45tn7husZukaapunl3SMjrX76O4zE8j0vjJm6snE16LbCKOeQOwfSAYg0jAUIs0e26Icc_ag4rjpIVNG20D_uhDZkJlfJfM"
+      "salida": "/comparador/salir/v1.3w9Z4g11qI8FPUCVA8ev_CH00EyrCzkymQHarGE-fsYNTDu7VSUwIDQ99x0JqLDN9OrZiH59eOWFuto2pkVb5jIf6pByZidNlq7R2aIjFYgGYwU0YbEGxXTxapqh-BF3OQe07R_N4xIbwux1n-LXO4J45uZCsWzymnYtwWOW2Fl7hwaOo74A4kWxUZrg1ClcNXaja2HKWZvDsO-IKioxmRiT4WlczieiuaS5pXCCLg2L6eDWI1kx5_OH3kxjJmjRL5Cl"
      },
      {
       "tienda": "atida",
@@ -44010,7 +43995,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.t7KS-yUMapaV52n-oML4j8jiyNuxEQdW1PsZHnxl4yQqeiRcOj8sfJISnX1lcOdHed3QcET6UClT3-0FfL3ipnsGcIc8l-X-e1GxFWSYbjL7-k94hZSyzf-iuvx5W9pVrQVLQpwtdjqlYBgidu-RlgN_im2HnEylQnfh_iPWj-Hdv4c3pfbt9zt2jwQT3mIzw8frGz8vg8Qlua_yZHBSfcXbZ-OQoQxYHSiUDVqMsjcdSCkwdTg8j6G3acu35CtrGqDJ"
+      "salida": "/comparador/salir/v1.1xgULljfmYz_hmgnA1RvXt9s32GnGWvpmKpx8yMdEGmITVN3lSgX-dyoGx0VcGjqmLleZKkXI_C9a6RDrsOYzLXaMjv9BRy32cCvwrR3I2UB5Q_zFRthAudd1a9KucJswvmNkWdZP1OexCQiPV3HMdJrM3UFO6bXSZSF0kb45xM-plxf0K4nZsQHENf-_16bNsKuZ71wH9Qd7SvleiEZ93OW7SmOpamDusx3P7gpMRcFi8MyC0LZUCcobGfO1tRuxZLr"
      },
      {
       "tienda": "miravia",
@@ -44020,7 +44005,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.KyZmQk-siAhuiLeWVXAS3TgM7tUS6lSmQpubT26Zope0T-eSLzMxDgYr4aXJ1veXZPd7sKWJ1TvDQi-csxehcq9u11miOYiEmJimRxAr0TB7U4OxZVJNep4SbcHBLG_hLAV-jhPowsbjOl4oVirxQ4K_twDxnmvOXUjO2t-FOEThnU96BAzkJtRNCDZiDxLjL56Dy6YdlmpuwXPUei8MQsKuLrp31cTpOqeWxPp6Nwsc_c2mKeho_k0pYuOhDDg"
+      "salida": "/comparador/salir/v1.U0fYL4JsgGMC6JRsMm4lP7ZyrXrcBIQ0aEB1xmWbhl9Wyc7ge1kHBzdiHKUW1o8PIeryzx8dfhB5Mty27LBV-brPffkp-4e6jA6xhHZxqMrrW4I1qZu5sNMmcgZL1upW4jHCxdC-kaUPWr7wPr0qqE-3jRaPV3NQKnlL7nd0mrHNNtQIqDNtrTFB7p95E-gElMSELVunO6Oj38a2QsXhD2rw-0jdiADAGM0iYOKZ5MebGOBpostHZ467pwBB5xs"
      },
      {
       "tienda": "dosfarma",
@@ -44030,7 +44015,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.N9bii-ii9gny5UeMgdKaNmWzoZc_n1NEDhOlHIUlEOXigNIaRAVwz3W63iIUkYSONyYTdFoA6pnsXC69FdtC6yA0WDjeAW-d2xxAh4L9ZhMrV2NnbkvYtcBRaqrgs-0mWsFA_IpEvSxkokXpKRbGrFfzsn_bPeQNOhr-tp58KhBmlQJPGfhPoNMv4ZThgzTxzSQMaPZUEQOtXskR5hdQI44vyUzg6hR21MciHRg3JugGqCMG0gAs3Ut4IOuolE5F2y7T0QHZ-IHpt7AyzhydwdqtpQ"
+      "salida": "/comparador/salir/v1._id4ejXF0ojfosw6fEXXgenrIiKJy-GnMbdX8OIzH8bsjTItIuOPD-q4pshFn81gl1H_nTSkwunlsKvlj9AW7yxRC8571wtyZIz2rrm1VPMRQWAdFeq0wrBjjx9cYn5-zZQKvTk_jBSfkwiu7U9YmsI9Nt9spwT2MbdRerkOQ4WuMdEFTJ_h1Dz09UDSA9amKX7_gzUxl3c54bSgZuexB4iMqOfQyYvvCrFTwaTFuItT4ppwEd0093rpci0U8yiqQslchN1TsnGpBSKRaGwZS5B25g"
      },
      {
       "tienda": "elcorteinglessupermercado",
@@ -44040,7 +44025,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Jxbx18zOcE-0B76QVbrZ43raxAyjCZWx4Prm_yH4tigI_dge3JbJaKS1mBIXw46uJKwyMB_8RWHLtcu0c1FcomIPSWCDQbabyHyq8wrJgi6gabRq-5i8kNF38K-vkm6ALNfF8dEXLGIo24ECP6JxTQpab8M4pYcaxJzEGArT4ZxCeyKKUhFCJo01EXbQWXSr5gyRu1tmk86qxYv8q_1a1HPNMFOv-W5Nx2_-yUq8ndr2QZIU_oax1nIP4Fa7ClIHEyjop-vdqFYE3ZB3IxMxssKAkH-tqKvWCSKok-ArUpVl_sBySMunbXOh5df5zWjOHxTUdQf73G14cZxdwrf2x74eua9ztluJ1EqPvfCakRo8dZikQNexeaeX_Os"
+      "salida": "/comparador/salir/v1.h8UZNKu2W4X1x5sTBp3pAg10jGmSfcTtbeAOyeJ3bafQGjEfRpxMM_vqviAdeLsQ_hckC3lzN_LNh8azpRC8jPz3Zl-9KKGdbwWT77xNLmtxnI1ctlxmtDfGqWvUx3rV9YrgMAzvgg9EUg_pT4lxNl4HdFGXCswNDBqVmNtC7vpBM36388PlMLnS4KFrTqZBigOxeVlFtdR7LLyFGW8WDsgurx3Tdl7M97fRzjz0GUfvR5-BBXUHqmTjKZvBPJklSOKjOBWKKKCR-a7XLzw_E7cGEMt1etb2RIs5244OlhNL5ugzwcbHAIwuexNWX4mhfEGJLDtCFz41jb6yrNJaqxOaJqhkzvV9e-lQe-_YU8bjuJ_DEM4wi5ImIIQ"
      },
      {
       "tienda": "zerca",
@@ -44050,7 +44035,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.JNREVL24AD2IGk5sW-D_PRgzJUndWJDhKBO6ey1X16xjYfJwBzAcDz2utEl-48_l7toe90Dh6dfVfydMZD-VoR4siTcq_TTPFRmOuiRyD-qmu22evRtp9XajllXRCPOWqWXfwojDN7uYHEbzF-EWw83ucJUfyUbuCxRx73vYdwKlgp3oS0nUPlXsQHyoYhrQg90AZ-yjIDN0ytJBd71_thrzbkUk9T-bTTSX30YDzLmS2L3CAQ5f5xaPzBATWei_y0gPY2ZfJ5xUWk5IcFxCz6zqeVEQmUvsFRNT1eZqlzNEHQSO"
+      "salida": "/comparador/salir/v1.JBty7wtemdtdv1VicySGBLeFaNUCbOAd89X-4c8Eq1zZ3i6GJhFCdx906_TvNsrlD2Vxpcav-Fb0SqhOl5DABYow2B0Nsxgo81aOYTa4XI_2wdbys4f3-72CwEhA3MEq-65FRu65fNt-eD6-a-n_Y5EqVV9EWotkOuf_Xvgi98VuaaW9dUPl638x6AxWroNqusye8cItO6dazBptw17HXe45XIxEbhtQ29FLKbmmRSJjqqnGMw-kU16z5s5tNnxi5WqU0TLH0XrHeRxZGNuD_tV9rl9JcrNEamu7enQU1UJDWv5o"
      },
      {
       "tienda": "miravia",
@@ -44060,7 +44045,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.SqEsAlMpU08sd7JkwATe8olgESTulP0_iI6_G3pGpOTolkcHBa4E6TsCa7VpqlVS-ApYs-UNNLJEmiIhDR4chXapbKrI6O7_VZkvbDq34pk4ScN1CoqfTq-uMxe06wZdzaiWk38g02k60W5dnHXJ12MmJUez_Qej-SiSH1Tj1tiNenYeTtrxT7IYmkfuAegQFGop8vL7rK6XqMdJmBAPvOLWNdIKPJoRmvyqZBdxifCDG44FzenO0mfIb4V1ric"
+      "salida": "/comparador/salir/v1.BQTpFKYX2Wyp-4qa2g6DWA4eGiJzobhlN6V7OwObERCZL9TL4GTkQSJhoDAifRcFH-_YRhofPM3DsFJlx81Qjl7GnDmdQ986aPKj_zEF3D2O2TVIQy4m_wHxw8RmsPaUBG4IXYXSURyuqDqC78Cx4ivxBOsdx3A0_ZS2XAzOYSUMkDorkCwaZbN1WgvGr1xCUznm9DLWxPeQ33pRw1Zf79Dx1EnFsywlbZ62n_vZeTQKTN_386RdjSsV_YEZpoo"
      },
      {
       "tienda": "promofarma",
@@ -44070,7 +44055,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.er3ETsgQN-a2imqMnu29MXRsnuyzfepL0lM_wZmBwW4vfWOwJiXAsLEASktO-QwpacPRNbLuhQfxIjTgwy3SlDXIfbSbqcdvXwcC0BgAuM9N8cyWE4vfkttYzN4q66yJaiO4bRYjIpXv1_s9lW2Oc0eSnlghsQuF8RHk7realiL2GW01Rxvtg7e9KjywsMA92bwKxZifs_YkIsR0kd6fJnRlm-DXD93D5xBTFk53nFLT7sltB0U6ogsSwzXZz4zJZNmE_uBcy9rADxHt"
+      "salida": "/comparador/salir/v1.H4cR6qCSP7pNoCrcAUeGNvLfl4lMH60CdpvVv-DKbUy3TlUBrFF_AAiY_r6PZuGtoBOSY43p8Ho3uxIYCcYromEyq6XVIl8bjuKviFavcxnqN-5A-D9qJCeay3ln_0nStWo9ZHirdynjsPunI-X758i_MqAG3CvyNfx-JyXhYUIHssXhQGx71y-Yh3pIz-GURtdR8GETFXnFWX3rPk7aJgzqK5alQf7B1eNbMtp3KUxP75kUJpst_LQWCT7q2cOgY0J2W4YXvHTLlSvG"
      },
      {
       "tienda": "shein",
@@ -44080,7 +44065,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.kTLrp5SLLYCH7nSAXjBmBB3s_ST-ExTDrAQeZhR1pZEWlx5kl-KKUqE2enamI6iMZYNeDzqJVm4QKJ9Jjp9gwsnwxgrttMP3ADD9BrI3nfrbs2na7rszDQz-N3WEcTcrfzCRvcyDxl1Y648QFliyLF4nwDa8cRdDTg8ZGg57iw7ea5ElFkFNSraorvx9SLzUmRWk_RS8RKR70IlAf0_5WJaUiH1QlnTsos86lzsPF1f1TpgVxYI5IAFZ0fk3"
+      "salida": "/comparador/salir/v1.t6ZXVtTTwGdKxoa2ESG6HDrxanQw8PJKRwV-mMLXQM8YGMq2GhhXP3uJkir8hCSA7FKmF-N9SwiAYeIj0t2biqgIU5pmwIdKH7Pe01BEJZjKgSlapXMgOFey6Ld73CERhlGUCWCRzue5iAmFRrOUCW2yh8wQEP7YkLKS-JFYpOjAICpow9piNswHH6eQagORSnHjh653nt5ZKYfFdNtiSP9to9KqZu14gQIZJNa7lDwp8EUmQn1kOhX-g1Gk"
      },
      {
       "tienda": "amazon",
@@ -44090,7 +44075,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.1gd0gICmIGjixh36szZpJUVz5YFBAI0xpnRnHrZiCEkwNATCWk9wldPBluicKgp2gDiiRmqYw7_yYwuLlfC0vbSZjuNOVb_royi0B6xjqovv_bs2tahfCexI0MzYBKesdiAf3F2wA1EfE4AY5Fhp08dKOUXIdvdUrEAF36SAePP_mIiI3GOkREvg0EcR8CINyPl3VOMQt-dSS2sjEa-QWA"
+      "salida": "/comparador/salir/v1.Po12UPOZHsoIAiALVz9jGZHkASlkxzIXyyPKoIyifW1OYtpzP5u5ZS04bosgQV_KPs9gQHAya90q-PPaM3UcLR5PZ7rfyVtGtLmVuFnxJLHWaBrJZJHz6DkFeBmxYgfGp7Scbf44_VWhFYkqpl3eAty5XodnUDgEv8MiqNBuLJcSvz0jHLimcv-hvkreo6UEOVQtjoTcx8z9koC2MDXXiA"
      },
      {
       "tienda": "miravia",
@@ -44100,7 +44085,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.bNZ4h9y1qjH9HE7y5igmR-vmKZOC39xkhfPnOVLPG6pJzr4iDaSr2vxqFxmsY4ORMJtxuCFTrZzg4BLD2zGBHIlemmEKyPfHw7lEZ1zuQQg98GmgfBRxlNYCw9CO7QxvZDvZPtCB5CMLAVUs56JepxBj5sWDu-emOR9KxPfPzSBftu6sgOKy9_KKTQWHLdUJ57Sjs03b-siDS8F_XnF_uTibB_S0XusZj7mzKDvc8gCB8u2EINumTASlvIcey98"
+      "salida": "/comparador/salir/v1.eBAz7T5_HL5KAwSQSqi1ogyoHea1AlIIHssg48eJY2d3hP9e2O7W-PfzkLougsiowcvufF3J6_KvF07owyHCUytt-R4yVmtE8rZ7a2BcKMjjYeqZkCv9PpLiNIFCYPK3uFOqXcsx_wk3UFTevr77wXEoJNQc_Vnv90bQvMp4Fl6oyR_YJElK9Y46y1UOVh9-96MjJQ3bDa58k0W0t5VRJQDSGYk8oGO3oOm2328PLlIJ9xdrV5nnWObo_o-IuZ8"
      },
      {
       "tienda": "carrefour",
@@ -44110,7 +44095,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.QoxXr4zV8CwtmmOWFdgyv0ynRNyJ2bdD4hReA9wkVP5TuaOVPWKMX4S4meuXEdLEQ4NsFfhNf77ZkY8H8RXq99NQ8M3O74tFiVnc5s-SNyfiF3u0BHgq3lPxFtXin2p-q-Cr6jyHkbU4-fSlZpOIjf7Q5T3b9WS8i5dB5JrG6JAqbWnShH54CwS_CLiCHaSlMDGKuWBLCn3IiB-p_cQCmFzVeC0i5_LUgw-_rY_Xk6wf6XZ6ksQsPsmud-kqVb3fWpsUjBngA5b8dsccwdtoFgDlG3Tqf9Hi5rVEfDEM24zZwOA"
+      "salida": "/comparador/salir/v1.GteHRxfMnNIUsa6cvGeEDaTVX6nPpghE0hmilUHLeQHxOhwhXTzDnR0rcbT8iCfwCWFoUPirHXUsAS0e3VCPzkFK_Y3HmtVX6uBhHcCUnATkDBKu-ANcigFffOnV5whnFu82JbAGqwSdXVOnKI_O_xdwbTlYQbxuaOOWw6vpny833XPhtZTifWmS3vUkrH69wuV6sfU4rT3ckCqCdiUQls7mTuI-dT2EFxsHk8Mmsg3fKISsZEwMjKJX_IFYp4x9vZILJfT0Ev6faeN1ZVD_sjf82_E4xv1XOqwlrZ20goRYu3s"
      },
      {
       "tienda": "atida",
@@ -44120,7 +44105,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.fLS3P6P6UEGEsCdDAeM9fo0sW9O-enSBGJ-aAGD1EVfaQoojFnzz_I02SzhATzwlVyGeSGJcCCiKra-g8lUbgMy_E6blAYtZOiGy5FT7hyBVOAUnwiKJkOhggELmpdUDsXjjx4Dwo4gPIn7Xdc7FfeMJIav7BjsGwuyJoaXssASkZ-7FAQ7BGe7VbMtOsnWVYMmF2L1lHY_vb-uv9mXfjcmjRcqHPLYrojcQ1AN-3-ib-FXjLGslo3lB6PoXn8l85H3csItG9fH0yA"
+      "salida": "/comparador/salir/v1.uSLaFwkEC0Rp8JlR7JkuFSaarVquOwr0Feaob3GLekeNZhf6hSsea_SYP9r24bnFMQbAUfnjvZxt-W2ZAjUWRX9eMRnxCxzMyb5ijp6rGc-x7B-IyQLz4L5Qm6j_YMlnPy8Z3Xd7JlZltUKk11VBJx6MDR1pmfNLc2a6gbivOLLeO2Z4AvYhGf4abEOoMxMFgzxelMJlGGRY36JCCe-Dm9cttyXyKF0lhRJrOw8dnCQUznyO34QY_ZVQh6xCxTvCImF64xeoccNWVQ"
      },
      {
       "tienda": "atida",
@@ -44130,7 +44115,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.03gU8GTeFVdpClJi4bDz1nzpJCJfnJKHrZTa5n7z4mu88h5vQTGuKLQyXck3O_t6oZ8OvRSQHXbU5LzTdISMvTHr9-pzRtfbJl4_BFZDdMJW0dA93EC01IVcwHmRJT9PsZsGoUiul2VRdBYERT31VVnZ5YKlnOCVk87XFSb2Z0W539VYR4iTv_zGrRSqTiOugQ_StjH_ctKggTldseFZ58wQsfmtp-I85Mh1QRiVmwWTIr3AI37Lzs9MxzOjIJ7s7zH8Glw96-X6Tg"
+      "salida": "/comparador/salir/v1.xHabQTxUEBVKnuxRlf08jqlDQDxRstp8fY7wlTYGWPuvE0CAqXPx1IZgToLuoQSR9LkT9xhATssjr2UUZeA1LGTFpmAgtvR4q3DcwnOChEv6HDGHex-AL9mG8sT5GobH676o19jYMiDHDCUANqRKE0QHTF1TsgHX-75UDObPFYRn3GuW9HVNw_zHyCDRccFH7yOn0V1lOLgMuRnhTjPW10cD5Qj2GDvcOUaaZurvu2WRAcp_EATXWZQMjZ8Ttwfh8_xGsBFnbKICwQ"
      }
     ]
    },
@@ -47015,6 +47000,243 @@
    },
    "texto": "❌ hace 0 días costó 16.99 € (15 de diciembre de 2026)\n• solo hay ofertas terminadas: se puede repetir",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-e4925fb6"
+  }
+ },
+ "7b2cf423ed6b7af1": {
+  "fecha": "2026-12-15T13:09:23",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "ya hay ofertas activas de este producto a 17.95 €, 17.59 € y la nuestra no es claramente más barata",
+    "está a precio habitual (28.12 € frente a un habitual de 28.12 €): no hay oferta real",
+    "hace 0 días costó 17.95 € (15 de diciembre de 2026)"
+   ],
+   "notas": [],
+   "chollometro": {
+    "existe": true,
+    "duplicado": false,
+    "duplicado_dato": null,
+    "ofertas": [
+     {
+      "titulo": "MAESTROS DE HOJIBLANCA Aceite de oliva virgen extra garrafa de 5 l. x 17,95€ (3,59€ el litro)",
+      "precio": 17.59,
+      "precio_anterior": 27.54,
+      "descuento": 36,
+      "tienda": "Alcampo",
+      "temperatura": 882,
+      "imagen": "https://static.chollometro.com/threads/raw/jowzX/2065199_1/re/202x202/qt/70/2065199_1.jpg",
+      "estado": "Actualizado hace 4 sem",
+      "activa": true,
+      "href": "/ofertas/maestros-de-hojiblanca-aceite-de-oliva-virgen-extra-garrafa-de-5-l-x-1795eur-359eur-el-litro-2065199",
+      "url": "https://www.chollometro.com/ofertas/maestros-de-hojiblanca-aceite-de-oliva-virgen-extra-garrafa-de-5-l-x-1795eur-359eur-el-litro-2065199"
+     },
+     {
+      "titulo": "Aceite de oliva virgen extra Maestros de Hojiblanca 5 l",
+      "precio": 17.95,
+      "precio_anterior": 28.2,
+      "descuento": 36,
+      "tienda": "Carrefour",
+      "temperatura": 620,
+      "imagen": "https://static.chollometro.com/threads/raw/Mo4W4/2111383_1/re/202x202/qt/70/2111383_1.jpg",
+      "estado": "Publicado hace 4d",
+      "activa": true,
+      "href": "/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-5-l-2111383",
+      "url": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-5-l-2111383"
+     },
+     {
+      "titulo": "Aceite de oliva virgen extra \"Maestros de Hojiblanca\", garrafa de 5 l. a 3,57 € el litro. (Hiper Usera)",
+      "precio": 17.85,
+      "precio_anterior": 17.95,
+      "descuento": 1,
+      "tienda": "Hiper Usera",
+      "temperatura": 511,
+      "imagen": "https://static.chollometro.com/threads/raw/YW8V9/2094151_1/re/202x202/qt/70/2094151_1.jpg",
+      "estado": "Terminó hace 2 sem",
+      "activa": false,
+      "href": "/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-garrafa-de-5-l-a-357-eur-el-litro-2094151",
+      "url": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-garrafa-de-5-l-a-357-eur-el-litro-2094151"
+     },
+     {
+      "titulo": "5 litros Aceite de Oliva Virgen Extra Maestros de Hojiblanca El Nuestro (6 garrafas por 87'77€, 14'62€/ud con el cupón SOYNUEVO)",
+      "precio": 17.95,
+      "precio_anterior": 28.99,
+      "descuento": 38,
+      "tienda": "El Corte Inglés",
+      "temperatura": 7892,
+      "imagen": "https://static.chollometro.com/threads/raw/3feHk/2085205_1/re/202x202/qt/70/2085205_1.jpg",
+      "estado": "Terminó hace 5 d",
+      "activa": false,
+      "href": "/ofertas/5-litros-aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-el-nuestro-2085205",
+      "url": "https://www.chollometro.com/ofertas/5-litros-aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-el-nuestro-2085205"
+     },
+     {
+      "titulo": "pack 4 botellas de aceite de oliva virgen extra Maestros de Hojiblanca de 1l",
+      "precio": 18.73,
+      "precio_anterior": null,
+      "descuento": 52,
+      "tienda": "AliExpress",
+      "temperatura": 351,
+      "imagen": "https://static.chollometro.com/threads/raw/nx2ly/1866536_1/re/202x202/qt/70/1866536_1.jpg",
+      "estado": "Terminó el 21 may",
+      "activa": false,
+      "href": "/ofertas/pack-4-botellas-de-aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-de-1l-1866536",
+      "url": "https://www.chollometro.com/ofertas/pack-4-botellas-de-aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-de-1l-1866536"
+     },
+     {
+      "titulo": "Aceite de oliva virgen extra Maestros de Hojiblanca 1L - Pack x4",
+      "precio": 19.73,
+      "precio_anterior": null,
+      "descuento": 49,
+      "tienda": "AliExpress",
+      "temperatura": 372,
+      "imagen": "https://static.chollometro.com/threads/raw/LrHIA/1851391_1/re/202x202/qt/70/1851391_1.jpg",
+      "estado": "Terminó el 27 abr",
+      "activa": false,
+      "href": "/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-1l-pack-x4-1851391",
+      "url": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-1l-pack-x4-1851391"
+     },
+     {
+      "titulo": "Aceite de Oliva Virgen Extra Maestros de Hojiblanca (Garrafa 5 Litros)",
+      "precio": 19.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Carrefour",
+      "temperatura": 629,
+      "imagen": "https://static.chollometro.com/threads/raw/V2Flc/2045256_1/re/202x202/qt/70/2045256_1.jpg",
+      "estado": "Terminó hace 3 sem",
+      "activa": false,
+      "href": "/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-garrafa-5-litros-2045256",
+      "url": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-garrafa-5-litros-2045256"
+     },
+     {
+      "titulo": "4L Aceite Oliva Virgen Extra Maestros de Hojiblanca",
+      "precio": 20.71,
+      "precio_anterior": null,
+      "descuento": 47,
+      "tienda": "AliExpress",
+      "temperatura": 4,
+      "imagen": "https://static.chollometro.com/threads/raw/4WE4U/1939622_1/re/202x202/qt/70/1939622_1.jpg",
+      "estado": "Terminó el 18 jul",
+      "activa": false,
+      "href": "/ofertas/4l-aceite-oliva-virgen-extra-hojiblanca-1939622",
+      "url": "https://www.chollometro.com/ofertas/4l-aceite-oliva-virgen-extra-hojiblanca-1939622"
+     },
+     {
+      "titulo": "Aceite de oliva virgen extra 5L - El Nuestro (Maestros de hojiblanca)",
+      "precio": 21.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "El Corte Inglés",
+      "temperatura": 629,
+      "imagen": "https://static.chollometro.com/threads/raw/8KUWB/1967884_1/re/202x202/qt/70/1967884_1.jpg",
+      "estado": "Terminó el 6 sep",
+      "activa": false,
+      "href": "/ofertas/aceite-de-oliva-virgen-extra-5l-el-nuestro-maestros-de-hojiblanca-1967884",
+      "url": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-5l-el-nuestro-maestros-de-hojiblanca-1967884"
+     }
+    ],
+    "activas": [
+     {
+      "titulo": "Aceite de oliva virgen extra Maestros de Hojiblanca 5 l",
+      "precio": 17.95,
+      "precio_anterior": 28.2,
+      "descuento": 36,
+      "tienda": "Carrefour",
+      "temperatura": 620,
+      "imagen": "https://static.chollometro.com/threads/raw/Mo4W4/2111383_1/re/202x202/qt/70/2111383_1.jpg",
+      "estado": "Publicado hace 4d",
+      "activa": true,
+      "href": "/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-5-l-2111383",
+      "url": "https://www.chollometro.com/ofertas/aceite-de-oliva-virgen-extra-maestros-de-hojiblanca-5-l-2111383"
+     },
+     {
+      "titulo": "MAESTROS DE HOJIBLANCA Aceite de oliva virgen extra garrafa de 5 l. x 17,95€ (3,59€ el litro)",
+      "precio": 17.59,
+      "precio_anterior": 27.54,
+      "descuento": 36,
+      "tienda": "Alcampo",
+      "temperatura": 882,
+      "imagen": "https://static.chollometro.com/threads/raw/jowzX/2065199_1/re/202x202/qt/70/2065199_1.jpg",
+      "estado": "Actualizado hace 4 sem",
+      "activa": true,
+      "href": "/ofertas/maestros-de-hojiblanca-aceite-de-oliva-virgen-extra-garrafa-de-5-l-x-1795eur-359eur-el-litro-2065199",
+      "url": "https://www.chollometro.com/ofertas/maestros-de-hojiblanca-aceite-de-oliva-virgen-extra-garrafa-de-5-l-x-1795eur-359eur-el-litro-2065199"
+     }
+    ],
+    "mas_barata": null,
+    "minimo_activo": 17.59,
+    "minimo_historico": 17.59,
+    "resumen": "hay ofertas activas a 17.59 €, 17.95 €"
+   },
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (28.12 € frente a un habitual de 28.12 €): no hay oferta real",
+     "hace 0 días costó 17.95 € (15 de diciembre de 2026)"
+    ],
+    "notas": [],
+    "habitual_90d": 28.12,
+    "minimo_2a": 17.95,
+    "fecha_minimo": "15 de diciembre de 2026",
+    "maximo_2a": 42.98,
+    "pct_bajo_habitual": 36,
+    "dias_mas_barato": null,
+    "mejor_nueva": {
+     "tienda": "elcorteinglessupermercado",
+     "condicion": "new",
+     "precio": 17.95,
+     "envio_gratis": false,
+     "stock": "unknown",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.Auut8FB5gt2KKtNC7F7WKB024XE1tnpobQdQIpHLGEILcHV18335zatLwDXr9DV6KmlWdKHXUSVmrCf6PieLG5IVu1G0Jhlnl-3CB6J77Y7U5Q05CPlDtHewYpzci7tZpmb90l2wM-mcbVy0qqKaYGBbVYw5cKQxO7KCFdp7HN15hMQsnRwH9B5IGd9KGJjUoggKV8JdVCoaksm9mP0mpx64mqLldJXdwWmMoYsdfZhoxC9ocmPBhTiI9-w_8fnr0djC-UmDNt8hiwdiu793rkTLWZ3eVjO6GdCpfZsnZvTI3tLYN5ucSFWxnYWreXUE2oIk2y1zxG7LIrJxN4WLurZ4wYLvwbBDRimyA_WFXVm0gPfaPH-LeimrF_z4xA"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "elcorteinglessupermercado",
+      "condicion": "new",
+      "precio": 17.95,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Auut8FB5gt2KKtNC7F7WKB024XE1tnpobQdQIpHLGEILcHV18335zatLwDXr9DV6KmlWdKHXUSVmrCf6PieLG5IVu1G0Jhlnl-3CB6J77Y7U5Q05CPlDtHewYpzci7tZpmb90l2wM-mcbVy0qqKaYGBbVYw5cKQxO7KCFdp7HN15hMQsnRwH9B5IGd9KGJjUoggKV8JdVCoaksm9mP0mpx64mqLldJXdwWmMoYsdfZhoxC9ocmPBhTiI9-w_8fnr0djC-UmDNt8hiwdiu793rkTLWZ3eVjO6GdCpfZsnZvTI3tLYN5ucSFWxnYWreXUE2oIk2y1zxG7LIrJxN4WLurZ4wYLvwbBDRimyA_WFXVm0gPfaPH-LeimrF_z4xA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 28.12,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.pYacjEosL_d1xCpXm4J4Vr92iMh1OnGtzyEcpDjKYRrVAL12ysWcWiTjmcRJoSl1Pk5V-AMWrSvVCohhUQm6Ud7RVVhh1Am2k8bGlCA3y-qA8_feDXiDEuO3m2xUz_iXjZpbBibc70pd9vDnlF06qhzOK1vZDY75M9cZN0Ne7ErylVWCsHqhBVnqfupxGo14Yc_7VQ8aON4T2urinAYiyPjs-HLUj_-h6kzpkdxy3J-TF4d2hIORxRbnwiNlwjY-YW_5w41dNg"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 29.99,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.2R6DmQZvcWFtdXZLoUXmsibToCvpiXE0TiBgzWiblVFIK2Anu8iYSKbRmHU1GYoLp1X2_5OurGpDw_zh0xm2fh6XkmpQVMdVx54E86wKXHDk6h9AFZIBMt8MA_05FyS3jICY6hWZWqQy8Ann4h4_3ksKAyR9JpcWROhReA1Q6-nMiI1suWk788vH042P2v6MtObMJirgQVdxGo52ndTYWK75BWOwzL2s9UVe1kuitV3wM9dZpLaaSCxmJcrFG5B3uP6fNAK3bg"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 47.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.eIVenmC_5QmPvNRiwBQjgKSPYk8Z0sV5XEoScbyxJOp5QCQ4lsVwYGwV0YwY1741FmQ12maGCAh9DwLGbnQ166BYbKtAoNJaQvcykWfql_97sLw652EDmop_yqiJDBZ4hAHQDiV1q2jf2k-99qXAb-LDB9UXNz5ddzfJiBQKtQWzNOvkAzGtIDeehtZ-Hv-VSsGlxWBkHb27yZWgFpe1fWDS2X-Lu3hKpVHHI1vhWiRYHXtUbTw2MyZK8mc5W462T3azIOUjkw"
+     }
+    ]
+   },
+   "texto": "❌ ya hay ofertas activas de este producto a 17.95 €, 17.59 € y la nuestra no es claramente más barata\n❌ está a precio habitual (28.12 € frente a un habitual de 28.12 €): no hay oferta real\n❌ hace 0 días costó 17.95 € (15 de diciembre de 2026)",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/aceite-de-oliva-virgen-extra-el-nuestro-5-l-bef9028e"
   }
  }
 }

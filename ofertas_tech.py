@@ -23,6 +23,7 @@ Uso:
 """
 import argparse
 import re
+import unicodedata
 from datetime import datetime
 
 from bs4 import BeautifulSoup
@@ -31,6 +32,30 @@ import finder
 import precioreal
 import revisar
 import tiendas
+
+
+def _norm_txt(s):
+    s = unicodedata.normalize("NFD", (s or "").lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return s
+
+
+def _titulo_coincide(nombre, titulo_tienda):
+    """¿La ficha de la tienda es de este producto? Compara palabras y códigos
+    compactos (p. ej. 'C805' dentro de '75C805', 'A65' dentro de 'K55A65PB')."""
+    a = {w for w in re.findall(r"[a-z0-9]{3,}", _norm_txt(nombre))}
+    b = {w for w in re.findall(r"[a-z0-9]{3,}", _norm_txt(titulo_tienda))}
+    comunes = a & b
+    if len(comunes) >= 2:
+        return True
+    if comunes:
+        ca = "".join(re.findall(r"[a-z0-9]+", _norm_txt(nombre)))
+        cb = "".join(re.findall(r"[a-z0-9]+", _norm_txt(titulo_tienda)))
+        if any(len(w) >= 3 and w in cb for w in a):
+            return True
+        if any(len(w) >= 4 and w in ca for w in b):
+            return True
+    return False
 
 CATEGORIAS = [
     # gaming
@@ -166,12 +191,9 @@ def evaluar(cand):
         titulo_tienda = tiendas.titulo_producto(html) or ""
     except Exception:
         titulo_tienda = ""
-    if titulo_tienda:
-        def _pal(t):
-            return {w for w in re.findall(r"[a-z0-9áéíóúüñ]{3,}", (t or "").lower())}
-        if len(_pal(titulo_tienda) & _pal(cand["nombre"])) < 2:
-            return {"error": f"título de tienda no coincide: {titulo_tienda[:45]}",
-                    **cand}
+    if titulo_tienda and not _titulo_coincide(cand["nombre"], titulo_tienda):
+        return {"error": f"título de tienda no coincide: {titulo_tienda[:45]}",
+                **cand}
 
     # el precio de la tienda puede ser igual o MEJOR que el de precioreal;
     # si es peor (subió) o sospechosamente mucho menor (otra variante), fuera

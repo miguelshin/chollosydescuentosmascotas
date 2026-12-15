@@ -35,7 +35,7 @@ jobs:
 
       - name: Buscar y proponer
         continue-on-error: true
-        run: python tech_cloud.py --min 15 --paginas 1
+        run: echo "Tech nube desactivada: las pasadas se lanzan en local"
 
       - name: Guardar estado
         if: always()
