@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Pone el clon local al día con GitHub (sin perder los ficheros locales)."""
+"""Sincroniza el clon local con GitHub: pull y reset al main remoto."""
 from pathlib import Path
 
 import requests
@@ -12,7 +12,18 @@ h = {"Authorization": f"Bearer {c['token']}", "Accept": "application/vnd.github+
      "User-Agent": "chollos"}
 raiz = f"https://api.github.com/repos/{c['owner']}/{c['repo']}"
 remote = requests.get(f"{raiz}/commits/main", headers=h, timeout=20).json()["sha"]
+url = f"https://x-access-token:{c['token']}@github.com/{c['owner']}/{c['repo']}.git"
+
+try:
+    res = porcelain.pull("data/_repo_push", url, b"refs/heads/main")
+    print("pull:", str(res)[:120])
+except Exception as e:
+    print("pull aviso:", type(e).__name__, str(e)[:120])
+
 repo = Repo("data/_repo_push")
 print("remoto:", remote[:8], "| local:", repo.head().decode()[:8])
-porcelain.reset("data/_repo_push", "hard", remote.encode())
-print("clon puesto en el remoto:", remote[:8])
+try:
+    porcelain.reset("data/_repo_push", "hard", remote.encode())
+    print("clon puesto en el remoto:", remote[:8])
+except Exception as e:
+    print("reset falló:", type(e).__name__, str(e)[:120])
