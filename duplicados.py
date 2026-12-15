@@ -35,12 +35,21 @@ def palabras(t):
             if len(w) > 2 and w not in GENERICAS}
 
 
+def _num_modelo(t):
+    return set(re.findall(r"\b\d{2,4}\b", normaliza(t)))
+
+
 def parecido(a, b):
-    """Mismo producto si comparten la mayoría de las palabras propias."""
+    """Mismo producto si comparten la mayoría de las palabras propias y los
+    números de modelo/año coinciden (FC 27 no es FC 26)."""
     pa, pb = palabras(a), palabras(b)
     if not pa or not pb:
         return False
-    return len(pa & pb) / min(len(pa), len(pb)) >= 0.7
+    na, nb = _num_modelo(a), _num_modelo(b)
+    if na and nb and not (na & nb):
+        return False
+    comunes = pa & pb
+    return len(comunes) / min(len(pa), len(pb)) >= 0.7
 
 
 def _eur(t):
@@ -96,6 +105,52 @@ def buscar(q, espera=90):
     return out
 
 
+def plataforma(t):
+    """'switch2' | 'switch' | 'ps5' | 'ps4' | 'xbox' | 'pc' | None"""
+    s = normaliza(t)
+    if "switch 2" in s or "switch2" in s:
+        return "switch2"
+    if "switch" in s:
+        return "switch"
+    if "ps5" in s or "playstation 5" in s:
+        return "ps5"
+    if "ps4" in s or "playstation 4" in s:
+        return "ps4"
+    if "xbox" in s:
+        return "xbox"
+    if "steam" in s or "windows" in s or " pc" in (" " + s):
+        return "pc"
+    return None
+
+
+def _misma_plataforma(a, b):
+    pa, pb = plataforma(a), plataforma(b)
+    return pa is None or pb is None or pa == pb
+
+
+TIENDA_PLAT = {"xbox": "xbox", "playstation store": "ps", "nintendo eshop": "nintendo",
+               "steam": "pc", "gog": "pc", "epic games": "pc", "instant gaming": "pc",
+               "g2a": "pc", "gamivo": "pc", "eneba": "pc", "loaded": "pc",
+               "kinguin": "pc", "fanatical": "pc"}
+
+
+def _plataforma_oferta(o):
+    p = plataforma(o.get("titulo"))
+    if p:
+        return p
+    return TIENDA_PLAT.get((o.get("tienda") or "").strip().lower())
+
+
+def _plat_compatible(pa, pb):
+    if pa is None or pb is None or pa == pb:
+        return True
+    if pb == "ps" and pa in ("ps4", "ps5"):
+        return True
+    if pb == "nintendo" and pa in ("switch", "switch2"):
+        return True
+    return False
+
+
 def revisar(titulo, precio):
     """
     ¿Está ya publicada esta oferta?
@@ -106,7 +161,10 @@ def revisar(titulo, precio):
     utiles = [w for w in normaliza(titulo).split() if w not in GENERICAS]
     q = " ".join(utiles[:3])
     ofertas = buscar(q)
-    parecidas = [o for o in ofertas if parecido(titulo, o["titulo"])]
+    plat_cand = plataforma(titulo)
+    parecidas = [o for o in ofertas
+                 if parecido(titulo, o["titulo"])
+                 and _plat_compatible(plat_cand, _plataforma_oferta(o))]
     activas = [o for o in parecidas if o["activa"]]
 
     def mismo_precio(o):
