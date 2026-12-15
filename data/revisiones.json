@@ -20497,7 +20497,7 @@
   }
  },
  "3c352a1597a44d6f": {
-  "fecha": "2026-12-15T13:14:10",
+  "fecha": "2026-12-15T13:39:11",
   "resultado": {
    "ok": false,
    "motivos": [
@@ -20630,7 +20630,7 @@
      "stock": "out",
      "marketplace": false,
      "en_chollometro": true,
-     "salida": "/comparador/salir/v1.oseACNbdtgA8bCWSLmwwuP-nyIGxjUEI4QxPnAU81__h7SpQ5B7bp9MJTe7aAnvkUQyZ5hdjNp2eWrvpdv2XZmvv0PO1ew5NeOZdpQgihzUHlt6gUjGxZ8bjNQ-IhlE1IKFsnx6qD6fq_1V8zFjI2zPvZp97OKzZ1s8wcyPbOBoXSN176-nDed5vrJr-dbr9Cp8574xqqoEycVXrK9KY-cRQt360sZ9G8vJSW3-BI7CT-6iH2kGHntqQIt5sQkoGNWS-OrwLmyswhrddbWxe3jRyEMTEKx75y9Wg2ZxYCp0dVkmvnKO7KtJnauLCuKdQSX4"
+     "salida": "/comparador/salir/v1.tR8sRJJcdJKSN0cE2kCAXIcCkLk5gav-2fLjD5LDChn8EiWkIf8q-UeJ_LO4JOCEgbFdc-AfD9DiiYdBnSpTp74I-EkgrHG1XYSf315a9K5xGWHGbawG5r6OiQ8JcoH6RQrJqy1_PSw7VodUFlVb9B4LKqEUAaSPcYetn1La2HQBCr4GsoLeGaDGg3s_XKq1lsjgM4o0w7XOKhuWKvpHG5fCI4Ufaj7TTgl4mO0T4cL46I33lOnYIW16dMvnpwzcXkTvaaUvXQphti-ygOD5t9CRiIYvh1-o_SgX8nfR7jkBXi2Kh_jTjfRE1Qj1wHxl2jU"
     },
     "en_chollometro": true,
     "ofertas": [
@@ -20642,7 +20642,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": true,
-      "salida": "/comparador/salir/v1.oseACNbdtgA8bCWSLmwwuP-nyIGxjUEI4QxPnAU81__h7SpQ5B7bp9MJTe7aAnvkUQyZ5hdjNp2eWrvpdv2XZmvv0PO1ew5NeOZdpQgihzUHlt6gUjGxZ8bjNQ-IhlE1IKFsnx6qD6fq_1V8zFjI2zPvZp97OKzZ1s8wcyPbOBoXSN176-nDed5vrJr-dbr9Cp8574xqqoEycVXrK9KY-cRQt360sZ9G8vJSW3-BI7CT-6iH2kGHntqQIt5sQkoGNWS-OrwLmyswhrddbWxe3jRyEMTEKx75y9Wg2ZxYCp0dVkmvnKO7KtJnauLCuKdQSX4"
+      "salida": "/comparador/salir/v1.tR8sRJJcdJKSN0cE2kCAXIcCkLk5gav-2fLjD5LDChn8EiWkIf8q-UeJ_LO4JOCEgbFdc-AfD9DiiYdBnSpTp74I-EkgrHG1XYSf315a9K5xGWHGbawG5r6OiQ8JcoH6RQrJqy1_PSw7VodUFlVb9B4LKqEUAaSPcYetn1La2HQBCr4GsoLeGaDGg3s_XKq1lsjgM4o0w7XOKhuWKvpHG5fCI4Ufaj7TTgl4mO0T4cL46I33lOnYIW16dMvnpwzcXkTvaaUvXQphti-ygOD5t9CRiIYvh1-o_SgX8nfR7jkBXi2Kh_jTjfRE1Qj1wHxl2jU"
      },
      {
       "tienda": "miravia",
@@ -20652,7 +20652,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Q1LtHeDJCwipDOupEsII2lclkRDe8XDOdRmcgKnzHT0TETQWIMrhSsMcwUFuEH65078KtPmkXCbHG5o1SK5w4MVO6-hNL5D7dqNZhOeGBWgqKsWPgJfzrNv68DowSya-MZ2c12YGBJdqnuVqp0p5EufJgzX2x_0uSorcVCZi97cKYGz2tc3XvlKT54OLP3vbfgemsFaof9ghwOQ192eGmsIpzxVdPPVyO5c8qKgXegtzWovCqq9H9IYLwoOBO8OkuY4otYGw"
+      "salida": "/comparador/salir/v1.2YIoqhPddhOJskZpHeiz3CkHq-TvbgX_BGZHgnzLraw9ci9Ov1bd7IoS23ixE0oKwp0ZFXQolI5dU28HH2OwuOzM-KlIuKvsDnk5-5_BG36Cs4OxdY_McrDbsZQV_B-HDBExtJzmVz3mjj5CQ9bbmvp_0AwNenanoKFj9IJampZsvphyzeQgrxc1RMGfosdqEOuJdt4no3RZwHAVnfTrhM_jcWNMvVhBhlSO4SCHPRLcDbqvXVnhBJ26WXAtBOcThSfCQcVz"
      },
      {
       "tienda": "amazon",
@@ -20662,7 +20662,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": true,
-      "salida": "/comparador/salir/v1.nf51CM4nJv_VgmOC70Tvof2N485lxrg4YguTge2N6g3DkB0Bsawk0TbtvThroLLuBULUHuqiM9IKQ4J6ABEZgW6duIVKhB352zobrdg99YUaiL4iOO2tf9pZDr1DESXJL5TqqRFIJQnUYW4n6WETdf0IgapxfGwFBOkl7i0MHQFl9VkLNsxeSA8xAjXxqg1QSi1OoJMBoyVXVhbQ8Ngau_cGRRaNhmkn_NsntFUP0iLqoHFl_CulBJeGrJKCCpjzmEjQmqInJOo"
+      "salida": "/comparador/salir/v1.RYdReyu8g4SAxALXFktuTE2imV4OnRNObgJ8IBcmPRpJdtqk6mUeoZkhWESwlvlHP0diIOmj_ElOdub0yLSk5PmAIZkSu0p7R1Pc7iMD_4Uyl6SK7B8vxbVFYgk1Qu3L4OJDxO7OMW07ulZlgA-YxZUYOlD5J9qGIl5jNTlFrIuLzkqX3Z2cdWzssAfcqmr7dvyNu5EJMOKlkfdcm9IwlxwV3_hMMf9vPMjxfgoHeyIM2ciuy8_19dn6FoOU--P-Ay0Waa9FLc8"
      },
      {
       "tienda": "tradeinn",
@@ -20672,7 +20672,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.P6pLmIgZf5gi357yOiS2Tsbghk3_wnp2byYB_s7nlcmgQ009xf7yPf-aub_TylJHdPUr_cLgp7N60G1k23ogVy-5Iv-vqVYH1LlZC82oVNro27OzBXKDDlUXIPJnEGaUp2B_Dgsa1sCQFtM1wTH4eYeuPaISo4aY4tkS261yMmhigb8TpxE7KIagzV_zuutGyi23dDquZPKw0cb_p5ODNcbS9_TXIomTVU5qm4MlrzqbTrZFtwoztBHllcAgE_La8gaZk5tDU6YppLoeeVfm2G7pwko3LBFaDoBBpZ3uJXwDJpdRUw0-5S1mPdhq8pI_KqirtBraHwFwc9E"
+      "salida": "/comparador/salir/v1.c7-eGR26ztfwkK5aS-4X-3MYqWx6AhSZCdJOW3KBYEJAmmzfnPoRlxZQJX4MD_2vkwG_Vi_lvsHhFZA0kV-yIs9iQ9XDxt5EJFZyS7KJWZjg94I1GvhLGFDe8xwcuAypomAhcxcHy_E5p4d0bsZYyUcPsK46TZK_ZDA-GS_W5RdvcWbLv5V9ivYJGTnepFtqLfkfDRSMW1ycXvh7fqltxQLbFsTjcHsfbwdWNcj7Jo9In2FvUcvsg6RAA_ic1RrdphJLaLMmgc5dJFOdqJLHGfbzDdjRL6Ep1Iyd_9C9jVQ_KjW-6BFTtY76461oga0jcIyAK2BvMsIuIC8"
      },
      {
       "tienda": "elcorteingles",
@@ -20682,7 +20682,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.2-jDjfRCEpRvfSeHVjAcXbi6UdrFWJSEWlKDvJOiADajmhXpqxK1pyaUwNs-N2dGugsyAuj6SI9vrZ4P6664SphSwgBDcP3R4wtWPPIVG0sboBqa8mHK_GWGzJqa7G-RdfT0AjV--pbO2ZWEjA8UJYiAOiLCS7-Ec3QKP2TizuyU5Hbt-GucZZ6RynDvPu2DSnedSQoz3ZRXBtFc57HoqjQfhYWC7weVFn1BqOYJYnWVJL-ArDIcZJsqR7Lpkpw3K6Hf0zTmLy9tHezDEgW7S0D05AowlwA6G9rSiPRscLmXmHIVVg2XA24"
+      "salida": "/comparador/salir/v1.nO1V5zqKQKeo72svHIoc7f05BXkBcMXYajutjhvrXWtds4_17lvIk7Ax9R-JYmkf4X10RfVeE-Rmoo1HzA_kPRInNJUxqF33K9YOpPJT2SI7LliM9dtn7Rcw7ckpysXOM0VK33RI8bs7RPvfgaze01zU0fuZB0abnGpoO_V8Mu5Zij64cCtUy1uEkG7ZkHixyMSvjq1_OdJPYTktULWM1e4Ruo3AZw70eVSUheMfxZVGaKAb33IbHPNQfD-L44vc_hty8S5FsMRG2Efhrs0FJCpFv85_mOLmw1ImYXn_yYdcnUS73Ifs_os"
      },
      {
       "tienda": "wakkap",
@@ -20692,7 +20692,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.O3kwXbwjLvaxcqR9vSpITxkusx3prRELtmOxZmZ_lCzZ68DU3tN4b_tANWPLRX632MrdSnK6I3ZhUEN_p65SGOhks2ZD-wNhfuXZKERbJ-k73RL5qDAYg5csI8ps3mQW7HUbghFdSp0Webiwy8uTzaigLWtquM8iUV8-qMMteRQf8MWu8GTZOzdfXDWRdGzqp-S3so28c_v3t8CPOOqfQV1CHdSexPpdIPh0x6HvqnXN6zV0mGpJiruNZYsG6vVmnvrmoKEnJzMfOC76PtTg4re7IsnKPnRghIgTT1BeTO5xw2dKDMMR7O8Cybgsv8lbZeSz3MpOtQ"
+      "salida": "/comparador/salir/v1.wqysWglijd0ZcoI_3KSbRWb2KB0Jf4UxokgHV-1kE84YAqtZox3iFj90mLk_6oJTmQTRo7cb44u3E53dJFw6UqBwiyA6Wi5eE8525TKc7H7hKPPJqevTByCu6FuNtAAJ67X7dJ5DY-Id1vT3T3aRKi3MPKFbsCXq5hjf9Kd0NKttD0sdHCyHrkJ72cwP_-NTDEv9WxEmH4LVOA-aMKMACcBQ_hBTM8-g_PIplZ8SO3ZwY8-iKB4-Btcji3gEpujTQqnwozCxqsqXfk-0ruTfr-GYOigGLddhPx44nsGxADq8qtMwFjWRLIfU_Y5X6Kqs8COxmKLJXA"
      },
      {
       "tienda": "wakkap",
@@ -20702,7 +20702,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.IsItWkFNlXIdaPKVzfP8Qgr9Xr703ZMyxsaWnLhOh4YE3WtboGq20OvcKg2MXTywLJNiaJBdGc1dKxivJO2i7RtmsXRcvFKK3Gfxj62RUFdXhE-nAOpDTmjYZOIOThs0q8gpyYievnrYXP2k88-GzHB13xQv57J6Jzi00aSoqfKFO7xQ9EpOAPwxtUFfN5TA2tmDXu1mQBCKByE_C9SzMzCtwntELdXa_aivhl0t206pHTF7vR0eZU_MrRB68OIbndfkV9Yw1w3r4DhY6oZGsREocZEP31dL2AAXuE4CV4PwGMH2cLqQINVdmtJwpKXLUHBsFqSCtrcnsQ"
+      "salida": "/comparador/salir/v1.3Bszw2BXnVmAXKuLuaqHSCQR9fhLL0nb_RZRqZekBMAMwmhyXDvfjHEMl5s9RmeaIxZQzWNOUNysSysbwSe8t3LFWFDmL59x0VZsFUs2KZ2rAMnojDQmPXhZVq7yZy8HpcC3FMKwbnV9KftdIUMKJHI1SIGDQeusrixWUrmYE_Xu3y0Jk-TNTj6xDGB5WehgxIbFltMjGSekTjQ-trNRzVKG-1vs6Ip_NO3JJpaclSrgNgvEILyZbeSepj6zUvtrwbs5RGqq-NqjIRSSk1igQ0o5KxBa1_DvDNiR28_IkWF7wRDpS6RdH7pbt_VnY5zNpfxYAqn2KECb7Q"
      },
      {
       "tienda": "carrefour",
@@ -20712,7 +20712,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.kevr-i4TFv22Rwi-FiAIkL0v-9tpGCaHMziiDLxfh7mkiMd_MOOwgS9mQXCuiTyyRnNmRpQuHUfYMUHJKzhXXcp-jsecMFMM8K2X15h-C11SOweB2WiLm_KQ_hPaALHFYqTauW_xYTKGs1JecyKCgSxkZvGQikXKXrOXGY4HqYtknWTReJlRE7Q108M6R0pbjtyX4cPGoCk4IT_ZY2tMUtvJTEdJG9GVKP7wUylrxQDgBFyCn4InWgQe4WmwqQ13tYLvfiKcZD-5gRoMyUnNzxmXDkWF"
+      "salida": "/comparador/salir/v1.fZdnGNkUsyNEy_L8t9o0rIvr29HG_mEe80kINtoUAX9Y4sBffg4DGJqKNKOutb18pvXRTmtq_SKh8GCBuzaKYWQXJ0ZTQqOb0lfNkc3sULoRBMrG9Or_kCg5SgPPq5A_51OnjICUPMhjYni_LzxjqCWPkMhBhyEdqpCD38pVggKblxyNGRvUQ3Boc-lxMHN2Zc7cULkldDdMjg61vvWENX6AQVv1BGEGl3q1AGgXTMdNHsFa6OCzgozP5lfREypec1UVJhEtT1MDa61bni_O3J9856t3"
      },
      {
       "tienda": "todoconsolas",
@@ -20722,7 +20722,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.nq7uuywDYwLeR4jcdBrgA35Z2ZWLMvUlkyvdRqGW8xzj3o3Pmd9vYe-uAQSWutc0a3Jva-eokIHC89KcrBULkLpaatBKHKgLG1AQnjbBQ7gA8ok9aPIK2eDruKEQa-sImP7zNZ-O2d4G82Kg2Lpa12ZwI6p3ZpvFpX6nyUr2NO4eOhOb1Mpliyw_vI2CceWpiIgTkMx6WMqvJJvLQ7LP1bHXizD4kJkS2fJsD1rfxramwV0FV7Brw0FaIDfTXzHZOoZIGwvfkB2y0SDvSNE3N1DMfxQfXk8Dq4snJBhVT5JX1jdHHy_VeeQvC6VwRCHSIHrS0INaIzGeVGCWigk"
+      "salida": "/comparador/salir/v1.mlZedvaIPUC7iC2ULwyXnkHfLlF09wjZBUC6svrRgb1byeCXdLwErchJX-WruEdys3yw0x26mSqZuEQL5PNfW6q6Swf5zPSo_cPBAmK1vephAs6bJaL7Se0alAbLcQ6oGM803nTisvxxLR_VgMVofuP90NDzNUT84eaggUzbi_ynDhx5N9spJVmNjFndMa7m3Hpf9v7r7v1vlvm2jqyZfJnBp6Z9xMP5Kog-8fP61_p_r1JnMAIfX3fze7rCH-eNdWwG0KrAG5AvlVmFB6jredqCdV16FnZN1fwgPJX5TDbkgXt3J75ETrWCAYG6NKzPJoTYTWoHeZanuYh3pJ4"
      },
      {
       "tienda": "todoconsolas",
@@ -20732,7 +20732,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.p_CBOdjyzJ5wIQB79AsgnSvyFoTZQTxNYYQJ2WRznLlqIE7qHZuXcUHpsFLprlKgLiiUH-c8ar0J66PlWOpm3y7hukqpYddHVe55gppINkdJQHxQgfvLUmR957vANURFICnv-UspgNroIU0Atmenlv-sODLhxMGFfyufEM-qAs0IyUyi3D6UlCFyMNKBNH_a5JxhHKqsXba2QR18m0tAmtV6udZUnph44sPvUmkO_m1A_1-2uGhFp5OoqFgxANoCFH8sLMNxpLGrngEihNESU300fcEVcsLcYDmVwRaFdT58WteKEVf79aedFhQ1EmNZ7eNCo55zEG9NTUGNB1rTag"
+      "salida": "/comparador/salir/v1.T9E4GwRfD2iaa_mvvZ5xGStulwfAJq4cZ_yGcGlm9J8KJYxhsOKz7QazJ36sLX5lWufvcFHZzq9rzvlXLNDPROV5VLuBBQcKFuHqIxtd_5SBbEa99M_QHJe-Nq5jeOIa67t7pJCnRV5iG8niUzqoSgnjzm6WzeWcHHlrOzGcsH29YdAdM3HLuLlNOjFc1GUJckFWFbseMLC_EhtdekHgi-7CHMHo3C5eQrViCSTcX7iQKx4abo2VOz8Qe143MwF1Vp0BZ7JjxpL4d7wAvxVl-n_FmR0GKESLw87R_Smn2ey8jDktaNn8JAaE10WXC1pFQEu-To3x3uSPNNqFHg5kLA"
      },
      {
       "tienda": "todoconsolas",
@@ -20742,7 +20742,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.XfUzIIKrlM9bDEnuMRPZUAOwIyNxMnKsyuQoSmeW6sexYR36SwmxhfCjrkHOd-vVWCEv84nU7I0r3t-nRJBFlipcrvGUjUtbAs01F4uVe8VTFN-n_fEvlCXRNhRoIQtsoxV5u7zNDxbpCEbmGQFbHU5MhEF-DmigMNBHHc4LlcX80URvGc9izoqQeyzONiGFOHdGxQY0Ss7tisr5dRsNsdVe9WiI9NLFCfga2O4wLR9ZApzE34-y-zbvDMlNDTtEkiTZiWl5wWAphagwPZ3zAO3vI8R5i-MNexLtZDvXpUkb3QMUTynWCEUbD5NNTF5X_7ovqTQC4c09vSK8jtM"
+      "salida": "/comparador/salir/v1.A7toSmo5Z0dlrTO5cXpv3368_DLs38sudm9FBhzE9UKBMAbFaIXU04uLhJ2B1yQ_Yx3sgxj58xsahHjh0bBnEiOxfJkoo-otT2mVaUyA4FmtDACAVrNvjVpdfztAtcM-7DBSZ4XfgvSMoeftRH5czYYG0wNKZR90SDotr-e-F5Gyg-Mz4YuHu8twEICzTuuww6_Rdaj9qM6EIPjrVFpTZix8BxJ1YTkyeIfT0obLg54rH0e_oadEoIVu3138wB1GHJ1yVpFyK7z-_ItZla3BW92aYCTB01FH5Ur_WMumOi8r_9YUIlZtYM9ttCtgBNWFkgJLkCCv4reYm4LepLc"
      },
      {
       "tienda": "game",
@@ -20752,7 +20752,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.CHOCDYtrFirYckGGnFaBhiiD0uMYYp6rLnEhs-1VnT2zUinly26awQoXKm8LK8Wan72WiWxraD_DeMM8_wufSdySQr_pCtVlkSWKUjo6YFKdpYjjSQsh2PnuvjQrB9vhrSegE3jwi-jq5LCUYwVhaMpA1xrOofdFAsiP_Rc2sS-yHBxCK8sIX5Cc9Wpju0Jcq46JqWAHrkbbtQlVizklk35-wZKlNthscsn9LoayMbuJ9WZa"
+      "salida": "/comparador/salir/v1.yb8oKnuo8uMO-9N6Q-njeDQmpNA25B1_2TZCca8VWyFW3N2JbGGv6inwbvkjrJ2EonpL7pxPnJOzjzwQL7ZMA_PsInrkT83WfZp_zPsdIMFCVqDPrtR_J1nB_n_94E8npkm3wldmcrb5LKR5lEmI8eXJbFgGUbu4Uuc9eA6Qa1o9VIArOq1BdVuk1u2QGfP8xMBKb8kcEwVpBD-H_KBAYleb_Q1AAdPdYatfM1y7wMjyFz1x"
      },
      {
       "tienda": "fnac",
@@ -20762,7 +20762,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.0vPhcuJkxQDlwTRoYwUQwcRtkusen4qgMcPvi-MKe20GTTgSFZCWbFuN52kd-0wwDtIAWLgR5TY90FPfZWRKD2tXZ9LzqKnw3BknrokkvP9nAsWNt0CG0QvlEgMM0jTjfxDwXgJzWlH2tXsOOBPFG2_ZsYrioowIT-3MnOSDRK9bRJsYGddaaQRt8tARTRaCvfku5JkBCgeo7qPXSQxeUmFlkdwRN23aiZa1x8EWeMUakU_MGymW75dZUZrVQlcAbDwXTvsA71LaAoRDCySdr9UbVnO8F8KWW1yXa2WbXdTWK62LXrM0O-OAYrKFWmTOdUP6Ja4vY0VoBUI8uyi8zM4FK677"
+      "salida": "/comparador/salir/v1.05v2C56LcTZFS02U28kjVoH_uM_VQjhsODgHxu6RaZ0fnbuBDxHyBm17nSHm1y40_AVcsOneoFq15Puf5j5a5vL18HGhrLtH3Bo9zkR6D7Al95NMu-03wYk0XkPWCTgBsn_XuBjEqrPl92NNnRZ-5BHtXoswQQwiTkeHzAqWmk5BB_28SCujOiEXZtB2E8_3_3RH7fqZc5cOzEnluZoMqcoHcILBxo1-x83elP-uGq_FdY87IhXJ-1Q3mhkqG6xkyQdMNCfkarUiS2wd-ZvBDUt_GcSJrcXODIW_gIJOAM2xVSPVKbSxOfKJLOjhzLTkV6F9jgIjnWH8bka7_3AjVY-vs5-x"
      },
      {
       "tienda": "miravia",
@@ -20772,7 +20772,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.aLuEbQAFU0AYSlSgES2L6IzxvMNf81TmSxtZ6jNoaDwIAnoifa4UVQM7kw95F65CCu791UX6l05keKyRCRjuK8P99HlnYVcRyjQGlr_UTL2FhgcenjEhu7c1IEDZQKSe93azg6-dz1oOCxnv8XtEsS5y17GEwv9ODUTB9U6KYgD9NQc8YsvMr7VemZwFikyentgK9RMaNzDRoAhBnD-gYoDW_zAza9LJjM3QeHaPoOqu09tc_R458xW_DdXPxSU63OW_VmrA"
+      "salida": "/comparador/salir/v1.zuHcfqJtZ7KSLQoPRgqomFzzzV8ioX4TAYPgQyUta5-awxW5IatXii8adqj5I42_X4SvwmsrJ46SyeYyxe-TAqTwORS0Xh7hJrDoEbDvW8_R8X3TA8bjkNyXjV4oHuY7IxOSmSjL8Bp2RSDlD1dClHOiOH7w1V3S-D7zppL3kzdgBk8nany-lziZTH2vS_mp6weeNWvwMxQ2CdzTNFC6X5BGFkWLdIvDw34nzwe21oH9spNb3mb0PEALLQVpjJ-fdoxa7PKT"
      },
      {
       "tienda": "pccomponentes",
@@ -20782,7 +20782,7 @@
       "stock": "unknown",
       "marketplace": true,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ft6cFEVYqT5UBPRqDQDRt_dxCjctEWsdHc6cByZ8qOtQyguhedl9qGMUcCq1WhGOfsSExMwhjJNIq6M68BfRlcXy2coD7pQCZWo-w_vYqjSH7XWafGBRDIHs_wUQtLc9gBXSayVktFOLgvgw0Fx8DEOIRPLaXQ-ZsqLzFvZsGVOnwErPNe9UGO9Fk6ioGrxm6Vl05pH5bj2PGEbFNqkgJErWPCP4qJG6jsKTitsPtaaUCIf2_NkahMMEmz1eAou7p0mbIn9_ZpYQpZd8-zYoHysQ7ZLLe_lK8Dw2-Gg"
+      "salida": "/comparador/salir/v1.XWhto9IY4W78cwkhJmGg0klqvIuTbVhRhWM58qRnPeFX2DaYJLLHN2Cdrvv7zuaIfXwB4M8DfD8UZW1nwFLq8zX0e2ePNhJindwUq1B_hq58Ct9DKztxB5FFUBeSVzO74AQcVRm9xjfcPxZNP8kvX8VDvaYJij_ehegbsRDeWtQYmeQjSDHD-3irfjAFw-p6k0VWCc8ghwmHbjxTZRSyq6tw1FqpdLRssMsWBv1j6fZwgxI7ejNS45_vmXQCi-wNpMy3PaK1axlYMuNDy452Duqpqs_ulYZ3qIAZmgQ"
      },
      {
       "tienda": "miravia",
@@ -20792,7 +20792,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.AtG8fuhP1QYlztXHubEQM0gCYBh2E7ZZHFSyqZwKZRV8xT8q_pjZWGDWpLoETl5gckQWBz5qbn9L8NDoM6bVQrHna4DwQlkxkT6PWy2wFCqIdsdOHL_C6HXEyzcJnTtdc9IWfHVKzNsJYbqm1bxMuFxsFSSSF4MVsi9zZfQAvexJRd2ExUn8wVPbgJss2PwAXbJsD-I95p3REsPp7PK1WWPlidvl5Rj-l3YxEWRgbzedBhHbq_kTl13FZVu9fkwfQUwIhxro"
+      "salida": "/comparador/salir/v1.aiw5Rt5MNGFa2uqychBhSirwUDzq5dxhEaz2mZA_BrxhvZ5LqAqiwxAW51HsvzUDfVcAjSLo1snOBhPk9BoS_c66z4IKDUgDQjI1IQg_gK0WbMB7J2wjeVQYQBtztaPJQRC4lHhzA8ltehsorA9kcFKLmcmk5qq9ff1xdEp8hvi7V6sYRkJZ1v_xEpAtA4y36Ko7H_YUE0s7FJ29A8aNEjBGvowtfhCFYw8YLmjeblSwse5HutJjqLgQDoBFSsIsOORCPwEt"
      },
      {
       "tienda": "bixoto",
@@ -20802,7 +20802,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.9QHBgow0fx7672iALwIajnoj4GkKcIwxFaqZl61JFKU6qaQWZr5ehVia1NiPz4ZxdloX8s2tUVytWWdxuKD0sSK2QHgpfwotEC_o1Kc-A90GnqZ2IwNKrY_RTsztPN9zDPRBCtuu9tIrQezk8E12NZ_GOEvszhgDL5Mb3H6r5s24W5wgz1JMUTvvY4MmbucypD3S47L2lLblZ9byyjSoPftd2wCkvX_tYfwUFcHu5lJW8mgAG-DccjC-RoXKfYRs5kWcMf9FPpP3x2yFt1LY2aSbQirD"
+      "salida": "/comparador/salir/v1.Ojlmceu3HfDcZmatXx01HsKahgW0Yqcf51aSMzSVJCnPtX3zvdIpkqIV6dpSdAZ2L0gbLspWLp7_m0pdKnp2ebDUbF-ukA8ckJYWPQK-eCmFB6Yyy7xJuQ5n8WakBJzPae5gIX3ugWjodGIApbWOhPiHhnjJ0_5muNTAFmpvr9burIwu75jO3oTh42hzJ0l4bTAGT2NrQ_bXy4tdjPBc__NApI6QE4lL-DIc0QSxIoIh-qXp_F7-rTfsQdErpGbNDJILHOtnSAqJdCV54VwK7jYNyAzH"
      },
      {
       "tienda": "miravia",
@@ -20812,7 +20812,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.6DmYAhVlrmI73qur8Y7k3xRuplI7eDihUD4l7ROppT42XaUZhGuDHviEzFRKWwzcJIlNeHKJRjLLYavYvicVK_pvxRCQGCWbyw0qumwoLvqcqKeEIckTDoxpBRNC03eHpCG2KBISnYVsdJHhyNK5nRxe9kXiyHZGYKpnbWGu8Gmk-Pwi9e3wyhdhqBjqpacDNyBRKNzzkuLYBNg575b95cSz8p0l4lS8WFyAooEn4JXnJLC_70vi8rfjg-_pmrt1HPAxfdgn"
+      "salida": "/comparador/salir/v1.24TzZu4U1h_dZXtI4AEtwQKEbJzfYzDpoMiW6YWgdWDkJDkum_Tk9xgU0K0bPJcsNmgdtXTzuiJNGZSwEFgwmPOYuZ3cgU2TZJe5rmk1DI4_Z63JVVgtv0-Lmskr3LWkcoDI3UB6MO3lToB1Z5LAGYDZEQSDPLoDtrzbyU8WptK-zu3hFWVKM8gcamiFJIHtaV53hsXDbSPU4TBDF23eikxxghn9_wu13oHLSme7BT2JrWsOKkB_iw34Q5k1oCFVkMkKJptO"
      },
      {
       "tienda": "miravia",
@@ -20822,7 +20822,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.fgNse7WVACzWEDqlYv9S7azbvbNHS3Z-6veMB80IVGE2qJuQRf0XC10-GAA8SSpvepSZn2fx6YCxoosiIagSPVVvUPnp52lN7ukd9L1YhZChB8IhbHC5YU4unQMr9Rm-r0CdXD5KiaNcYi1GmOr0n7pxAQPgHyszd2E-swgdPzJRNnEHSr5T4dZGaci8UoV_5hBk3as7LNjH3eKCiUKhtAzMLr9WfdEbyAtxHIPpk1r1Wsn_gQ8SGxsyNJAaIIL7K3PLVUM_"
+      "salida": "/comparador/salir/v1.gWQ920DmTqp7Wiig92_ctd4zmMbHd3OGKvWxlZ04dHmv4TDy9-FTSij8rHdHQYN5H4BkWJULrV1G2Y2sNg6JTYq3-osRvL-HodWjpjewxorP-bK2MoCtvvn7IyWWPMGclX2Tdnyhd2zh1eoDotvlDgLb08fVB9Empp88kKI6CEFG1GKOmOfKYmhqcPXPlOYNuqj5Qj4bAllh59SQc1cgETF4vCvgxzA3x5_8juHsGobRKrs0AufoVZtS3BESAmQVxK3qmP2S"
      },
      {
       "tienda": "miravia",
@@ -20832,7 +20832,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.RzdBrGawaHo5SD1xE7JN7NgBzxgAwr21ho3UHFIsUdHMdvVBSkN4xaCw47w4saiX2ph9_EtMI_cuN5DAOOWty_vXDoUnQaQ1rm23CJKuaIyxPRrMq_7NkTtgtE-d8ht6sJHRYE2dbbeDRLAsheCqxz_j22Zz7fa-NceNvGaH9iUiczG1W8l3Eg9jgM60VVy4ZKHsyW-MB0gwQ_q7JV3fm4AGfPxOi9_whSszqCIpIGP3LPnhzyYV2BjkPmkg9JtVQ78UDEKa"
+      "salida": "/comparador/salir/v1.hTFeYcNhaP0cTKFwS8WFsFqqL4e4JEBNz4Jlh7yEajp2ARFWroAQFZrsG4idaCuk4TziMTM-cMKCqWM-hM0sc4rt7-Mtl4-EgsvLMgGpTqmw-CP6n5mJCOLvlQU2sKKRGop_-aXAjBxhAXch8tSie8F22NoSyGOwZhJmKVXx5kvp6ioMTf5gic2NrsfbXC-zNAkfJztS4to_1zGk0E59O7KluwdZvMgvqdgo5PFXrKh5I848Wi-DAtncqQ0GJziwjzZaA9C3"
      },
      {
       "tienda": "miravia",
@@ -20842,7 +20842,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.WharFWL5akDmrHAQEeZ63Or4Z7bKLgoWZV-I1vXHYtnIZpZNjMVShtbxULdzW0KATbq7cnbuXx1IRJA6Sm9mWc2UriSOyL_VqldcYP7z9YVgk-he-vtSpqkgQPGiU7fMFLj9411jfC9oPPtCR5Lpx9P027xEMn9fG6Hwc5rSYhxd7O8mCPaEAQV0fNXGgrG2ld1KBm-zqEB2aoR-u0_2OsVoe9fE8nwTyxIjkSwk95LBCQiHA-x55jpzd5VSCRe2YYk1sBUt"
+      "salida": "/comparador/salir/v1.toYC_fcDgvpBkiCyQZcNr0BzdePAG8cgpZJuW_yTos4wAnWZzmchQJ27PQmHcEsokaTCz9ZlXlYybnqvi5rT2w36B-kR8-A1v-vG3NoFCIr7EJgFVC3kkQU5Iz-vIGzgfznoJlxAqeVu0FSGY7AaZyEsoucVGkDyZLs2jX72phJwyIEe63u8gHBBsXMryYFoxVSvyIVCpbeKrpWlnFPcMfA9Q46s-b2MN5XfrQ6SgWziZ4-hBTXUR1HWYMaRhBwxk2RJK-2g"
      },
      {
       "tienda": "miravia",
@@ -20852,7 +20852,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.T_pfOh_p0XDRY4ZJQTneoaY9AtJAAiEQ7MGWZvF28fWoLuWTvIK1OZNds4Z-lWHG6cyazsW72dY832JCnNhLzy9a8a65Z9tutDl-mgQJM_9fnpxO-Rr2IdbJMbr23EVM7YD80SvJ5eyTKi6RU1laimbu_7lhZj4z68PsHuGPi3HPiXbq6zl-mSTh9_rJrQ7G0LXS48TOX-XYXV04jjOlW6JvPjZa4lrQA3qkIWLEMlW-Z9kD7979o03lXDkRquiFcBRRjfJd"
+      "salida": "/comparador/salir/v1.rmT_DIfhWidGRpp-vIvjvnUK4K_bQ4j3lGYmTHYcObSK3va1gmaiIaNwhxCMvd_E6Zmuu8NvfqCDa3dZlnt0APcgYRTM3-08BbQl0-Z7lst4_-HePtxU8CDHmuvQgwveQQmmwv32RZTgO9j6-SafGtdvSEf5xbkJzZ-kah5YOPmg2QxD41g_3neN7Js5IbmcYeZdeT9w8U9Q8R4NVmmnsQi0RyFfrbIfpYySDNjhQGdbThz_oLOeXs9aw8mpegSgy_NyNRUb"
      },
      {
       "tienda": "pccomponentes",
@@ -20862,7 +20862,7 @@
       "stock": "unknown",
       "marketplace": true,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.KkUXN8jTPorQPCVEsxjJUGAFA25wBVn4ddzAaK_udmNSHSVrPTWamhzCWxSE4qP_T0d62i_fxrd3tXSwwTq9m5o1tjtYRmOV2a6Ni52RdsZQLrkuO9kCk7MObbgmigYzo4Iu5JMGb-pJmsWVKNF-Y8Uw70IQ4T336SsWF-sNkH7gBChdksh6SP2JthkOUXZZLmHb6gxuebnlIp1K_ZjmX7NM_qaohJ5MDLHDmCwdPSebAZcvG2DnstSxlfe_QTa2Sg6iSOFe0UKX"
+      "salida": "/comparador/salir/v1.DML5jLLk8qW3i0hjf3KVFcMJXTxANV3qQFZU8OYGViL196UTALvYxsZiYcsQi1eBfYELUrsOg9kDujdfQXKD7aKKmFHCcwZKZfyLctsHMY-orhTxhoHqU04idUaOsB82-xQvItal6sSrztBqNYnJrfu7jKJ6u9-f8qkw6F_iP5dw3TDysZlnHTZ9SvNvnYHwek65Bjd1xkcOjt5Auv9vIvoGLYuYKra19waS2wXmCV2a8gqbDiHsOuEC6R-FmxC9Hc3RHm1qK_DF"
      },
      {
       "tienda": "mediamarkt",
@@ -20872,7 +20872,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.og28ENuDpPS98OwWwYhdm7IqlPVuPud4zKmGHdi3rUPEE7VCNNH3_kyAqOWRKQXnlms9dOTiJmu0a64Rw8JU25cyCf5ZkWWsGg-Ncfu4F4ZylqmIezPs4EEDmyWYPJmFmKa4xcf7O0sQM0yuhTuytDB1vUjSmefmpyGCuTaIAAsIH3CUyExuaqDAUz4j5NpOM-Xkt_GKPAjOu2PauG7LVrtf5UBXKmqL1jnAYMpDGKMd56YWEfKQNOJSPphLZI9c7uJjMS1PtjBl3ttA7vmu2llKJwU-W7Taxg5ZktaV28BKQ5RZMnPCv5RN9j6D9nLYrqhfBug"
+      "salida": "/comparador/salir/v1.pY5WHOkiytHDAPJlRASS7hflaAll6fxa0mUBhvLTsDeRLIqtJhqjvLVLmpQwMZ6Q-omGAmjPktkGWTGtIEZQnUynIZqtgFseJHn7f5IndNzGLoLAzqejT1CsYN5vLbvwBSQxAj758brpCJAJxpt8TJk37SdlVHg8OjizsNGwBAW1aLxb7ArPpqY0qhE4JBExoKHZJyeycz4GKXwOTSvOaTVIMCgHiITVHaTbPYP0tdvWD7vDuwQfw1cx33_m4U4fPi98IG9ur3yaClz5e3K0HaTNeLV2YiGTAlZroyi37uI8AgcVxIpAoXmTmZ_c8I0aKYVk0-I"
      },
      {
       "tienda": "miravia",
@@ -20882,7 +20882,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.A0posZSukIBendPwVb90NPR2fRQL9bnbwTDQQ0xI_Po8iHpWfutLg8d2IRMc_NAgCfRWv5THx1a5_rKxIroE9uwnp0a613ducL2Z5OTAtdlnaEsPo4AABEhhDYnkoCw2ZsJZih-UJStE-Ip6p4alWQHNylAGpCllY3J6nIWx3WVIfxL-aJD-GCrAuqTeHpvEDJSzZxiuy_ri8SUp2KxI4cPqcPdr3E-85Dl9oZTbFxyh1QRmP3iW3yuqSvrySW0e7Db5EfcK"
+      "salida": "/comparador/salir/v1.vWgsJI9MVYd7mzzuqnKv2TXxy2vjfhixN7ivsSqqhP_gvXBuvSbCTiSIO-yZG3ykRGs_ly_gyxVwycXhUn3fDGmfy9EswMZL9UeafOWtNm0bCa_rSZO_CiCd95jrs8LL6UbXUZG-WOIHWIuK9MKKxAhVpycqjQssTig1a3QvgpIYlAT9gwNJg8Ud_3GXKfRJqF50f3xBCPK4R7FEDrCOlCoxs10OkoB7gzjSTZPYtOY4QwjWE4fGcvkcL_yJFFURjGHkl493"
      },
      {
       "tienda": "miravia",
@@ -20892,7 +20892,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.B67AWhF5PBL22MwRxloKXf6V_dhlePLTYLpx8KnJnqA1Lu6LB0kzff6hJ0S83DwPmKlLfv7FnR9VFd0Hn1EnKBDTtpXuiJol5B5wdZ2SGvvPnXyn6vimhZED7zU3P3oceou79uqTtwvmcl-pOT6TXvvNMura3tNaj0wfNj5pnRySCCOPtA0Wi0RwzcPyU4bCOAIc2RrWu0QOEAa_40k2Gdi64nxqpBcgf4oP90P-Gly9ve4JBUUQjL6AQxNQsbUOrq23PWd5"
+      "salida": "/comparador/salir/v1.aarX4Q0ZtBAY3bV07TMczOdkqDiVaCrKCJSYvbhq3Nh0nG_CuALKoL2su2GwRRxn9_ud4DQCPLwRLe3TkZ9ac2z8KEPSfFBe4r4rPbDAEyPbYorOdkLRx8cpQCW07a3914kKbzNWzyRImWGE-YqxeTzTG6oTNhcNu_M50Lt-d5qmLnsbfP9BkAn6RzxKVMoWvb7k02mUp1G5v3F_Jkwn9ogBuDjMubzOMGoNyS7fOWqezL2RCZr_0Km9x_dwJuLgtzgxmf2i"
      },
      {
       "tienda": "tradeinn",
@@ -20902,7 +20902,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.HLSxS-Oe4qYwjJ7UyE-ZCZndiYwy4E2sn9_Zm8RtN1hl-F90WTxu20nIinU3tEER7wwVJYbh1Hpgx_8zeSu8m3IEhP2zyzrmtqn8zMtkoBDldnB0YILQzcVirVH8TGZovFleWHVrokamDRRUX9WruJWUVFKyBhqJKy04Q3cTCFAespOR7dzYv3GdM_pNeRU8JRNpmfoNDyWTpZMeB-e7uq5ra6yyApb5SArt4Z7NU0lfdamdQPiOcnc2xGG5QkaqwRuMbqBBVzYp0XYURrOCm4NXE5RsvqPvXlaB5UXlraZDnpBvh0WN9bnLNBhzTu4Zo_0FREM"
+      "salida": "/comparador/salir/v1.hGqMrvbBipEBLj9WRizcg7g94fMnf_NJdyF74FRwkyqsugf_AR45CPZIgSkpp7r40-tYCKLqmSnlG3HoK4vFFpxTYjzxJFkikZCp1rKODI4T6EhpWK1Gom80i7LqmRlAtbVYbWvCnytYaq9CVkaB2PQ1RCo7eRA8cSzrLVZiz7RdGk39g4NJSfh9QVi1x7WqxDzvjXlSs6p7HmfwE6kJYmCj9qGYJ6arWq3ilRUPQ3c-KFJtAhhES-vrGPodbjIDirJ9U3QH931hAvRxPd7teETYUuV6iLpHUhJvm2safhHGTWpdbANRJt4xv4wfU9ogeWbTxxA"
      },
      {
       "tienda": "bixoto",
@@ -20912,7 +20912,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.8nLU6u4vhz8re5f7Tg6D4u4uPumzT05uBjxXlEfJtX4JBpya-8JD88HPpqdJEaR5cPOCbG_fYFsZAsmYv8wUZ4VoVEuTRUGxlTI3UQu0TFo1Cgipz8-h4YgFv2fC6Sl30PyeyXCedVec9OEaub7_P6EtMerT9o1dWKHp8w4aMaUO0qh2kiVfkbnbHckFEVQYq_s492kZQhThEtV4NLiO8hBYs5Am2th1dxLczxbQrvWJCWYLcB2oJw2PjPXvOVd5y1yzp_MRxzKm9X0M8J5n9EDLVbHw5P4lhQ9p9Q"
+      "salida": "/comparador/salir/v1.EBOQMnuKbuUqriGtgWLpwbo_OZhgYHWEuUsdodgjqU19HDRlNxF2JiUW04ftOWWeegmHeqBHS3hVN48kgz3AG1A5Rw3iOXd7L9xgfUnwJrrmC7M0dQDfko5Cq2v5-tH9jNCvy_M0vddO75IgT0XzwPEVDqbSpYMBf43VJ2O6QjZ93BAy5pK_xG5dcHfbNLXmjwsC69RodKOKZN2i1XlplFWcVyW8Za4Sydvy4FzyKy1gkDmQe9skZy6rqo7NuGGSGR0Vi1jqnbVUtiTIcGGmpmRHCVfcQNjB-J0Uvw"
      },
      {
       "tienda": "miravia",
@@ -20922,7 +20922,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.C6za49nVeS-F_fgrxpEEFSLIkXYPQid4hE9wlbaKpIwWGc4t07C4SCz2u9c3-LUqg23qiLSJwSrj5icFPTlWbdLWoj3U2Xv7vgMOpdqIhilENwAdBnX7tMN3zwuLPlwGlqFYvnwIFdp2FR0Fq22VfLcUSbTdQcNIZaicg5nLh5KuzmiFWIP_GXyKbRg88HmULGPKWInf9uq_R1iOayR4exv3e0wGY8Wf1d_kBhcJci0Gex1AnbVUIzIRsI6Neom2ldoibJiW"
+      "salida": "/comparador/salir/v1.FjcLIPdOImaxghIwy_3PRn4CfGc9pQbHpq5ZCXEhaZNThaQcdNuhp30xWwlFdG-rhpvvtWtgCIBJB7psCycoLzur1tEinN9D_mR0y_gCiEPHvgExzWy8BNY4LgqzYz814q_uK6OBkp_G5DH-UvdTPJwrp-y2qHK8CxXzM5R_6v2wKkYSoyFYVhsTw2UiMeHSNLsCsVDzWvR3wxOY8qe0DrTwC1PbZEIZhQ7XYqSSN-_eaVs8JjTTpseJNB3rE-LCMMvP2MJE"
      }
     ]
    },
@@ -44111,11 +44111,11 @@
   }
  },
  "3e8fc05dc8b8af0a": {
-  "fecha": "2026-12-15T13:12:58",
+  "fecha": "2026-12-15T13:37:54",
   "resultado": {
    "ok": false,
    "motivos": [
-    "ya está publicada: 32.98 € en Amazon (Publicado hace 6 h) → https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225"
+    "ya está publicada: 32.98 € en Amazon (Publicado hace 7 h) → https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225"
    ],
    "notas": [],
    "chollometro": {
@@ -44129,7 +44129,7 @@
      "tienda": "Amazon",
      "temperatura": 184,
      "imagen": "https://static.chollometro.com/threads/raw/MS8m8/2117225_1/re/202x202/qt/70/2117225_1.jpg",
-     "estado": "Publicado hace 6 h",
+     "estado": "Publicado hace 7 h",
      "activa": true,
      "href": "/ofertas/beast-of-reincarnation-ps5-2117225",
      "url": "https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225"
@@ -44143,7 +44143,7 @@
       "tienda": "Amazon",
       "temperatura": 184,
       "imagen": "https://static.chollometro.com/threads/raw/MS8m8/2117225_1/re/202x202/qt/70/2117225_1.jpg",
-      "estado": "Publicado hace 6 h",
+      "estado": "Publicado hace 7 h",
       "activa": true,
       "href": "/ofertas/beast-of-reincarnation-ps5-2117225",
       "url": "https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225"
@@ -44288,7 +44288,7 @@
       "tienda": "Amazon",
       "temperatura": 184,
       "imagen": "https://static.chollometro.com/threads/raw/MS8m8/2117225_1/re/202x202/qt/70/2117225_1.jpg",
-      "estado": "Publicado hace 6 h",
+      "estado": "Publicado hace 7 h",
       "activa": true,
       "href": "/ofertas/beast-of-reincarnation-ps5-2117225",
       "url": "https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225"
@@ -44362,7 +44362,7 @@
     "mas_barata": null,
     "minimo_activo": 32.98,
     "minimo_historico": 32.98,
-    "resumen": "ya publicada a 32.98 € en Amazon (Publicado hace 6 h)"
+    "resumen": "ya publicada a 32.98 € en Amazon (Publicado hace 7 h)"
    },
    "precioreal": {
     "buena": true,
@@ -44382,7 +44382,7 @@
      "stock": "in",
      "marketplace": false,
      "en_chollometro": true,
-     "salida": "/comparador/salir/v1.EEUMjNy1sWEYcK7MqFZqjehALuTJpt0G5_VdkEjlCuQvO1Z_TwySN3FMI1CVqZvG8JfVEL86xIRfEg_bQ2Js24sW8WaGnoGwTHypfwPHo6dfeC-jw7YCIiL6W0qDqdeb20vjL62EbL1nww09dLJbWYMKl3LErstVDdOwXCXgDFnuvPZ8o49WLxMRfP2w6eoTHE1nWWjMMBjWh4tyeuerkRfK03CiQw"
+     "salida": "/comparador/salir/v1.ac7oHXXGIGJomD8yq9JVuKJGj4iNbOnmbFbXdKnI4rd3xhlxHwfaXlYPw6O-CK5KOFxii1DAYt3WmW3QDzHfKPqsksC9-91Pf0naCThEw0FqkoydCeUThJHKFaU7uGKLfVM2kvPlZqlbJcI3p5s56IIRvkJMUjUuJewg59ma2wd1zIPCjTcXG12JHQ9WmzQdKsFBGyZQQlSY1MJ3fynuQO4Ewv3aFA"
     },
     "en_chollometro": true,
     "ofertas": [
@@ -44394,7 +44394,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": true,
-      "salida": "/comparador/salir/v1.EEUMjNy1sWEYcK7MqFZqjehALuTJpt0G5_VdkEjlCuQvO1Z_TwySN3FMI1CVqZvG8JfVEL86xIRfEg_bQ2Js24sW8WaGnoGwTHypfwPHo6dfeC-jw7YCIiL6W0qDqdeb20vjL62EbL1nww09dLJbWYMKl3LErstVDdOwXCXgDFnuvPZ8o49WLxMRfP2w6eoTHE1nWWjMMBjWh4tyeuerkRfK03CiQw"
+      "salida": "/comparador/salir/v1.ac7oHXXGIGJomD8yq9JVuKJGj4iNbOnmbFbXdKnI4rd3xhlxHwfaXlYPw6O-CK5KOFxii1DAYt3WmW3QDzHfKPqsksC9-91Pf0naCThEw0FqkoydCeUThJHKFaU7uGKLfVM2kvPlZqlbJcI3p5s56IIRvkJMUjUuJewg59ma2wd1zIPCjTcXG12JHQ9WmzQdKsFBGyZQQlSY1MJ3fynuQO4Ewv3aFA"
      },
      {
       "tienda": "amazon",
@@ -44404,7 +44404,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": true,
-      "salida": "/comparador/salir/v1.S3N0FCYZWaaoS7uHhCuq1S-VzePthZPVzNRdSRjw65SqPYDyQM77F6A3yg9ykmRrPyqWg54sd5TBDlmaLIqQA7nmebpO2Eqf3XqJl7bWYAZ7PLrRg-12a162KvRm7sz4GfMCsS57XDp6bPDwEWxoVi7VJwCDiLLgvRF3WvU1U3sNKkwMIh6538NuUhoQu89mBRQ"
+      "salida": "/comparador/salir/v1.FSpkfXN_KtaHvyJc4eSePtiy_8IhSltoFkIjPn3iixYvT02iUtrBnQr1dxnsIqVnlftnLvWw-QNm5xtXXLZ4wW7IeBz8I32-1tBZZLBW7wSHHxgmMGKkzaoXGz586wa3BMArRRmqYjrTEU0M46PKW54E1u_hQDIu7mPlOfYHzKClkhN9fNtw7z-dmBLOvAv7fh0"
      },
      {
       "tienda": "mediamarkt",
@@ -44414,7 +44414,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": true,
-      "salida": "/comparador/salir/v1.x-SZeUSiGI2bBJXxAIirYKVFkVxhBAlIHcpd5Mb_wlNLkJzNei3lEnVlyAGGly8Cc-y7Ug9u3gb1R_eQZsf7adl2J-jeiOnVDufM-k00dLIVVYUGwzfYOYEnUqGVoPQJnbX32xbHv6L8L93As4iu6VtqUyKwduKBjqBq0QlQwCOdM_akqX0CCZTm4-N7sMi2K6miLZ9TGhwz3m--IRajgiI3EMSMo1AAidSScmWM4e2p6I8r4N0GsPuOKW92XRhXEB5JrtQ"
+      "salida": "/comparador/salir/v1.bjRfaBxQiEfap6BtwSO1CdUjC9dVKzPsPTKOn37OuMrGJLJ-5IQkEMKrXGxm5Pq4YKzfDL1GzoGHM8V9FW6RTCgq-Ordg50d3hG7Q3cCM4G3lFjGCcxOlDKi03uCcwFQ0_oC-bXX69zzahCmDcUYyIyshQd9oIAsTkYJRTzGLZLLLAWnWdnBTJiQB-nhe2Mi2Vta48ocaRZTGMt5gqlNJdLcbSvCoaX1Mu9XIx7XMEtofryNAXJrpWAuqYHN6EPziC3X7R0"
      },
      {
       "tienda": "miravia",
@@ -44424,7 +44424,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.z2elEY46517Q1ttEg2_aOkP2twIfbiYF2pPCobSzPtyQfydCCNKjDU8Yi9fDkhNhFBuzhX4TOyWcQ9KG-TKOigoq0TBqORLLRAaXILk4f5C2pWheUAIq8EJy8Xfeq8YfUwI6AccCUjVzAhuHCQnrXz85aQ3BiUBcdeIrLMnwezQjGCsWvXachdb5czODbU3yHg-eOSi0zwoBmu18C1Xi3PPZoHMCvZAIjFQDoe5NSflNoCqxqCI"
+      "salida": "/comparador/salir/v1.uuWnrvh9jxCBsZjSkpZ2T62yBr53N9QKiZKVlZ6ABZX0Mayck5v4uwutWoPnKwrVuMVx8TTAQggi_8w6mQZyD_OAaFXVSbS4mbw3yL7v8Ki61FZwCFVTB-4dgEpiHMmWksRqTq_KpRBjTgBQp5RPKNVIAjIBMbt0r9sm0lCKauaLHWY-boFTYOGl-0Wd3xSlOLDNkyfTPIltsem_19kYCsiLpXa31j1ehj5yrzni59CDkEyNoc0"
      },
      {
       "tienda": "todoconsolas",
@@ -44434,7 +44434,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.NwTVfsVvIBOSE-lNj5f095-aBIemQzJGCkqmP8Gd6kOkC9lQSM02AptWmfdtO32cN6Y5Tqd6C7SGvOjLyf_2Pa-JsHXoqaQL3gvrJATnsckFlDo41tCK93X-fNzpOTdDyxaF1aQuGGjWZnKy8ox4zJDNvRLGByKMKRSjos0vDoPLCWbCsJ2drTiQVwDsUK-_B9nx35YTo_tVtln6OWCkZsA58hnt4p1pJeaFB3L5BmD7oaqWPP9TVkQ-AwVsCWykWd7jlyzF3sbTwptk4gW4D9_hSzt586x0sifrhCDmBH97"
+      "salida": "/comparador/salir/v1.E0T_544XRJ9zzZUT5WsPlHKH93uKxWLiZqVevfc86iG8D3gcUgi13ERsipnIA2ENEy2oFqDGtRRfaKohkZMTGmXpiqbTWYw6Kd7D95G3mi5A544f7PJeHVfXk-OlKGdeNPVUU1nVDK4P_xfid4ectlprT6n0h6EW1JL70BH8OeaLt2DlcqPVWh3P7Bw9ZgWHt4gbWOTpN0wFcJnRhOGbcheuXS_m1va0ux9CZEoue4FlhJVct_7n9An-7jeFaOO5fUhmNk0ODVZdDHYDjBDJq78bRlpmbTe9CNXymll_FvPr"
      },
      {
       "tienda": "todoconsolas",
@@ -44444,7 +44444,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.yI-CrzrruOutR6-41JxZOMG3JLjzcNwOAzv0wGhRiNBzpko-_g2S8DGhAtoNO-ouhcunOVQIYn9y83cFj8Yj9FGHPR3taXEbP0D8ClmHdzmTVbmcQt0ghwbaU09lYM_swKenMMgeAi3wOG4OhUXofHuewKYQTHkf9FoRnnAeVWkc6twPWwBPjeNjpc9rRW6f8HK2HI1-9QMXhyBKsbg64wKUskYTopjA4XLteXVVGqwcwiLCxK3vWg51nvDcDmKiJyIK3_1W2ODXunzdMZJaUpbKS79gbwjL8Kz_EHh67IXq2g"
+      "salida": "/comparador/salir/v1.Zvsd-pzlgxQuCtRJzX67CHikRoTRHDFObJhhkHrYcTjshhFb1P6cj823as0RH79EwdFK_uq9kzxrXKsy22CT7MKlchk543N4xL-sj2nz3zLEcNfY2Gj4YG-Ol0z7mvbv1iZbgokZO3sH9BJeMBKHiTxzIJjnNtq2n_pXyPzryW9gbrD83l0ToE_r-58yfmpzGVFUXVv8e3-Sg4TK6wRvwOyyuc9z9_HpJE60aGUj9fVEb8f78mgnN1_ZwbcbsfyiyRZMMlccvDrTNy2f9SeSoqMwnzzexLQtixPIeXzj8LDPAA"
      },
      {
       "tienda": "powerplanet",
@@ -44454,7 +44454,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.7tRdH0g_VFg2c-JDdQE08rZqQguJB3ZBotxK4wqekOUjIVe9ZIUMoVTtaD_354jIzs7tFh7McSjOgm-2CYMgibbImGwryPL_D3mNo7GWUuEXNd8ruGve82pAmbLINg55nZJTm2hOo_7VbSQhkVPNVH1u1H--Usrmsx376o-s_VWTKMt4GssGpGR4JXQFc7aE0J7n_KPReY0zbkr7FNMifeDyk82g5mcZWHdIv3ZiGMc_p0vKx64btrrMbNoGAIu3dA"
+      "salida": "/comparador/salir/v1.R7EZN1s8RmULj5nbiY15O8zSKIq0zUSF5i5U5VzSokjjsKb_4Wbob1Sl23oFidlETcyq0aEuUIBip8KD1EYgbELTi0uCjVqrafKpyCIaf9szQKNmqvk6TqZQ_Ys5_NyjoDYhkyWO41AWaGQqNUqCD_dLzgfVI9UI4G-AtvlaElLbt7NLBxb08MmDvG8j5_8z-dLNvXllZ692I_1aektaQHJqBqywnyDHFNRxjq6FWerMZY5rJvrY_o9TagxK9mfuAg"
      },
      {
       "tienda": "pccomponentes",
@@ -44464,7 +44464,7 @@
       "stock": "unknown",
       "marketplace": true,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.JOfHLKthmUCTXPW_GhO1hIVXk6BCLboMRzbAiZFQKq3TEB6cLMW1qE8OmnAONjz2Z2AEF7Ij53JCYyswOk7UVY-JN-MlwWAbgo7mwRfmWItUWqO-g3uz5sTPBv1t1CJ2XTAEB6hnUcddcaEILRvSR6dhkZdgPT-58byy5grILocBwIosk3pM7oGKA6NoYkC4HgzOT_hdpU3gkxzfuARuZUiPwFPrl3DVHEaIlsLx766xfRvYO3uQtyqxMdFxMNouWysm5flCgw"
+      "salida": "/comparador/salir/v1.co1jrxWxIryZVIQ5ALob3lpYQBrJOJKvp9qi1sEd_t2YF8nji1AkJh83aU-cvvB8DZP_dLBu1v-de3Hwn4GgU__eeV5GIUpbHkMxJKqGMRrj-30T54G-29-5vzeLei4f1TuJJnnaGRQp43XN7fL3O2hsHX77aZR1TriyDm2R-XNW__0bU-L_XevEBHCzDhxMk_wc-mIWNI_cMsdNGbiN4J15eGFGjdzF27BhnR-alWajnbuOAguUFTFrFk7Oxsk7Fc2tTms3RA"
      },
      {
       "tienda": "wakkap",
@@ -44474,7 +44474,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.9LFvWyujgIOSyC61mXb9gL598Iu6QxXKo0_RfGCkKQkbTYSOMlf_P7bAFlVdsO834TwLzWqIn85aA51SbIbFqPNKauuY59W2fugUlFjjmtXJDBPdjX0dzK9CnpJS_L-4vk_3tT1cqQntEIUeB0Jkcp5bWAv6OSaUOZAEpsGhZvvuTN0gzLHTOFz36E6oTsbG_wocV7UKaOQZ5Q4FkJqOc100AijH2rJ-LJVWNxahamU4IRnnuMecjU8mApjZ-1Wu7ojvFerihJcVPAQFYUQADhomIPB2pkiD30ZzAnxaP4KerbH7xM8"
+      "salida": "/comparador/salir/v1.Kw1Q2wzEf5d6JLNP0UD4Ll45bZmElLdoUCaal83uioCMYViOxTgK_9XPB8IELW-GFpBTQb6mv48C3ZJgOyLDPp0mWX6wtvIVjZZbxMQrW0DQ9veFDLrfFpzryPQ3agZccAslZCX6oZ2snP52DTk3A3C-aQ0IHGuHhpwrCPoMFTGRE35QlGSia149fuf3XrCTxmeWKRqS0N_eBq28h5vwg6Z4soB0U7el-ns2E3WBWNjSGDRm-YPoDsu5rKKRj3KZIXy3SgR4Ob54ShNRTyMrtkyiusXmvf-5NbXeWFSDpiSbfnOc1kM"
      },
      {
       "tienda": "fnac",
@@ -44484,7 +44484,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.MjidZ-wSktKMyDPos6VWgKDDZ9VliZ-fqdxN6KvpyGomdz2TH65daOxo_7AFcRHHpbGzY2i0mahpg_Zf92PbNlZqCgLMu5IB9Vrm1nB5VOx33wA68BZhkoik1HCb5c09c5iqttl_KxcjF2FAVjzEGUC0V5Nrv17QlAGBD6N4M3SGkSDR5IWPbRk5nMDqZkubRtGLW477Z97ZL2Ujh_OEUjLXeYMGOVY_e7y4sjf5TFs-cvmebZ1bakNqrDzXj33ihLVlCL2v6m3zaYuMirHSdyQfLeWBZw"
+      "salida": "/comparador/salir/v1.fxfl3XfRISFWNbfp0iBbFx7s8Jv72VeqOd-kkXYz8NhIzR05ZkvkRIuD9KY5n7_L10ubWNeNYw3hd0kfKrmyM0EP13dcFOoYQbVIFJBSBN_SSxfkzUfEPOd9Oki89LHEozFfK5d43-TcXrpXuP2CzKNzBH__s4r93ZymC1zrfxNWRCzK7M87-JwNGSG4A0A_UXn1uMNlkraMcSKDvxrwFWVdJkhiu88uYq3SwsoPGXDBEHGJxiGsEStVnwr9BrXe_CrXWQzGfrvPYUCQYVkWEPMVJhzipQ"
      },
      {
       "tienda": "carrefour",
@@ -44494,7 +44494,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.6GrZS4O4xyt33kwwTlrozisUzWrdYPv3_3SLDI4vKU3hLJjXpy_XqmLo0Ni-FP_wpvL-wT1waywVtjFgR_6ML_iPeQX0tKPGyE_sEOOKmiyAKYgo-FUhygR9uIn18Ze4Fs3Bpx5Vn6gxg7CUXWtMOYuo3aXD04wjcX_RhVo4xW2v8PPQHIGMPx6PGbtEilBLMKdAjZmJPyMKPGP7QLPKnPPvHSUcIXrBViMHXpgXRTz0EOgxaczpvYy4rw8y99I"
+      "salida": "/comparador/salir/v1.ctzqEdjp8f2xY3hxjycZhwHxo9usvu1jNa5xktEDAHaawRj5puzG-3NxELj17kjl58jFMzsCmB6kfA3mdLQkhuip-qo57QSPqjdfXhbq7IqHtBAuQCADvzry8aQjXiwbJSWcYRSe6JfiDdVjCPbEvUAmZRkZHGAHYYmsfhB9nqJxxTcDayBbMU_vY1JLG_7dxiVCDcR8FIm6qX4syQ7pwsLV8RsDXnbZNlc_2hyCgut7i0thi1YqJaMqZf3oz98"
      },
      {
       "tienda": "pccomponentes",
@@ -44504,7 +44504,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.2nqfbnwQHjiCLkiC_irw9Q_MhAjRgk_ckPf5lttTrzjGtczBX7_y0bS6FbaFfR6NDUaTGJK0mbOxX9TQwNUajczc_PsNiCLv6mln3Kw_X1uMql8V6EjrUcA5kl5RKLw3TeE82-E8zFwbCRKutSfCv7pnissdMyT07qKUmttnxtOsCl_WGymcvKD98zAAOuL8PUAsaQOoQa6pip8muHKFuRdPfVl7jgBk4Rfaw0GMxpkNkyc"
+      "salida": "/comparador/salir/v1.P_v1SZeRgZo8wJD8TYMjDJxYtiMsqAn880nO--rqHrk-LFHE5ZyrZVuiueJcT3XyglnmaFV_AR5mpMZxhGX6r46fqzCrVewRD_8fxeIoBKMYGkbHYHPNTO0sndP7yCqfpaQ-nIDH8osXQEsM3tC688qFDd6iHd8xdSM6Uo8Kpia5I61wXqWfmRE4nhxftEgZIcfTc5ZYW3iHyPQsXEwKf1I8eNzZEU4wz_ppG4lgmfh5qrs"
      },
      {
       "tienda": "todoconsolas",
@@ -44514,7 +44514,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.icLpLHtOVRgApnvqxmTYBNLmolJ42z_m_8KUPN2iCpNagnFYukQ-50tShbLvO6CYJlkAMvZhw6JMz9se9dj-SsVuKrk-eUtBsYsZoOQ86aBZP_p9d2o7aoVRwmkVSihDrazx5VsvlKiO4eZU5Obyj86CMopwpkxVyaHExo82uTTkiw6NrWjd8HLYW-Qg00_kI5IcOfXm1eHyl3bkHwEGpdo7DN0Uz79y_ID6ij6nH1Pf84vj9OYk25_vELVVihR9EBraQIq7TZPRDnNbgud55n_tEpPwe5zV_rLfM9S3TcA"
+      "salida": "/comparador/salir/v1.JuCkjKMvRU5CZ2PihcPekfC3caNrvD_4ZlXiJ0-8X0wX1Nv__MsC45g3JzMfKW4DpIukBKvWyUnURnwJ5cWVe8oAKuPODO7NjL-4F2yL0Y60SRhcO7wCGmMOorgqy-i-2TfwS4vAG9cZOuPakAePxEBQvrfwX1LKHQzPJJBZ6HGy9Plu_z02uQnGqMrJkiB5cdDg1_QikwpGIl3SHO8innDcpYuwQ4yV6CPLKtQ4-D5IJgfUXwtOvxmdWN7MbKAS66ug9LpK9e48ZB6VRrGaT_SNzXQn7mkJeGDjefRlKc0"
      },
      {
       "tienda": "miravia",
@@ -44524,7 +44524,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.8b5OYHcZTKgr-IyoAvRZi0x-RNIqouXsqWDPXnaLo_4Qk3dA5knJxMDVJF8tQfOuNmAXidMLkMvhQPJ5xSyHUSmGUGPulp0XmAtHwervNCfbHg1c-XmN-sO9tljX0Gr3jTProX0EsQ7_m55ATw5SwWAGXthZuCnkjSke31OVxAwhPEH5OnmYu5NsWQLmBvYL3imG_eTb6qhkO5pfh9HxlOc9msSujip-Kgou5hMBD-Soz3xaXZg"
+      "salida": "/comparador/salir/v1._IGKjBkvsgl5O4MrN-10dJywQvAsHTTzxaBmwLFwqGmV0YdcnX9dTCcL4CAesohrTHpp1dfO7H1b-_GWceBFnB3ay7stehQ2dBa5S_TGH2Kt2AihoxyOmPd1tCWtu89A4YaBstT8J6JkTCwScZDCU6G6nRy-2z2S7jWgsHKWXkfq8qb2eeeIAZ1SpW8dz-UMHTt03X_zVSq8UeDL6j4eZoovhNkQF6_3ejgVRdKKSqm8rOi5cCg"
      },
      {
       "tienda": "tradeinn",
@@ -44534,7 +44534,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.br2SZDHKVOcEEpH69N68HPTq2rbA2Elizh6mcjiMYA_KdEnK9xt8dgnCltW58ITXcBlj9HhtrKQl3bNMddSxWcSku_1HZSPkhG_Q6fCCSRmFQjoQOIL12Tzbo1-2cqP3hGpUwcihh7KHEPyXaY0FUS9SWOO6m2fnsvu3PMaTbGejGbrXbU4j7dg_jR696o7BAct2oLnx7AHRgIU4PTfjm1Zgi0BR80dzd_oe8NfO76rZ-9f3FvS7FHmUgxkoun7WxwsWuQtx3O-8AySi8mgiK2YwdpLM5Q"
+      "salida": "/comparador/salir/v1.LrHmnc3aUYXz0iTPvJfjslgMJHT3WGw22YGAvwmoOy4MgRcDFy2b6P0hs7j5X3s5TkKWzoOEjRE7vfkuIuhEHtkdGiRJT4_NY-bda0Voz2TT-2Pj7gXXroVOMXK3s4EurdByaiFo6r6rVjVCWUDdaGfxrvd4GJ9plw87mM_ckKmWG0ybeMfhgM9XnZ-Fp4pmvRYdlZDTMKQRNHVcMdjZ6wCWehP-2t7ATdOmQl4hPY3GuTyxG--WwMG9LQxDA1Ze-LlXkQ9xNlB9COvo8lipZA3H3YkgwA"
      },
      {
       "tienda": "mediamarkt",
@@ -44544,7 +44544,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.sf2Fv58eEFfBkilcppiKM6GSicFpOE8GTax__kdbi7FPug6FvjyMuNI0t2yLCDF3S7tK2sr3Y4tAwNnG8DTlwuEUXwVEpDYYe7wFHK-tYgGCgNcF_vzva9g7du1Z3bWRw3_IBnQmh8Z_Uocz1_boRrT07q1l7ThOx_A6zDWOQTylXjN_4ckrgmA2Mym5L10SmWUOIH2Uyi232JO_k1Hk7GbCYGp4Va7FvDMOsUdJi9WC3ERU9ptMbC5hoEOIoAYOOYLUB9K7wKHHMcIWOHRTA9GuGWw"
+      "salida": "/comparador/salir/v1.XAubfokvF5FfpVu24gHm4QzTcqWXEZ2dvgbxFe2Hz91j4-sf4TEwKEhnEd9tO_-bN80drnrVx4I0dlhTobZfTAdFbGglsGSgaq0c663NYyXSbwtDhdhpPXQsCJa6P0_WHPjviIbeUg45kMLNry20gCdYUX0n2xil8JWLvBFhiK2818JiPYitRUI7rpNZsk_sMlYT3CYcL-iLRZnS_gbP1tmkPfcm-fyRf9zlcTU3AKh2jf9-8B9lS9xYcx9LpkEwPfUMBzpLaS46tYUhv_OysiSqPk8"
      },
      {
       "tienda": "miravia",
@@ -44554,7 +44554,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.1DAeny9fj6U2wsE4kd8eGhKMSx6_g1NMHTCWBWfFh_VevOye7YzSTuyWysUEYY2qNzjyZLonH3ExT40fN8DeXkQR6Ml2uKuNbj4oqedJmqqFxqEQQd1U_eRDBWAh4WhceMSZFNfeapNTwhNdJxJn2XTPwe1NsTK3vkQCqzqd-6E6tGu3J7l-AjlfhkSldFhzug3jf82KGN1JLICKLjnjHDnowI6yBxVE0GicKOvPg7OL5MaVH18"
+      "salida": "/comparador/salir/v1.Lgjc2cidVvnjI-V9K_Iykz_xWVxV1rUXl7Jjz5YKBzUuYv31H8iLJ42CdCGV8W1AhJdpSHEz3UqyCLYpQqUZMlREpwLkGFhnySpOeYrnea04-dnVEX5Q-P2fLKH3GCtOeHGUaftQOcvmhNKKpjraQ8C9OscUVTxeoaI4ewxf7LzLvg_0t8QzWIy5hshYS4um50zDkAky0xIhHWZNef97Z7PIDRrlVD6YhMeEp5Ul5YzX1X6rSi0"
      },
      {
       "tienda": "elcorteingles",
@@ -44564,7 +44564,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.jX0yEc-Qp_UvOuFyqicCp-m-liR_LL5QaQkoUgKpxXvfi3U_4jUzayR1T3SosnUWTWa3RME5hfqKKpGZkxwUKz4HePGCEK_S7fNM0IRiQ0JNRbBJrxh1dRmDAv21B-RNDDvMVRUnvYlA5cPnqv-gLm-4_u7wJiE588qqwQ80SXmbFY_H5Ta9IEpwLblVI723Tq0nd229ZEXhLVFz9SO2NSuBxpvekBruJRY7hlQiImXEiTkdOE3Dc0FH9QAP7YZxI5JQ9_LwN7QPGtJ46VntyxfF2Kk"
+      "salida": "/comparador/salir/v1.niLvAv0O5X2iErxBtcLQK6XUMqMuxH-kzVPTXw6HtAyabDC7GM5Ym8n2aNWskT6S9hrf3SbmtjWDXGEalvvoXHL_HmsfeOBPI5o6EuWqmMZOBdBRCQZTVfZzWc_Ky3QTwV69giRUt0RpkFW-vhuIsCdztZmd9fTnEepwptUXkyPLqDD1kRmuUtMUDGANXD3eq87ON5ovBSZQ86PAwZT1Us4iNalB0E01TDOnndAVqQ7RmaATdbdBCQDaD9F_0TfYpU3Yig2ENsfO0GYk97uurkK65ng"
      },
      {
       "tienda": "miravia",
@@ -44574,7 +44574,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.lbHFSEISZM1VxO4WurZU3l9d_mlEOHJcaHl301TALKQ0Ce5AZxUG3qnAVOa0eNF2X2btl3Kg-LHyudGK0wr7xXs1RHeEaDMbTxcaUJsOZ4Uh1eI1_3YzAWV14kDzjjGmnbtadmgOyutkP5HsfQFCwVzHxXb4-pBPVPkPvGeSa-dopBmvid0yhVgGcjU67TXCEYAnhrhn54GAJ01Sjb36x3u_nPky4xb30ARcAeytay9TSLWRLS0"
+      "salida": "/comparador/salir/v1.HN-r9welV78pBrIASyCoyLscXmljbfWAHRonXXwvgNCXcOzQrK-MBuuZlEtMlB1zmXQvJgOCj9rYpZl4-lQAN_fHSPfVBHj238lgUWDVS0K6nnPUhywHSTFe1extqi7uPCA_uzHTJJ0urZT1b4yKvztiS354tg9rxfHM1JmwMAZQmKZdtktCF9O7ucCln0axrcFTvRfidT-f2K6uMwMHHesGdsiAGwRu8ebNXvHjEFBi4cnJVhA"
      },
      {
       "tienda": "game",
@@ -44584,7 +44584,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Nkq123qpcYc2JhIOShQ7t3gV1-l2jCj2_4DZe4PpYfoh4kmgR4nzsYs6fOkCyvwwYudotBzf7o5PujFYQZJJzN-r3QSCj9vaJKiQh2HZTN_dkxsGoYlCUDocQP-fPQThih96Kj6kuqM7ZoeKJSXAjj_nsci3Ctpd2vg5yqidckTt2ashjp2l4ABTRkt16ky0nlnNbLjMYSINak3eVBJBYZPi9HEHs1o"
+      "salida": "/comparador/salir/v1.IW3dyHVWByxx-Vi4UYiKNMRB3kvmZhZSnkkcIiU8ZmcWxxpUtKzRn7UgKkyRhBg9v-3IMQ-7e9d6vQbHNBKtpeC3MqMs_81RnO8meUU_P1tqPvlxp-nkAzQl6JewgSw2BmOh24XcHfoDXgko1fe-CNAVDVHsDluaDjWHHwPuWZnVPKGU1YPMeLbBr8LFuuRoqMXe93d3KFS8LOZUvegXXum5NZ-nJUI"
      },
      {
       "tienda": "miravia",
@@ -44594,7 +44594,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.PBfMdFrxx0Rzgv-3CLUmKfHsSRdheBZvfa0XTp5Q2uvzwd8mlRTndGHV23oUoS-EfCSSQmaPptf0Dp8_a78d19N1oYja0pOu6BZXeEd9kM_HRlg1O8qJaL_KDyJ_PA8vbsEx3emQ03KwEP_93OIw-FKsGzP23O4wCwjV7h_lPmx_cUGAhtYAhprrbzkG3S2S8j-vWKUzmLrjH3bCuiwBzM42O3lIoxASRhdhqo_wMF0rYV6IBZQ"
+      "salida": "/comparador/salir/v1.xuIcDw1GHfRu7oasbeouezYXEauap3LkUscjw6chntqzumvoKfiL4lum7otfLqNojAwda8JnJ2CvUxETxs7Vh7PV10a369rPtERtmOhiKIc7hFYp4kR25jtFN2GvGQccBdMqM__UX4LJpXnoFguKEviaGNJV7mA74Wc4JzJFkvn8V7ZUd8bdRrBbvNpFKvN7xwCKxnh6BOhZNI_3cYs0IdOaTk4H0omkl04z7nL081pwYPAvI4s"
      },
      {
       "tienda": "miravia",
@@ -44604,7 +44604,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.FwJ6nbBwEtIBLJLrhDdejsjXVWygn-98BI_jhWij7xdfVcxxUgmteyqGHHTZkAlc9DtT5SdlOtuUNBEKzZSSOw18lvK5KVfYH1p0wLnpOczjcPtXSSKBpE8g75fhaRAkgVXlp1Zh06fkRsGNVMD_l1ZhTvZSCVGemrPO_gUUNjKSZ10kk9on0ZW2MY0t24skcGJ7lGEKXB1qgcuwL2_HgWa_iauVP2I8Z38l7ht0pBG7FskmhLc"
+      "salida": "/comparador/salir/v1.YjVwWbEh-55HYt-ZSj3E_S4G0jBOuq619Aw4OSLwfA2KVOAMQKy8kpMq4t7Tny5MLu26jxCrs5dgXatfcyYGDIwfZ60T89pUxZHZS1QMnpgwcRAFGmlqoHZRWRzKIKVtH2hxyUrw--8AFYGvSe6EnLPM98TIUZFqt93QFwIg5e588VLMkbStKRDDDr4IPKbeJ78FXdxTnoPnH81fP-otNHJ9xPQnTWgruxXX80kIF311AfxBi9E"
      },
      {
       "tienda": "miravia",
@@ -44614,7 +44614,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.jFuw2M0NV4g75jAFWY9QZE8Il5X33Arsv5hAjAk8NagpvU5yksZRDOnD1nCoHF96M8ZrFdUpdgAYObH2FLpzbLkR6oU9g5-cFX5dZJYxmnkGJUEoK438UHAT7er2FB7jZFz9H_mYWuBJMjsKlLQa4PLFEj9A1JHVrmtlqPQjPWAco4sVr1fD6TtKOsYcpKlPhGrOWF5Tzmw2AH6cd_w36408ZvvsTSiVFi9XMKYAdgq_7jDwhWc"
+      "salida": "/comparador/salir/v1.LmfY9ACcQaQTLqyY7zWPg_rIoGfzAonvk0YFopEqAOErakCouADRC3n2xePqG2Mka-KyrneIpiJqKbWT3aVT-OUlK-kDUCsRKmrq40dG16cJshH2uKRDHSdKePRMTQ6wv8aymWM9aDG_5F7IHAjRSzL7JsO7NBt2Kl3ZHcO4Srt4Lv6au3MXNjTWuwqqERoc484d2mt9o9_sRUYRfaL6JwdSZck8jrJn7AoL0hd-K8mHwwSLTQo"
      },
      {
       "tienda": "mediamarkt",
@@ -44624,7 +44624,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.qQImav3LDLo3gZKhxZwlxsfKQBRcxadY2jAC5N1Mfh5J_Wgyw8oNynkDoEQVPlDixyB8Dk5Ic7zjZr_bFbZCegeVh3CgrJ-nwZ2y3bc8BA_615Sbktbn-kcNmPL6rmBkRahqnqvmjS8LKkYOE8t1M4yL-7yBb0E1salGZGyCKd_4eGWASELIn9JEwKz_BP8hdsWoXe70sqOxtei62CaJYEqQhKIoRCZCQsANjfNAVePWMaiIZeWsJD3LULf-LwkPDSIm5AByI0GhWaCGbrTclNHUqJ2ncdFu"
+      "salida": "/comparador/salir/v1.mC_vDo2b_Lugqvs4hHA5ORJeBoplXwUg5TfoG6oEaw-EqIn6F4n2F4vVaU0KU_bNq5WZCLoYbA4ecBIk0OkupGIejRAxwszl8O4VrMgnSVvFltWZFZADJbQyvXlv6u6M8DTyqL7NLKVAkUE85XVvdyQ2ppqUeiM2c8i4_a-tz1A1QEtyvIXZdJR_n11TVbM5Drs5nUJ84agarbadg8xUK5d4aXeh_O8DCxxcFuHdycZ883IDuaWpj0TL7EPhUZhmTHjJ0v4ozMCn9B5P72QabQK8i_XFbxVJ"
      },
      {
       "tienda": "bixoto",
@@ -44634,7 +44634,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.M2w7zkjYdM6gUytePyv3auYBgFTUczk7_seLhoilWyVu1GO8oUJ5iXZ3tvdNUJNG22Y_d5IL6Y2MQpLxkOgmNo1uXOl3lA7QoNcHjxhUkx5wIgzTzwiIRE5NiDHNNZCNQapj8uY8NovlnqBWgBqIH7fkJe2snmCpLmexrE0GVvrfZy84KQTGTAqiLoKQQMCm5LTWagyOn0oql5bb68o1hGm8-aPDlBh3In-weciRaar2E-sMja_UyEUGTyUrGO3B-SIBNkK87cI"
+      "salida": "/comparador/salir/v1.XL_duqnCZpJ6VouqeIEAojWLOMDZ-mL4O4SMrYQZ5YzusARuY64mS85am1Mv9jwaLRs-yzpbWDxOLl5psX0-dbLm5I2cy27ErmFOcrsHOQHQXyJSscHkdQyH-laQAlQAkxDGxZmaLiYujmM9jvtrQI34E-j-xrlK5wQ0PPAiAhcU6wdmwJsJ_Cf5OxxOB6EfWLSgcPv60n1yZ1fztrTnG4lG1d2AfKbVGvMSFD6VC_MSMntBgzP7-61wPjEMxUyUzpyVA32T3hg"
      },
      {
       "tienda": "miravia",
@@ -44644,7 +44644,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.N0uCe4LvNkXimOrj6SB7IdwOWccrRclkRv-_tycZ_b39VYG_ijWWkbqvENNrCAe7iYRciPnptDZMmg2LRb82VGfGKdBGZWHKHnmuHI4fJilbxeqxeOeaSXJD--MEeSwCcn_HDKEhTi_BJ_bL6S7MGoANQN1V7p1kFLyYaREzEQGThRxHwwg6fXtf8tTdYm-Np4r2-ktPb9eCHnwTkIfZCG4aUbuN7fUjMjMyNmpvV6oQKsnz_jA"
+      "salida": "/comparador/salir/v1.GxmXQlKKys8nfnvZi-OHE1XDqcVD9UwQQbW7Xig-BAHyCl30guLBX5VEB4aYISzK2dLki2_9MUFK4M1yJKgcnRHCP3Cy6zPPFzvLQuFEQ8Os1Zw0ERR75W7yE6fJhq_GDC-MMUlUEPEkPnHp1Awz7PdbGeqgaQ92BEyrrDDgEHUad3gc0WQ2XObMWLp3NcgU9od9ZqiinlIM_t4IJ4hAjYFKbKfIuWsOCZlWLgJpiAoqxdK3PPk"
      },
      {
       "tienda": "wakkap",
@@ -44654,7 +44654,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.NzlcWfMg2G_uSJ_O6ewdBATyTYqi5y3GktEc_uxZ-QKGitqMVCu3JGYceYeTUeE_-kXhlMqXh-nP8BUI6_A4P3d_gwupzQFjKlUBdYB8_3pt9qKhusWzNF3Cdh3weFJDYCwm0paealNbdELw4J2dGhaT4dZF675ZWCc9ApQ9bseiu170FPJPdO5oMMPQsrFGAM51cY3aWUqZ9s4poHlWIf9niqSxyjw76588vEtV459Nm8EIei6CHH6A8L5TbueYQklgiiDEDq873QS2MxjmaNbrFXRwYze-EpFyJAsLqbb05HIKsHf38LDSIsA"
+      "salida": "/comparador/salir/v1.LkUs9ddjjs9JnCmFiFenL63uHY9DCi6g_cjHcr1eOIMaR-gzL5wgBM7oE3CwfydVBloNhrlTE2ZE6Fe-5IsHNIDYx2mI7Z1nPEC2Hf7BLLU6J1PuawxFA8bm0Ugbxt2Sz7awks_R8X2_71mDexQPOC-LsBKnRSDcQDzYATLeVRDcT-4gGRR9oykJuHQmApKH7-QjSBx6gezWDLT__VDBV8mbg7Z57l-hjqkS1Ua6uEH5JrGdQVMDGQY5hbq024kF5O9vZx6mwGOQSX93U-yjyo-m2ZglVMkpzBigr3zZ0bCbDMzFiGtCeGcP-XI"
      },
      {
       "tienda": "amazon",
@@ -44664,7 +44664,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.diVovq0uFboRIHXTUeKELNdQ5kf2pXWluSJ3dZB5mwM0BI5ZLSlQrypBwBm2FwyFBDV2wcGrQjAwiQJvlJ-rSbFGOy3716qrA5L7BaJvoAlR7mN_zS5OE_Ik7zKFoOE0MihkQqB1KIm8ZKQZku57Y5GWfGmYXXRyhk4VRYEDUYbZnjUGEJZRCTRojMR_72WYFcY"
+      "salida": "/comparador/salir/v1.kurFKAwBo8zYOIH6mpq3cIW5d2Avj1_16cCOeH9cxEbWYYh7nIYstHPIu1KnDq5gZrkl9yWq5dJ6HaH-85rHLNsLjcBLfGMDpfUG_ZaNVQxowofxcFqobB49fxgaHn7E1zf7HXLpkKkIykbUbdh7by7FOqdOTYeZEtk0s6wYk5Il8_Kio6e_-VkmBkJbpsV-zrU"
      },
      {
       "tienda": "miravia",
@@ -44674,7 +44674,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.oaKXfldB5-vcqEQHNcdAAjjhUd9bnpavrX6f9_XI76lTx8ELh8FR_DBTU_QqAS-3Ua1BvC2fxmsZWZEDbsIgRRNo_GBuv15gno53LDV5y7lIQtFzJ_o0pXEHImIspVQbaPZ-KSUtotPHdUhAreZ8V51jQIl-qfIEZ6uI_pnv3IBMMxOFhyV1Cq2eUVmyfATm1tYdraRNKHM0Kg-8jz87olIpbVwIlDHSR21gZc6-1KmcISWziW8"
+      "salida": "/comparador/salir/v1.QeF70Uqns3SnGe4UmIQuwnVmfi0bwW51k4gKGZYCqw62ZHizg8tIZ8zpxBVmVdnc_qwRPBXhxVFNqKs3gv2Ab4B_aqtim4VFFFPmSZyDdeeKYTanpHdCBYPxxC_1jAJE2FLavraatEcS4HUF-B_TlygpOakCJUWKQeA7OjTLy8EfuspZ_871VVD9ZsYa_UDYZcQicvzbTOFJkMHX0DHOiSRqcj_CBGRXNoghrrs6cmopOCoYeC8"
      },
      {
       "tienda": "miravia",
@@ -44684,7 +44684,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.H7ML-5OEn54KgSQeMc3BViQ0uaiWF-LK33U45Znj-weUKXrGNfitEMZZZzLHPm5uaSRZ9CcaRUERnqt5K6XFqSclwBuAIxz5aYKBDMEGLjT0dW8uibk23BMfGPamaOEvHkhQDgy6DDANKKmKGvcauS-IOY5MMYdcBbmM64WAjnzVOwpUhJwAWbFyHbZRttXZzJdZ-Tz6UlS2c2OzWdOxvCwtqu5myAD5gKy8YkRp7eu0kVE7kXA"
+      "salida": "/comparador/salir/v1.2ojgsuBtm6ec8RV8FaOUj-hVf7Ns_QHOuachqaDL12Rfh0EjcfLpEFdb-1rlRibqsNaSxcVtEvcGoi53fMDiO3CikUXrQALXtkboe_xTwHGXYdH46KaYcobOt5nRCOt9RiE7ETJjakI9VuGfC2GWrEy7Iy3bDg5_QHVV8nUunFbptqgWVR0bZCrotNeqngY9FvIpdfulC_jeeHZR_q3XjAhRu_7nV28pEAli9Kbtg9MbCS7CCto"
      },
      {
       "tienda": "miravia",
@@ -44694,7 +44694,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.5DVc12PYlBBqitZTYIdXVj3D0oSW7bihSRUukK_P9NN5CbP2a9o3ER7NJRog8dyXQ6f-vtoX-vUbwG2z1iOFdqHvpTk0NfHKUJ8YqlQoL0x3JTLWu6H9H9zEd1o23Xsne7Sq7wkrDLRxZxJkJXaLx2wtejwfKJ-93iQkPgyIOm_vjrI2sHZo8OuGU0SlpyFZahrVm8jjOHwWtGu5b2g9u8xOi0CmFC6HI3YeDP49VXdxGBuvY5Q"
+      "salida": "/comparador/salir/v1.0_4YGv-RgHlD2EyxBUnFOaglG6vBClkNq7UWKrz6itRnIaYP3O7W9pAmBmVdf6_QG3H3JZDAC2eHrRWhJeIpH9tRNeo6dHaxpXrmJ_0hSY8lUeooBZu-kgirnbRLFTA5_3QfIh5xnXEIm_lZ8Rimp0lQrBkUXExser635b69l2a9jnJd4x-H0X27H0tLGB1vjZE_BgBImFCbP-k80QlgAM-IAatSn0AtVnT7hmJMd3FaP2Z9idw"
      },
      {
       "tienda": "miravia",
@@ -44704,7 +44704,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ZdJqes4ofa9k1iTIEIOsvgrvvi5gTlOMpO_y6tyCwRTWV0RdNkBy-yGpduV9BxQ_hdykk49K6LPM-xo30RF_dzqSJrkpoXJwS13zKCSjrxE1yFdSftMYLcu7xla1En45VUNs902g0fOgdf3hLwpdKZh8RrBUYujfCJBnwraa3plz7kqx-PhYR9PQs2hbiKYpfhG_hVj28tAFm-fukUgXxfbrrPFbCoKIida7sMnWUN5gyFPD1jM"
+      "salida": "/comparador/salir/v1._PkRZoCHBMoXGE6PlpXjz-8B9o3w6jrbgm9Xne0hGCtfvPIUvKlPbZyZrYBR-URiNAabatUE-HQLimeJVab0H8E_agk8bcRwTBjSHLLntpw0e7ydFxRkQCPM7ZpUE67TIjh8tSig83-Nyh_spdHdk1uXBXbLaYV_ttYcQMX819CeggRduI6q_67a9bSYPc3A5OC_NU7IWlkUGqMidEs_FT8LdRioB-KW9JZrpRPABWKA3YQ7Hw8"
      },
      {
       "tienda": "miravia",
@@ -44714,16 +44714,16 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.sWFJVcGPRlpef7h8Tcf4RCH2DBiH97cHMjq1fQYpl7uz_V_YpUAEv7WY6dgYdZg-bC10JinPX_MVVMZNQoiKf7r87UmJm30Pnm8qAcGoeDfHYqXic89k5u1C-gknxmPDNktG7X5vWeNiSCYCsXT0bMHaZlar65uPuWz-DHfXlH9ZGqTiVEA66xJIizCrp8_CBUAm0NV7RnmZDEqoaKo1Hl73N6rMRt5UQEWRx1aJrgLetIo9Kzw"
+      "salida": "/comparador/salir/v1.yeuuNg1oBGrUmBg1akHQwV-fYlxeu9pGnDySAxMs6fJBUk8VmDSppL4dhPibpFESD_cVgMWp1tJjTf9wGeiMxxD_Tt5_DWofayBE5QdNzVlDsril8Ev0k7P3rWeGs7RrIpxciyQBNrfUsVGeg-F-aPYnaJ-3BjTYcps1whcuc__fiDSi8sxolx0qSZ4lNxgr05EayceCg8VXMzLJQgjk4T3mMt_4rLg8Hfgne6y1AQdBtKT2deA"
      }
     ]
    },
-   "texto": "❌ ya está publicada: 32.98 € en Amazon (Publicado hace 6 h) → https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225",
+   "texto": "❌ ya está publicada: 32.98 € en Amazon (Publicado hace 7 h) → https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2117225",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/beast-of-reincarnation-ps5-ff06330f"
   }
  },
  "d7bc769ba3295825": {
-  "fecha": "2026-12-15T13:13:10",
+  "fecha": "2026-12-15T13:38:06",
   "resultado": {
    "ok": false,
    "motivos": [
@@ -44810,7 +44810,7 @@
       "tienda": "Xtralife",
       "temperatura": 77,
       "imagen": "https://static.chollometro.com/threads/raw/GLrpd/2116535_1/re/202x202/qt/70/2116535_1.jpg",
-      "estado": "Publicado hace 20 h",
+      "estado": "Publicado hace 21 h",
       "activa": true,
       "href": "/ofertas/motogp-26-2116535",
       "url": "https://www.chollometro.com/ofertas/motogp-26-2116535"
@@ -45046,7 +45046,7 @@
       "tienda": "Xtralife",
       "temperatura": 77,
       "imagen": "https://static.chollometro.com/threads/raw/GLrpd/2116535_1/re/202x202/qt/70/2116535_1.jpg",
-      "estado": "Publicado hace 20 h",
+      "estado": "Publicado hace 21 h",
       "activa": true,
       "href": "/ofertas/motogp-26-2116535",
       "url": "https://www.chollometro.com/ofertas/motogp-26-2116535"
@@ -45131,7 +45131,7 @@
      "stock": "out",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.UV0XFgecLH9p38n0HnjROyVuYfXW1FG18UvM38sMhuT474yZbjJiTcxvOCr2Ch7_9unAKfnNnOkbCD8VZWmmEVJt5epUPixjByiKLpxRzE1K0Oh-B9AatCS5_m4kBzfojwxDjf8OmPY5DK1RuuCE-KinFYXcwe28huQeEnjGwUEnSa8Ou4vSDL5PoWigFgcA27r_lagfGddAZVPBK0vQvWc0GRV1RiDj8jOEcSvl5ao1p4hCrM0M2QcoBiHsZW00g0-3xtWEcdfv7JeCmrqV35LOtue5"
+     "salida": "/comparador/salir/v1.dzs_leAsU8fsYU7cBtEJt0mgeeNO8PUXF2w_hBuMFDx1KI_KM1tgoVjteGlkiaP8vvyAbLYAsv2ZxBaPH7IsalbTiP6rOgtWR3e8l7lAI_5d8Ubolc5WqfmP6CI6TZ-iRmBBQ6O-1so0xFqc2D8VkPmp2g04XA9awSUQ3rHB7vbI8nVIP0d2qfJf6WGhYd0KAcM8xSUHjmlnI_JXN4AuwsbChcTNorPUm8tLqCF8QWbh009Q2Z-QkU13fEdfobXM5ux_npJ0sweJH5zQ7Sx4tN3kHcLd"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -45143,7 +45143,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.UV0XFgecLH9p38n0HnjROyVuYfXW1FG18UvM38sMhuT474yZbjJiTcxvOCr2Ch7_9unAKfnNnOkbCD8VZWmmEVJt5epUPixjByiKLpxRzE1K0Oh-B9AatCS5_m4kBzfojwxDjf8OmPY5DK1RuuCE-KinFYXcwe28huQeEnjGwUEnSa8Ou4vSDL5PoWigFgcA27r_lagfGddAZVPBK0vQvWc0GRV1RiDj8jOEcSvl5ao1p4hCrM0M2QcoBiHsZW00g0-3xtWEcdfv7JeCmrqV35LOtue5"
+      "salida": "/comparador/salir/v1.dzs_leAsU8fsYU7cBtEJt0mgeeNO8PUXF2w_hBuMFDx1KI_KM1tgoVjteGlkiaP8vvyAbLYAsv2ZxBaPH7IsalbTiP6rOgtWR3e8l7lAI_5d8Ubolc5WqfmP6CI6TZ-iRmBBQ6O-1so0xFqc2D8VkPmp2g04XA9awSUQ3rHB7vbI8nVIP0d2qfJf6WGhYd0KAcM8xSUHjmlnI_JXN4AuwsbChcTNorPUm8tLqCF8QWbh009Q2Z-QkU13fEdfobXM5ux_npJ0sweJH5zQ7Sx4tN3kHcLd"
      },
      {
       "tienda": "carrefour",
@@ -45153,7 +45153,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.wrTl_lEmZbcPDNoZnScn6KMVCa9tWxyNeorJp4p8cnvCnwHCAUvo7dNY_99tWTfUHMAMYaHCHtgl375weDb_sCY8E9SvapQi1rqnyjbT5kgTtY9Iex_61XvEa5bNVCW5G7FbZuKDvnI8AT3vtfzIirgXLsT3Hvha6RvZ0RPVL-jSRzjXGZQ591fez3nOpNZ0GG7ATCu-SqIBXX0SF8Cr_nFND4jnSRX3tJ0LrFO_InKwKioCYg"
+      "salida": "/comparador/salir/v1.igoBIPqZy2CPy8IPvC-pgwocUlSj78xwzWyCIYsGWYPfdYCGBUQA34BloHKE8umfzjJqClWMXIoXEsvBntK3QagRrYISKJeCZYjK4VxH_oq8fjsKdxu64N6Bg-R1upWa4XhV-yZpog-f2aWTQDb3GS32MgTrw5Fk0l6RCe0JkPzeWuDynf_w2Jj95j6swjJDcM8Gf_RckslYOK0Djgnf-YyGunGeYzRTnP9TES88NXZcupYZfQ"
      },
      {
       "tienda": "fnac",
@@ -45163,7 +45163,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Aq8gWvP6x-_stVyLgXF-olcFgGnTlP5eqLcHMeoo9v9Kk__A_T0i24shReN8983U62_0sh5_mDrFVaULJT01Hfnd-lz9RwRLSGawwHp4buS8suOWpQc1jdyXqZsIuDFbLsY02yueEVphHJ84kLZTAX9nQc-sUqIvT5U1P-xNGyeRKap-UDGsFxE7nfhvkkjM18YO9sN2wFXa_YmK-NfX5tAZof13zfOpupBekTrCxxJqezsYBy4SDRR1gtfAbORaeEAoRuT-wi8mxCDERXjAM65bXg"
+      "salida": "/comparador/salir/v1._M5mJ__xgZHZDiPXnx2pv1fH2_SwkPFV9FSvAol5xXZE6C4Lm-MzeA74s3ugOCYbotETplFQMJ7IYOu_cNkuWLN8wfh84y3zACCcPeG9yEg_5ZdR3VBVAL5x9HafjBlU582nxmAajjVJBOWhc4eic41HKVsp1HQ0QqAt3A6YzUgwNEFEd116jDOVK3JCOvdGLVb7BaPFw4mBSuUl90fNCaCTeY5eU3qUbn7HesLr8t9_qmLuh31VHcI7O8iK3JFP2j9avR4YPbMKkWU689Qs-q9WXA"
      },
      {
       "tienda": "miravia",
@@ -45173,7 +45173,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.lLK3xSPiH3kFx0uDDcq7PTYxYOzSlO1KsRNfqfgS2F4feHEWwg2ITeDb7Jux_pUhWTGg3ph9Nk7cr6hLgmr9pqsFCGvs9t3ZT1OY2WEijp-XkAwIVc_ArZd15rhIV03xP_XyifASGkexIYfajAX-YDJeMwr9iMAHpKSyoZj-PuwqdgEZ4qvEE7gsDtN36t5F4RnPTQ7hIZ-D9YOXZLUsbYa_XQWtztX3oa5WzgIQ8C9uifz2cg"
+      "salida": "/comparador/salir/v1.9recn6CN9Q6C4iONExZIA0pfpGRBlHETDVi1Ks6ptOCt3QYhFbjpoS8M-qQTv6dNeyeucxEcqtZOKMtKGIGlCjlzQavrBaQg5qysEOf7GfHnWIl5aXj_bEj-_HpAfZWt4vQYBlkOQyHsB3xgFkbsFCWbAEE7QuTR3wYWcGaW1lKkbZKpMSQy9fyRYyvEa92Y4DfOx3Dv07HCBHZuHBwuFx7hVlJKetXf3-A8gCTm-3xelAT_Jg"
      },
      {
       "tienda": "game",
@@ -45183,7 +45183,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.qmVIrk9t6vnPS6rmW-sfz0_2UVB6BtTT1i4abmiFNiFra_tV9yW4CJxctkboKjrgWyNR6stmn6nbsINtUsgnjOuJ10H0WyRYETZEU3luIXv0BtYI3z36fbFUDLPIpAIfozLtnQbkCmwEiq7esobQiuapDzX1wewDqyVHFVmK1Zw2u_iQebRJTGE6v1vD-nkpaxJbqKDn3k0juw"
+      "salida": "/comparador/salir/v1.T-IsZLKf3rNQH-VEykZtyI31n3C-xwuboezUt3bWHKxeMoHlDa9x8KHupTK1qHbxrDn0i2puJBufNNVCffbvSELn0Ne707OATzkZQIEWxnJ-16v1jF3-WjtJyML1YOC49njm4g5UQULMYee2U4j5JLBJOdZhvzM6iaLjgNe8dW9l1UgW14ia0pD5jDGn4YnDobYgoWgcPGmdKQ"
      },
      {
       "tienda": "wakkap",
@@ -45193,7 +45193,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.vN0wkgGo3cvGZFJrWYqJ-qemDWjfnsZvhjpEyRTd2wzmRXBhMuyEwg3bZVV9hlElGU3cvMVlwmH3VtF2TpxKGiTo1cDlBBKF0fPbqFGv9yd2_5oDbk_pYHlmaEjT15QfFn4UV1xC1ejTaVigrlZWFvYn6Vt1S9jGNxwmYuDYCc12U84DFqiL1mmvOYqU0gS7JbROJ-njRkWO8Os3sL-7Z8_DpCxzxY1R7uCeKIuKikGgEuJlxMlIUBsZXU5z_cpJc56FYll2_aySaV65kWn0hPH02mtLIMjnEA"
+      "salida": "/comparador/salir/v1.TAsAbHU6JnA3UkY8Iw4nRAZ9hqoNkAZCxfkDfTxsegld8MAI71MyNpz009sxHDzIq9DH0FYYXA1mduuVorR11L1AeyYCdRxkHe6A4hMdOvlh8fSni5a65f1zkmNedWjvS5bcIHL-32khqcBf88ngthei95L1YWvcZ9QcChPXF3ZIaJK4vNHyh6HViAKmBWXS5R0SSSQ6bv7lR0KuVwaD-f-L8cxhXpdsQ1Uc_l9ryO7dRz35-KVskSIzRbq-1mn9tqOUEsuO-gIe9zqlrxHG_IpcQ7DvXjdzlA"
      },
      {
       "tienda": "miravia",
@@ -45203,7 +45203,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.nsovJOrJuTLBoJl8oVCKg3QoVLxE0EXpksFCl8msNZvacmiF57qV8FPtFRYq30NQGDYi3M9uuNHhInGI0MlJxsS6n4FyR3p8oYykXNMZbGomjhv8Jkffq-uCXl6kKCHv6tQcPQZY3I0zs8SB0DeT4FyKMaDkDXeduB42UiYCuYsg9jwo44xS8B7F6Qkl6aIUhDiCWtOqKXYHQqjb3lS6LP5-WA_rQ3HkXv8e9d0sdZHIs8rnIQ"
+      "salida": "/comparador/salir/v1.YR1K_Xh7qFqpqGHbpkxrqgYQ368-WlaV6UiRMY07HrMIjSxnqIj9wIdi6nW1zBaxiMpo7tXlZYeM9C4PJ1p6lMwLzPSlGuv2j1hEHSskBGMiWkmACKujgFXam-GATQ7xNpmfOjDMMjzFVZ5dbFia3coFRFh7zxP8UGt4srUwv2NGMoj1I7jV-YvmaQ7wP4XkLqB-SMX6HfpiTWwPcXVLTftnPpEEHz_jWDclisIIr1AFmGVoeg"
      },
      {
       "tienda": "miravia",
@@ -45213,7 +45213,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Cykzzws22igfSAvCbuJRQph187xZPUneFezHxW2jFHxSx2tZ1Fs0asypr_rpFWzzDNak7a42Xkf8kK9XAZoNj8pIEFsLKNUo0dIO08JXPOUTpMLxkgy-AxjTCROKC7ophXuwzp6RB-0o8rwSKBot5zzy6bkw_8pB8JWRebseIF3Xag_CDZaVMJ4MQcKhjYMssu6Aov7hIEoGh5-_QhxVgXNQrvmJ7jbERsGxV9BZiyTE-oa7ew"
+      "salida": "/comparador/salir/v1.IKIR-1dHhKnrdIxLIFBnDhZoxyBZBg3cnzr_xOgmdG94Sz0fOr-6Ayp8eGPeSwdZxeu73rcNOJiaucyIYXyrkkbr3TiUppm_txK6-M8Nozyx7mOHE1-GTatFAZcdfHqw6ElTrsm3qRiweZ5XzQYK8UsJ8U2EfZHq-wUKownXXGyAPIKikqTO7o9AvalRbYBY18SM-Y_3-h7Bm4cb2wDzIgwLPgUFUz-tRuRx4-6HqlDM7CppLQ"
      },
      {
       "tienda": "miravia",
@@ -45223,7 +45223,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.uPSZRFRqc7cQ-gl7h0hsV95GnoCV1llQdLbsDYYG8091mMl3uuEaSjRHS2KZRnkxladP4JpnFiwgB0aWoNWG-QoT6iz_GSW9bFWsBWOvnjerGZkAPzsNcB2ghfMaSBnXzAoXF_rps-XcZMciejpqwQVfKg8FJ6T64GZo16De7BPgaEZGDbENP_2asKfbJ65Hb0BYtqeTEJXwHnKRsqdFL6kHWAVvcpRScCWCGZ8v7BGSwKY6gg"
+      "salida": "/comparador/salir/v1.Njedz3iTJIgWW-g0Id7slDzo2JOlyai_7dO2YxV4-6srdrJ5sdR4Id1DskhFXB87d_-lxjswnrsTJnUCXLHpRjlUvP2P_EQ7nx7N4gKs-nCkRnFXTy6Ryxx7ewwlj-2eP9e2qiKySpxe0owhYDZz8w5GpKyaoPKE58TmSESIjVNwH7i63KbXhSFhaiK97WhT3y8NrhapqJU9Q9vzFwn7x-QyZ2vaRUhH3yFgwouapdUw3KGJZw"
      },
      {
       "tienda": "powerplanet",
@@ -45233,7 +45233,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.5ljSM4BGw51YXwGbkZYs8QvwKj-VRbQVKR76lPSFapyOtnmhscqd34GalEUpQLEhkLceKjW3DZMHmMhO-dDMv6hv5LJmT3OXWBLpoXtlsSFdfXKfr5mzXhdEiHzqX3Rdonoa5D0f0YOkEZGJcx4mqchMBtVDyP46o6ssgNA5Lmbsbwe-wIwhVIIuOY3QPr7FZbZ-lKSd7mOknY8cOyhWh3jIXS86i4Vl2e9ebCikeH07pGUiRHDFT9IyfkjNnVGx"
+      "salida": "/comparador/salir/v1.jKuk6rsCaI4P4tY0Yye0sDPpEXFSQBEwPa6rgTBlvowICnx-ynC7xHFV-IZTPRq4a4gftKdWseIm8p7iXi09Pmu6cIyPhr1SX6FyL2rjVfIGdzmrHbJrEr9Xi5p5ctXiT9_6yEo_HnaMp9836LudueqF8awPd0wpvhCQttRXlvUl_M4K3dVNNauvRQN_y1AqaraCZpk3d8QW106RwBXLyP-5dj8AesGbaJMJMpFDDS4Pd4z6fOXYP2hVm5exAp1u"
      },
      {
       "tienda": "miravia",
@@ -45243,7 +45243,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.O4f1TlzHb_f8wl8uh-n5VVySIofsPQxNd2UIE9vKRxO9Mys1QBISW1tgYpgVt6wrSZlL7vCu_zwxojnpD8-GKUQK-Dp5RReknjYYJxflFFUu64QnxKobkQT1ie3Bx2KJ2yuJRNPx95MTRlE8WBlXXLXFqSbf_NLsyFOt3DIyrKHaDfTKAsFi9nPK--iiehVDgMB3ChUrtep9axZ0_mCeDNPsTW9onouPMx0frZ2tRKOEurUUCQ"
+      "salida": "/comparador/salir/v1.tfttyb5Rc2K8XXwN1vP0fH9kwtTIvWfZb36Mk_3vNcKSPF-Hd79ngVheU5FEMVHppOC8Iy_Oz2dPmeUk6Q6cA-BfnWJX6DZRD1XMhYDvz7ch0zt1gwcZs7fkxBWGm1OOUkAOGVQ0RsSq3pq94zR7S_bgGSwcEWjJdOHjHqdR49yH66BmQt-fbPkl8MpHY6maWDaKbyZIbcERkMmsaIuiTI0fpyOEWwdL_6jvaRyyC-GIXYQ-RQ"
      },
      {
       "tienda": "miravia",
@@ -45253,7 +45253,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.6CvUpqQgGjUyQQPQSv2us3sXP250VIqKVc6JIs6fsu6GHTyn2tWV89ty-FZwHXpTqMZMUjfUKAMvbs4ZjaJEbv-ZuGwt7doiHwZDtO41LpSMkaQvYqlJyiKhPhotBzHIG3azcxaJeQRYT0uIbPkWvZdDOydVy9TbwtsIfrTlBcie9Wb6ufb-qmbadsSA1WbSk8mj8txGYP-ZYU_RPNesLrCl_Q-ZynzasFLUnwIbZSYF87M1Qg"
+      "salida": "/comparador/salir/v1.xIUSe0I0EYPjYeEXfNtJ01K6cQ_cKd_D6c5UsNLc-r2fTwU2EWOgCoTz_oC7hoZ8RMeeS8GvDFcuenjdTfFNvLv5jQ9WIEZD-Sm2GDjukIyp_Ycr3KfntGve0z31St_1IMUm-3MvgI5Kf9YMr-S3oclIqnmZ82i1pA7_saCRqE8w1zOVP39mOummmDoV1SquvDLROw6h5Rkd98LwcDZfA29RZrNMffdZ-7m5M5gzA50_qM8mug"
      },
      {
       "tienda": "miravia",
@@ -45263,7 +45263,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.fjPunSuO8d6r0VrlNriDq8UWvobcM0K4agWU_ncwuHcpX1fAk6HPXj7ABKIcCxJ-pGTf27nKHC3h1f2ucn4xW2VjAerL-eSAGKOblIDB--dDes-m5xMg_8K2lyHmYegZRzFwYQ7XFRE_wc-n6jwxioS6CkCE4ONH-L00oShAvSjhrcqTt8KcBgiaWoawK-ox5J-iywxvCEqnLNjJobHWEzadODoW2hRj3Lr64DEJccLGATbZfg"
+      "salida": "/comparador/salir/v1.W7YnitQTEDB-d4q6R4R3nxuWRiuL3T-6H1XRn79Xe9DOL3J4VuaeDmUIPqMGsDsGtHmDUKi3bwxHhew1O_3HMOyhQ1ZAmSvKR4Uf8ypDAcGIMNs91OKYbiL2H0j8LKvw0kdlSoMo9rKwYKHPT3bbu62tvwWTDwLvmxFJPck1AxojrYlyWSmgNBGV83f4xIcW69QNnn1JXKZXk2YTwKEoNUz4qV5vuLdmjTbyhGGcU4cj6X9B6A"
      }
     ]
    },
@@ -45272,15 +45272,14 @@
   }
  },
  "415d45a674cb6c47": {
-  "fecha": "2026-12-15T13:13:58",
+  "fecha": "2026-12-15T13:38:58",
   "resultado": {
    "ok": false,
    "motivos": [
-    "ya hay ofertas activas de este producto a 25.11 € y la nuestra no es claramente más barata"
+    "ya hay ofertas activas de este producto a 25.11 € y la nuestra no es claramente más barata",
+    "está un 6% por encima de su mínimo de 2 años (43.79 €, 20 de octubre de 2025)"
    ],
-   "notas": [
-    "cerca de su mínimo de 2 años (43.79 €, 20 de octubre de 2025)"
-   ],
+   "notas": [],
    "chollometro": {
     "existe": true,
     "duplicado": false,
@@ -45451,11 +45450,11 @@
     "resumen": "hay ofertas activas a 25.11 €"
    },
    "precioreal": {
-    "buena": true,
-    "motivos": [],
-    "notas": [
-     "cerca de su mínimo de 2 años (43.79 €, 20 de octubre de 2025)"
+    "buena": false,
+    "motivos": [
+     "está un 6% por encima de su mínimo de 2 años (43.79 €, 20 de octubre de 2025)"
     ],
+    "notas": [],
     "habitual_90d": 55.95,
     "minimo_2a": 43.79,
     "fecha_minimo": "20 de octubre de 2025",
@@ -45470,7 +45469,7 @@
      "stock": "in",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.OabmgAYuKg7avzkVO-bv9E2QSLX1Q2tCyK_HoaqY7ElhZARNXr-R5fa8aXCM8X83STk2i2GZW76Hf8MFLlTC6bZe2vQ07iwxQM26ojUxbm5rtvDxcqtPxlPDY9hOEHfydJRyGizlkEToITntVj47_HN9Rhv83AiPGFWJp54SwBcgJJFFrVrARAFLzutv8KvuT0VDXp70FhGW"
+     "salida": "/comparador/salir/v1.b_BgWZ0w4vBXzjyNYvduB2I6mdDetrALmbRxEp4w1oCRr-_nXY2iFrq_BhqPXpVV67ZBneKgCxS5HBcw1XpzQXOtf8FTm23_bWRle4_20T6ISMDsnU5Mrs-W_neIv3HF4zktQkshq657ZE5OCSaRVF7XYrQfvKqHglg8cRhnNyXBcEHvoD33C7A"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -45482,7 +45481,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.OabmgAYuKg7avzkVO-bv9E2QSLX1Q2tCyK_HoaqY7ElhZARNXr-R5fa8aXCM8X83STk2i2GZW76Hf8MFLlTC6bZe2vQ07iwxQM26ojUxbm5rtvDxcqtPxlPDY9hOEHfydJRyGizlkEToITntVj47_HN9Rhv83AiPGFWJp54SwBcgJJFFrVrARAFLzutv8KvuT0VDXp70FhGW"
+      "salida": "/comparador/salir/v1.b_BgWZ0w4vBXzjyNYvduB2I6mdDetrALmbRxEp4w1oCRr-_nXY2iFrq_BhqPXpVV67ZBneKgCxS5HBcw1XpzQXOtf8FTm23_bWRle4_20T6ISMDsnU5Mrs-W_neIv3HF4zktQkshq657ZE5OCSaRVF7XYrQfvKqHglg8cRhnNyXBcEHvoD33C7A"
      },
      {
       "tienda": "mediamarkt",
@@ -45492,7 +45491,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.cMKHhpbwgPrMhY-87eOa2oZXxNcw96t5p8UEaWFMar9uTLNpiaFaDo54XWM6kvtEY_PwiNa8mOMfUZ7KoKQ2bWohOnRREs3OU_z-ga5t5kuKejwUVTlSZa-aXru889Ep1dP9Yh0hy6nsLhZVCoSPbBEUz_gwlUGzkRtbHqmAdGOFQGOBpiwGeZ3wmNjp0AV57N1NlpOjtNqBhcEV30v49sOjNBper8AneZO4c13nIz2nMv0QDJpq"
+      "salida": "/comparador/salir/v1.GC7-9KCtF5wovUpSu-hP2yTUkD1yPgbxZjeT0EEkprwaGNT1gGZ-31Foucp3PS17oYOP-73SaX77d4GL8vIp1K4AAf-CmHLfdm5_KUcnDL1yD-3ZtgZYfBpgxqlX0RW05eIgmRBiPYRqgEoLTLyVePoKpPnCtJUEjR0igqEnzi-yD8TIbqo948K9dRDfGI4SZ6WURT63Wlztry35ahiEdoe5kUX7YvrzlaTpWkkdGW_MmzAe9TQD"
      },
      {
       "tienda": "todoconsolas",
@@ -45502,7 +45501,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Xwk7-Z9bsJDDsNRhirqQiQwX5BGdEGcN3Ea5hA6oW4SvH8K3NY0alvN5MWdrEsMxtrFLSVdqkVQotRn9bl5kgqLSce1cIAR_wxKIT33OmMcc24-6wFhyFpfsZq4SUplt5TqOXVfFn93mqudc5vV1_fvpKhq-h4MqrknJRyKN9S8mRGDNSH0ibpdtxXtsXmIxKG9Eq3X5SE9ORqa2UZUaFZAo466U72BPmZK9iJUGsIyARXKtsfXxKeLnENNY910x_-1wbrMxnpwGJWTyOaNzhE5PPM0"
+      "salida": "/comparador/salir/v1.95pagt5cfh4isWdNkSCymJKMD0PRCyLAnAWN7AV794MpC0LoWcyHiVd2zfCVhVGN2c-_l1ipihCkU0PyaZPjYZxNA17hRwOnikJ2PoAJ5kKPmKCud4EDLtgMAsyKGarEO0VKfV7SdPZBKHEvUgT9giIoeAdZVtV5QZMExvmPPUFlqzsy-M0ITjvgt08Z6PtkzSE4NIIPStsH9BUUa6BWSywl3OW--tHIJIRcI7kS6nfRtytByfwGkA_nzevWCjD5IRpwdsiyA6WO4Jl-Orm1oU1BmYo"
      },
      {
       "tienda": "fnac",
@@ -45512,7 +45511,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.1l7zHepOeTm334E4MzM1abjIZpequVSVGMzUmxOKc5Qixq-vA4CSLUAMqQIP0HxI1d-s4YhMiU59XTXeOOwyXpnJQUpkER5aoAwiH6ORSNMezdCWWdnijhKzsTknv4nDmwy073d7Nf_ZUivx8C61cOtHtGYysI-kk7mqNGp-HV3yQr8GiUSlt8viQ7K-kc2PmJmcM33ERWNpffgN5yMw72Z_3emwUFwviCy5enUQpYJ6pE9dX1kcbQRYXJ6mkv1Q4YowZpcdxcg"
+      "salida": "/comparador/salir/v1.qgmksuMo7_LgkHu_mcWirn7WYp9kXNwGE7Sqa494Jw0gKetTzj1w3WkQ4XhQuAREKELemdXoHvB3pOwXmHlRyxx6ZnBRRHuqYcCffNcTzQSVOmxYh2qL8Qvtuq_AiCemzSAbjjZ5llCXyCA5tm_eqf0ITH3e7NJh8bQfWF_OS1etqR76MrNHne6i4s9Ksm4UW2ApDSlr4nHRtlc5al9G_cZ-hm8F3MRqw0MrqzPiw0iSkXnl-Te3TIKbNUhCp9dpHJa8u7pIZCk"
      },
      {
       "tienda": "carrefour",
@@ -45522,7 +45521,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Sav6qMQnWQ89QeTCMStvZgPa27ftOenjxRXm1otf_7qetXAJwGBwyhFcM5owd7MGmmXMV_pQT4pNgsuRRtsFrvrkr6sFqaYGECYE6Dkgo--Axuq07SGDoD5sZcxtPWbqubEBs9xk6u7QS_WnVgh1ohM7N3u5Pn3x00TcFRMjAZxiHYggiYVj5PoONBbgcrR-a4Ev3Os4VroDZlDO7E3CKpuzmv0BSb1HiyJT6sA3nOeo"
+      "salida": "/comparador/salir/v1.PfdACe_9J-c3syGi4PalibdSqap43J0jF29JmsKssuucbkVPCYMB1iaVAuY4QPW6oDXxrF_Kq83DuO-63-kO6qYu5EhcY-VpDCnQJS1h3l0vFjG26xFo30lRcB_qTYEHkq10iUK8Ta2DZTmG75oUspef9hxeW1YOfvBd58sqsgOgwvJ7HtCHVliIwmIVQVooQH_g-IL3c6FYDcwC8-EIEtFQCKgl9luVxlyZqJk5wigE"
      },
      {
       "tienda": "pccomponentes",
@@ -45532,7 +45531,7 @@
       "stock": "unknown",
       "marketplace": true,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.etpNEpUUqrsoaZnZbgXCY_fOGdT2idrUZ0GyXci1KLXYo0Bt8nHnTspcoMJodiQsTIO81WL5jkODaCifGOAjcUUe75ACe-50kxyTBDIJkwjtOQlbYQIAy0acSBYikXgMc7KpvtxA_oOI4R9w3yQc5vds8ypI-Fk4bVdQqh1GUQmpwcFizLgV3kj0dwkDG2Gp-ifQGQXIwLN97NurjR7_2Aa1X6Fp6uym-9QsTo3HaJhedYT8FU_-_wQ"
+      "salida": "/comparador/salir/v1.rcyLl27-Ug9yxH4kwsrdzDUf1UVnUMOPy6zfjXfv5gL2QeSeHtQneLyeh7wkmmIoQKjB8oYu0jAMJnuSI_7fdb3OsnzZaQpHXTwf9eNFhx7d3R6sb6qldnhlmFvMESMjWnOZTCqXTwKATRHX4ZIM3k-is_17jeAKXp3XKsIetw-qpS7Juc8E1yx0Soh_UTl33ezTDJGpukQKDQFrhE2fEQGjsKGpSh9AFNEu3Fi3OBCDy61kYH6SSh8"
      },
      {
       "tienda": "todoconsolas",
@@ -45542,7 +45541,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.fL8GefOGOL4uY6WYHfjjl9zHd7pIx_Iv8vRvHMdgMqrbeCqWZUi5o0W8NpGnCdvkDkPvqHUpV1czrY2txCuUX88CkG3S2orX5ND33TnRLjTmChwJCIJZIS5gr_BCQ6kLytJRd6NAYnY1qsws0o5ylVcWNMkBvxuqbimVzYQkLypxI7_oUkmCEIkBad_r77zTG0mc7IhjR08cB7EX9JOVN73z_0Z0KZ7bZWPCEA8OYTyehBLHNO5n5d8qgmPqMoxwKeQ2yE8gTk7iNWVut_SUYTzZ"
+      "salida": "/comparador/salir/v1.WQLAzIOw7YKZSvQId1ZTXT5lvRu44BwtZuUmfCSRbqe9wg75zU7PwciZRk227xbsqQQO4ny3dzlp9gHf-pOo_zb_F9evC23OtyH7LhnY3PY868XDof71UxpfQ3Lj7zpwP5_jcSQcsUP9aTLxLAYoPR2kSr2u3zpErc3NLknV3LFh3LlHBPbCPL8IIxGd-_TCYwtFojRjoGhklnVM5-oX0jBcEm06dKK_fkVwTlNHKpGqU8rPZF2C3QVzYbFoiPdVT3dY8CBIGb_dBUw0ks0CvQs0"
      },
      {
       "tienda": "game",
@@ -45552,7 +45551,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.KcAempKe-Ylas1T4c4BkV0Zt7YMcaDmC4EnTb8veNhXdfyUsNeHPKggtCrUxeHOKeobzmOP20LH55wj8J2yI7NEM9ku2ctgkRvOBDJspJKPZC8N1TH6B9_WVyWTHjWYxSV-TPizd-7vV_efZBp848uvadt9aI33V2xnl-1TcTSPNi66VjedB-UskKlPUTVyN7Q4ymp9EV54d"
+      "salida": "/comparador/salir/v1.jwuoLHk2HuMcKaa0GtPP6o6-bZ0churRYmNxDjUMjyK7YtJquCrUhfNMinsRivDHbZp1MKlk6ha1mo7P8RTdNno858ADoDwKhtrHZ5bDty82AO0lbH24iOAxFXcaymFEmZGsLk_gD0l8I1dLZDVbJTJWbrQ97kwFzYd9AD9wlM9zJZVv_Gr1RfmEJd6WbsN_nP8at5ISlGOv"
      },
      {
       "tienda": "tradeinn",
@@ -45562,7 +45561,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.plsYV-4avfAM1_fxMiPDUm_A_xt7JfwyGNVfbMCCEiNp76mrahw8OSWTCx_t_kuwxO1Wc-2uktezhT_cmVnx4tPOaas-fK3fHYZMA0g6tB-JhHFXHetuOjuydHgMQ66Bw4OuIn_ES7xKlCLK2Uge6_OnMmx5JdAa4qx-b_ZSQDP1edoGdJtPvwjn3ApzskjW-we65iXcZBrFjxuo4P9Xz9Vd0zq5fJFN-7tFe64G8oPdvJGU95gWPaebNR3KalK9korJhjnISZQ"
+      "salida": "/comparador/salir/v1.4-LWnxQ311BIekI_Blzo5xXPpS74vDTOaD_S0sG3zX3IHrrGFGajexmFH5MTHQHOiZC7peIbRHePSZ_WcZgHXyhr2DLNIKK5tIcwbZicfCOFECsXZx3kWo2bzHhqWB_vyCBLR-7Zv7IPpR9UdXESWNM0UnUUZ1DKGjcCBSlp2yY80-kqDNgSQYKkpNaW2YRFqBC4LtNm5CFBNTn7WgjXa2-kNoqnHdpsLZoOtMgVCe2ZkxNmUdXU_FyAi-7oS5y2fmDwUFpofqk"
      },
      {
       "tienda": "miravia",
@@ -45572,7 +45571,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ejtta6gZAlXYsvYiHnV1SP-6u-sGnZEvdrAgqFsbfpNgEBf0zrezqC7l_mKC8nGTFLeQurgYxw8eTB6YkasnFwmN6U_coQ9nDNU3Uq9WDUfRqnpq3Kk4t9-dDSwA4vsafbGQcSTKecITlk1Kc5tQA4qRdc3pD6-dQdYBkfsJqP4F91AjtNnOtcEvVLYV2AOz7nWC4EFTJ7nw144F7eeWosQHEb1788lGIGnYHqk"
+      "salida": "/comparador/salir/v1.nl9AvrvzditXZ_xvsaCBUTNZn92vsJMiVDDIvDok2Wy_ohEUIkTggO46TBSF7rDaMRrzGqorV7prIr_HY2BlEu_xNQZ6lGlRzrNjmY1xW94su1S8ebHy4dlwfCSlmF4-F-OR-R2pRWemfdtX7wCRqQwFPVWh69y0ii3mB_gzb8fNsvuyLd-4-AkEbQJjqOAveekRaJ-dHuyHuz_4LPUiCAV_3fJy3AaB6dDKCVM"
      },
      {
       "tienda": "tradeinn",
@@ -45582,7 +45581,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ole9XAhsGPslJBYYJ542oepUDMvkGphAYr9liVIW8z10dM5KQdwUedLnP0ZQtJQg7D5FcAilhwNXbCGYdT4yK638JOzoRVH_vysvxRCeI10_oUyIAmX6niFRz0rj7GtuaUKvGsqDdhTC6F7YVqDpPnJl0-Mku2UULgExKZbS5ACD_K_t47vqXkIlikkHEpAN7D2FKB6-gTFdmzL68WHE8Pt3zYGa17nBDjDcuKXNXrj4jmEo86cyxccwhJoNWty38O-Xu-Rs4NebO3g4NHSR"
+      "salida": "/comparador/salir/v1.Z8FivIhHn110qPIqkAKyuoaGNlK2XoNj2_avqS-e4SG-ej43Zv6HkMPtLM0JRU69NYisuM2uyapQBxz2uuPZFZCW-r9bxoOyznvTJGNgGnNup532A9y2DTbLtOo-JNZxqpazGK-tWrQniQeJYDQwlIOAaX2xUfiqWl_W6UDxQQtgiExIoVv0qqD1X1x-U4JPoe_ONHHUqYZlRi4aueZ9jfKpXOghFohrWpLrTWRcJV40pYLZriX3WrEV9qwMLBSpUm3xuojlg7ViO2CAK5rq"
      },
      {
       "tienda": "miravia",
@@ -45592,7 +45591,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.NoppINaCC-39nQzIr-ayVhPTQ1_lZ1VkovumV4cJz_7C30A2X6S3y_WYx_Js_u-L9QhAEgsIuPLQJ54qTfwVVquqKbrBGKnw8jOIwNQKDb_-Pb3P0JxGipXeejNJ7mn-v8W3khZstr1750vZUYS6yuZ4uPglbbH6k3mAEiDy2zdQ84aQiy8ImlozgC-sEZzuU_QNpHTRUjEkS8hn8ZvZ14ZJLegd7bDLOmVlU0o"
+      "salida": "/comparador/salir/v1._xgsq9g9LEoekzlX9uRtRO7YVrkiAlrB6JiKS2niPNW2WQ7ECAXuDQYJ6p30sbt7RygTtMelvlkRTkCVzsaSBRSywuRonRzJw483kwJmeJ-DypVA5RotV0UI-jKpc2-nVkwr28jAKZz8lI8-L8dJIJ4xKeJ5SnePXd_cM4JSQcsJ1UEhASl_tAL4LWnkTIsXK9Tuw_gbjUcRztvCPPelTrk7ttM4IEM60XtOYKU"
      },
      {
       "tienda": "wakkap",
@@ -45602,7 +45601,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Hy21YHmkZ9_ALZ9iY6oZbRn_ojqu5914JD5WJ0LpHVvvTpp5wtJ5H-kXwxfSAY8m-oDG7_3-uJF6ddo176qqTRt1R9VtdpuuX4s7XYEPnb_3cmtO6M-xzyD6ER0SeYgwI9ji5j-ZpTeUhGx_wUoJ7aX21YZPhqtEKGg53tArpWDTFNWL0USJz9vbs7BISUc13666DRlCy9lCKs6osR7ttSe-q1dMSV-WZggH3AYiGc_EMvfsR3ULtguAbIKQWMSPvhfjeEexuwnASyzsS1bYs0PIsVRawA32"
+      "salida": "/comparador/salir/v1.Hyd4iEvvzUhvHCrqId2YYnodisXr7P1YiwLtwMzX7SgcP40RBuMqZWFLMN7Hmz6UwDNuFn-yI8ZJ3uJ2ZwwO3NCvvN5Z_7us1f4gW3GboAO1Bz6uFLCG3mZ2ADttIUGgCcd0b6aduLIf-oTAapMJDui5PTLEkpYXLqJX6QiOeSK7CdtbOzazblYoR4NeLvxUdweyOlCqSHl8gmunJoDqbTew7d8blbGVEfLoA6uzxQ_kKiOPpQY9OfpE56VkS1zQRwMajtZP0lFRvyjkzGpWQce9iKGVqQL2"
      },
      {
       "tienda": "miravia",
@@ -45612,7 +45611,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.isAzMLLFIxioJ_D_BTIXOBxYvronvEvOGfkxXZqfSHqKmA3-KlvDK_cdo0emUL0MnXG5-ZpJXVZZPRlht7RcJMhYJRAKCJR8gw_IRRJ66YY3HCssQtKp9wod9qYItOIETvmJN5t3qllh0Xkj_sifdgJLfsMK1oG3LsD1hVspqqV4oes6q5uLDowdoxwLdvvdZjrsGWJerpDId9MbCD-hnpdmbB09tiz_dDn1ps4"
+      "salida": "/comparador/salir/v1.TvEBq_-HkSzXyEto9OeEhzIjg2tNAPDmfPvB4EM0gZ8Ja7cgn0U1xbMWFYX08g7mgBXzi7py7eIlqCGee31bLwLUjPeuhWK7UkC22XXgA-OekqmXpsOqLXyz5vZFrtLQP_GVg2IHZmPpQstkVfMFCR1KX1p-tppusof0G570EiaJKO5rVcQ2nA1ctkNqMwRFY4Ftan3Wzt1113GmcXHjzw2y8Gf4uxbJ0Noc1xY"
      },
      {
       "tienda": "miravia",
@@ -45622,7 +45621,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.sFvz0yiclq_2vLuySeVD6UNvUh6JZ2i6xn4MMz8XULbcMTZwO6Ejrf6xj6wnU_JK08H9lz_9w24_NuurDn62ixlwzV80HcAuMb4VACAF9LOXxAeXSA_P_02pSCn7JBThtKQ7IqWRb5WmTnFcXRuRfppS2t6ahsdGfaQ5Lsslp4eFniHriqAYmnqeW7xroOV_2_SWOooqBVNaq5jI3_QucyOaL8Pe_uODJM6X4IU"
+      "salida": "/comparador/salir/v1.94wo_kCZ5bafd9MvVkyxbSSvyvCp4XxUHkPsujrHRzwYKaUkMhHW32QsBmOPUCSrRKo9THn6EsTcIZdc9YwgQSvM3SHlZyp6YesX9IjJlz6nh9dneDJfU8spGdkrpBhJ1lZsYjNCo0XETEq7bAnO5tSjF3wCGPyB-9tzldkQHoXl3Dudi8nT3hD70nR00cZWh4DAbnghaCddsnAUV_FomtJOe7okIV0q-ch_3ws"
      },
      {
       "tienda": "miravia",
@@ -45632,7 +45631,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.83Wn4MOe9cuv_UKA6w-OCbOb6pBMyiEyoI9MnhA-C2VBeM21eVv4-TgqkZuXSEZ07qT5W0qgutZ0TQedANokN2nqgy6JrF3QbrPhxGy38Uixp5KkEdn7dY4F8BPI-OB57HU9DIrXWI7uD0bFA4FKSxiGwxWAKPI9e2R7s6no1vtQ8_yFYHHSx0KQOXhwfT6ou0AKKAIEqD9XBATZwAWXW8r_dSQniQVnlskm2CA"
+      "salida": "/comparador/salir/v1.cZTcxlMwi_YjnoWm-CMJ_XXv5HbFywkduOS7rAu1d7IFuJQCMQs73c_pBLkg3d0fKqba1MELhgf0AP8ul7lnxAvEhwiZAItM4AqjLH72rp7HHhBTUbde-e8V133uovE0Ln5c0a5X5-zRdhrniCFlp8M3B_jBy7ajgFCzQSExJyDpZEu8kLoMjUR14fA8vDLWPsBroobKHYP1_dFRO8BXJsPkE8VNtZ7Kvuwk44Y"
      },
      {
       "tienda": "miravia",
@@ -45642,7 +45641,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.u9sEPc_AEvqvszStUQEfLSa79pqAisf0p4lIj2uNkKAMrojBY11ipQmjWorkIa4cDa_JoFhfxYgIps4yVk91NA-W3qRMGvMpc_ofyzhjmIxj54Y0ukd6R1ZveNoNElg-dKZroTn4LkcE1RcINjpxIhuXU20I--az-JF0KxC6wdxvfYdyDN0otjiSYXg0es7hDajzUX9dLxZCtXJTCfQVk7lHPg6eMjTYFGGeY60"
+      "salida": "/comparador/salir/v1.xstLRQGWCBbjW6ISI-GQzMlVteMwTcN4HsxeaiBja2mEinfNwSZOEV2TR3qeTe3IiFsMhPEjDLIcC2FMjkeSckCZaOWwTnt9lRdorH4DEk-M8W_S4llNMEHqPj1HNxZaS-ub3jN_oyltbeaPUt2RaSkPj46VyWG2-t4MILFoNNgKXV_VSrQ_PvPGQ6ajWRSrvyZQsqQcAAVYi8FyUzjN6TF3jwlGMaJuLwRI4Vc"
      },
      {
       "tienda": "miravia",
@@ -45652,7 +45651,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.CC5E1EuHP1u4hxvn9L_5kJ8zIHinm0CYha856KLmUxxsMhwMXfXcbCfYdAH4HWNdUICc4oqILP_y-ZDJtdawBwsyjmleVtLwrBdZ3Zgd1XhB-zne4NE7OgIsEDc2f84FY71Gjt8jN8unZZRrkP80Fj0URUmhmwk3sjiieCp0fr9SixbtebuMlnjOq8dy0AWRoQBQK2cccJ7hao-9VNEvD7EcLbxIAeMYoV9jNMk"
+      "salida": "/comparador/salir/v1.Ab9HuKF3b0pfJIkh_xqAJ1yAZoJw3Gr7_QY-SnZvz7X_b5gAmCpkUSaWB9Lflc5VxMpDRG4ZBFFdNNMzsjkMZLKQ48IHvJEmNSV_-w-2DsWkxHKDzMvfiIded20Mw15ahVuJ6j1n8e2YVlYqNHxiDlXY40C1cklnb0lvx_3O2DC8P4brZTzVZXJrR4M-k1cTDUXIsQn1nCWx4-ppFnpGs0fMv3YeTmcGYPsjHkg"
      },
      {
       "tienda": "miravia",
@@ -45662,7 +45661,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.sQpaoAw5A8A5MhMtj_2bDdskK4usVgERl-9oUdNtOA75zrmRf0qkw8WZ3IB9TE35A63m_iG_OCaCUJ5uEQjSoAVh0wVBjePEXymIsrr9B4_6AqR1OHgnf-odJ2TaAO8RAP1sUqiZJr51nocYHimClTv7ebvVncJ6k0iOQDoM6JkVdl53om5A5VHe6U1O0XC3bci8RVpYYaY7DS4xQQThUhCDH8CBZtzX2ie1SIs"
+      "salida": "/comparador/salir/v1.rSLMwZ6XQyqBeqlr9r-UMMT2EML0iGNqmSJlOmcsBJzmcbDEpKTUY2wVyxNetgchep7mmP7JZjMKWOWb49eH72T75WfsUEKBFuzADztNRpxs7O9LROJ9qrUjeJD4PwohJQ3_-KEY3i6lUrorHeculPwja3nIqwZyG4-2RaaW86t9fkiA0IWmTQ5tpVvFFHvfvqNgd_6Wc1-AJOPwpILBWUjb5vucMo_3Y3AEvoY"
      },
      {
       "tienda": "aliexpress",
@@ -45672,7 +45671,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.WM-AyhHLxSSosyHnf4HyQF1IfrSjxnnTIr3b4SV5MLUgbm3MxT3GeRGONPqcj7D23TFGTKrA7uQio5w1g95akYBKTiSGiz7NdBAru3Gf6hk29daP-lc1q6ixAjIzii3-O5jU_hvCQ5nB9-lC4HMj62-gfUGa_smraotfZAiRF-fni5QwGlFF0YhhJEZLnapDi2UeCWU8bDSFFfo-Dq7hlZVsyNPSwDkiPKurf4nMBp9qcCLCTwYUqsBqNxvvdmY3WCdxhec8r3Ss9Y4H6xTrGCILD8x5mVhM0zEKG-InJ_6v9djxjC0xNKvMNB4q9LmzTh4o1YVZcL1HepOipby69KaiGR4Q6a_DgzRv_Y2lz2IVk7yAb8q62Q"
+      "salida": "/comparador/salir/v1.tDhV9EIRr-tvS2cex2uXmUJEDcyE1tyP7Bw6mQMMjoRfYIJ0Klb1XYx5Q29B5M-ptBw3nH3fP6gUhmXYNmOaxe_QhAeE0bKJd849h-ZX2O8FaPY3OCOiEjJ0_jHL_ZMDs-H9n58t95Iku7Bg-QQFOMkCqifWsHbO5akkHFDie_ZIVQdd_A0fAliK1gCEowCrxAg-cI_9TpH6RCcIYGEc_S5sxL6Vgd4AOujNU8ME_aW84HYaHbBBZINb-Dj5S1h3m_lO6HGtHC1npTqmuem_5R_Qkh5h2Rd2YxHuBEsB5LhHLzTs5bCdVb5nbsjTdJRzkBs6Nsv9je5PZHC0koKbF2152sYeJwsV_xsImeMAH_n8hAZITLsAJw"
      },
      {
       "tienda": "elcorteingles",
@@ -45682,7 +45681,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.0-sAz8C0Sm_YOU3ImxeUPni9XBeitReoZCXPJVvvcLDdGoNVO7lMpDqhNNbJV64pKQcj7zXF__aDYA2FneZbJroQ_EW6bECyELtIEaQFC7JlZqIVfbvFuPrSrPGHrY0lAEt9qInxZw5oLUONzw5Vkme6r6lqrQaoPOs3qLMppLbQ-GjiRELhdXgFtvpYUkJlSSA_upPBOSGpCS7rEDBabfQQ7KIe9bJd7XZRe61BhJEQWTX3jH7fin42hNuhXpcED3-YsAU"
+      "salida": "/comparador/salir/v1.KiVQlkQv3EV09T2LlI0YatSS2COA8zHJ3n9dzbpwM6uKyq92CoW-2D2Ijg0KDGOrdFcjl3Z6F4pz_i-r-fKNWsjYGtV2FAvUi4F-oJKmj7gIph7OEf_2-4UG1KMZAzb-9ar9_fEXp7DZBPX4RYCkBk4dRSCu1eCfewycdyWNOvAXVgV3tEJ00iPlaTpsRbYnZW1Qqk1Vk2fCvQMLeA_CsKg753aGJyasNDUfqqUUJIhhEQ8oyKeS5oJjimJo0Wczmhe-5Ls"
      },
      {
       "tienda": "miravia",
@@ -45692,7 +45691,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.TltnruuGSrBmDBwUjT9r5gWYCJ2s58z1Skzh_hq6SOldLhCQBFa3QAtMsOeaVYtLco7mY4uLJ6HQHALJDDEQ1k5dawlYG00L1U1RE6TJ7mZ53DZJoBw8BQXpOJMVa1ScBkzCHnHqQCIpkHHV5XPiRG-Xm-VD1-WVArjagEgiZSY8Vd1IM6Dn2bxG3MywHWPWcdYP7uAGyGzrgDOS3Z2wGh-eB5xrOKUQQWnOEpM"
+      "salida": "/comparador/salir/v1.oBf_rIvQh6LK-qWZu9Scv7hcjyfU5opGHFOLBIiWWSF1cirpAUeNzFdD49g3CXvM_5EpTGyr-8kuk9Cf--J6VwPkxdK_LuIVoSRkqo7E0kKg9HdnWbynOE_SbvDvNyZQ30vg-ItMF-055XTEHW5LfiANgr9vx5m9lRRjhWDqRSzCmglTvhCfvPXP_joxHQrrQb7wVtiPwo9wGd80iRof-zPzHwuAV_RTCaxVN7Q"
      },
      {
       "tienda": "miravia",
@@ -45702,7 +45701,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.dBaxYkU94pzBsdiYA4uwpgrpVadA52_7pxcOxyaMY2hRQ2jUV6G8Yc8mlXBZGWbKgmsNkQ9ZzeFvpJeGUEM6h57-6VheY_mdb6XhHcdNcxuF_dWu8lPQsJwQQcSElHS8Ym5Ce9JWhQ7VpNZlii5lekSFmPawPcS8Is_mhJS02wA580k1_p6eckIdKe1fzzFYaP0tab3qn7Ep2lzNZvQW-ebPWsRIysr5t6pG6oM"
+      "salida": "/comparador/salir/v1.syKbGP93w0y0EWk4PjfXHZw_wmPRDo3EUs-12iQskyB6wj1oS5LJjO9NlrH3P9aYx7NtPDo1ZkN5Tibt_SneBIdsZ8T5F6F3MDg2Epgj8iHU3Dj-fXDEkj3JnVxAnaw6-Y1S9QLrUbSKp7p7mAuoC1nEibnOXGn0Vch-LECCdmYyg1gba-QEzaVrP6Ps1yB9akgiX9KW24Kl3zVu-SstWLJs9YJfxbpowlg3SA8"
      },
      {
       "tienda": "miravia",
@@ -45712,7 +45711,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.gDp97H38ihNoiqmgw7bBz3_bl1irAfsu1NuU3VR1SnnaiMJkVVR2QR1J06ZPTDb0W0tKl9sjzLJyR0dy6BthxwDdEK7A91ugE8KVzN3Ea7zPL_l-3u2vhd-vf8JijQUIvS4KSdoPwdAEiJf591vQrbFsB8dGOR6TmdCeaR0MEZik5YjIAyv_3mD7OtohV6nnPmge8Sr-Fpjo3YhdugheNnJCoJ_EfKTQ1U3BjwA"
+      "salida": "/comparador/salir/v1.srNv4Jr7Pq0jRHi6OOupPn7d15nLVLN_K8k1tM9ZVU2Zvq6mRUWC454m_PNwxbFDRNKA8hVeVctgBEvacmdVTiql6kBcmj5RLpaETWSRw8nqDvBrkcfqkJyCvphw3ASFs3r8jVG9Q7CYDiIV-2HQbchdTGEZsFNhK3pXRup4hJSgkhIWduQi6Pb3RQ7IBhEAqfgO3tjoEulHiS-ffK3ZasiSihgEKS8RFSy7UQU"
      },
      {
       "tienda": "fnac",
@@ -45722,7 +45721,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.BvgL1PNWqMgXqWqkSzI99-CLItz6B3yw1Ianx7Njzv3iIkd4efIJAd3LR0BfP7F-pmxmZzm7tve9zBcCZ5sIOMg3IT4FgF49IoKspsRfOInu92oZ9_yv4_zshl62qf_yB1_MdoAp1bf29jitE5gW1_VoERNDnolV1vIGkmF1mLJIUtExVjzozHWzQ7zV6Vz1nAeU9cDeLWZH5ZCDsDCTt_rXckJSkElqNFxPYLDOshzvEyK9cVX1PNCjcA6E-4yOoYhixFtZgOs"
+      "salida": "/comparador/salir/v1.qmnjaY5Yn5kwehjEPEyNdg8WeSspgg02W3dSLYJ7iQ2C6xvTKSq27-zDCeflWGWjBjCDR_9Zva75Mtj5ku18PYWUPFr3S64GJeGu2HUK8l9DbEJTbO3O2xlX12wtbM5m37YnCq4_PRcaAT-NtDaV4KFfNHeLw1KAzornhymsAPRLobTDWAluP-s2yvTClTn7hwOlKwUE3nIAlS0zU9rFWXAbjL267nFqwz7WHuHA7SFUMsnfxl2d7bVDr_dTx3T3Weky02XR004"
      },
      {
       "tienda": "miravia",
@@ -45732,7 +45731,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Y1yOkFbL7ZTuuRLVxd94uYxiQU2ZNqh4xQMGjux2XQyj2HNHE7H2FHSW7dIMucU32xCtckEErs5O1uSnZfgUm10gOajDTcY4TUaSw_eKJze9pMDcm9bJWaW4Unl9rZqoNr-x-ry1s7XBil1nrQuZAjhlVDANXWecjuNIs2rAG2FTEGTCLP-UAGAAioSVF_TfMxx_gJici5UCz4qwBl8uOdRjcQ64KDkmOXpApsw"
+      "salida": "/comparador/salir/v1.eQzdc7ZyV7QMrAwqbwzu2VAsIxMEINFGubqHmOxcY_mqtHLoDoxeXecB4DcE0n8qCIeqZGzx-OXvDiAEagE0OfyCBY6TB5CSa15qU4_PTBK2MGNmKE-wHE8g1D1t2QVXAQkEHEFcWT6KqAEf6Y4G9Lvqlv1tUFOmoPGpwAXG1csR5x61MdbF1OuRnaeYAvtFBYtCfRRSiEGbAxnMV-4RZhyPwYYWw6Nzh6EOYcE"
      },
      {
       "tienda": "mediamarkt",
@@ -45742,7 +45741,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1._8SdDsDWZDrcjk1UpVfdba4D1XBpSkUd0S-cO9cCxN-hRajZnNWYtZFTpTjs33L2slAKyj6MF66ZUK0TlKUD3xt3N6tdq-NPLRF-XTREgGKOprNb8uDbVEBDGqFElBslItJPw_93tzhMo50XZlgQUEss15v8VPGCDSUJyM8jnc3JQm6Vae0m8sthia1NNAKlBUxFvGdgkmCIXxatRUsqPZ3fTZrKc1f6miwJMHXiIjmOzUjeoqMNnNd_6RWYuavYDWbtBDC4"
+      "salida": "/comparador/salir/v1.8M3enRc1XdJi248h8iovu6htBngcVF5lGbosBXKRaXUpPIpneh_JBo2py_Iark0kq7xwJSrxF9ZvYe9RxTqej533RmfP78XvfY9eohyMfd6IVrfsiUnAzq3RU8AiVUegAXE0oESCjeNTUdyuDE3rjvYLiUwp74rlZEUm0IvNGze8w26ANrdEbHNs_poPWQiAwu8-uvEpfvAT5kBqInx0FrXCWyuIlg0PI-O6BqoFVu73nLGvHwibDUjD4EVc9kCLClEew7_Q"
      },
      {
       "tienda": "miravia",
@@ -45752,7 +45751,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.rrrhMr66TOxicsS7p18BuX75cxcBNv4NV2a-M8_s-IuLnsnkf7s2EBjrt6JfsG_ypQ3Jt4pvszVjfnJ2GHjQZ3cqLRIILK_k6Vx8EKmfwVXqZG7jY_Tppby6Fa6EzfUHADNZd07l82ngTO7BJCY1cdk-kJf4HJIrCfY37f2Jk_Dz2x95s2PErJuPhXMLpuIMQUw64xvooscDxVxqeW-8hiiQeB38U5GJCCyLLJc"
+      "salida": "/comparador/salir/v1.6B2Gbles5YJEXf4_qLEhXrTj5zHtqJwtvTwjHVM6TqFD9rApOvtahiYt2RubOQd5V3oUIqxK4lVTEPnYCO6COKGTdzK2Bj3ir5qmCmlt_P2qykoMIzi-yyyQkXiaFaxclWNZ0gProevD_48YhSoVtT6OJB3Mw_2590Hi-3sPBrv-pgC95IqFgwRsqM5WOWcyLfDtubrPRopngCZcaD0jDJOih7KDOsjtb5pprZo"
      },
      {
       "tienda": "pccomponentes",
@@ -45762,7 +45761,7 @@
       "stock": "unknown",
       "marketplace": true,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.i9zwheY84JkQ1sGoYC_tOkhXKHNSNhTgWr7lUihTr-D1RSlAEkSxWxTGEp80UAATaqRDMkp2a-MfjaMORwp_VaQLJjgL7wEailb-zpZ4vNbdnie10FX1omDtOk9V0inz-O6_-i0pcG3DKGROnpXM0KIYDVVnKA8P4rVvuIKghOatBc7M9tvVkl4MdKBThFf5yTwwqK46NyIHx0CHYkMQLxmwT8Lw"
+      "salida": "/comparador/salir/v1.QUSinu7VOrKX37g4HNbqQCudSAUQy8VWRhL3Aug4nlrqr6Om6WE376KeryleHx9Qhu49hgfKLDS-TQhY_FNjnDLCl01u_nLWm1ieCR5MMRXrJNU2tymumrRKCMo2MOLTJcWz02J31ii-GQeiqVf6GDv4XyX7cKxSVW2sF5IgoVtysJG60s3vediFLN5irTTfRJqaqHmaF8NTFFNcIAc2KaqQGDh-"
      },
      {
       "tienda": "gangaelectronica",
@@ -45772,7 +45771,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.-OYNTCe78GsNFSlTWvKvjyzBUeEdWTGiwfR5ugtvgkyfzznXsrkzuO8aAG1yurzfAIyMYyb11J1w7rcA3KGk2hwEU7L-XWYPrxuqK5V3lrhgzWZbIiRe57ySzh_RcFZoIwcMbwmiMHacnS4-VQXSjH5s8Rb7eLEhqjl3l8cpOL6wZOm6KviBrxuYIEBT2MFlxkcXcHsUB2VEs2Jdj8XIRVAZ_WOK98QkMJrjymVEkawD79XR8Lkl1bj74YF6kCeTIVaTgx4HtKkfT5CEvayCFkVBpwj3fn7iZBOtXapZ7XD08dQ"
+      "salida": "/comparador/salir/v1.mkiZkTFyVBbCFpHXQ5aWIlH6P23j-KntobCbQIhMwYfdMjCXkmFCWUe7fqNcZm90LMbaOGj0P97tZZWU3CRtEitPpkVo0QSZaUSZ7ezDkAVIvIakBTYQxkGH4Vjuvyv7PMVCZ3Dj3G8gHOzoFAk6kCE7h7SnBSRY6n2rEOaafnl4mkXjvek7IlMJ3lAgnow4iO9HueguDIncvj3etJ1pGo7KCLPERE05OP8wXo0QBrZBRxYSoluhMpKRhHm_keEF6dsEeWfSrbgHk33oNn_Tbf74OufmDnWJuyjNmQNSqzCkFmw"
      },
      {
       "tienda": "pixmania",
@@ -45782,7 +45781,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.YcAKSfq-cm0k-h2_vjhw0Xh8j5MzZgnlr7CkFTHYrAdyMj64ac-KZqIaxg-bxR7tQbS40Z66opyttmOOi4Za9gVGJOvLfF9Wsolw7uKGLOZn7buIWmQL7r7VY7t0dUVjNg0gsDEA9FELXExSKiB_VfMGgt-4PQu5e8-MqXV7Lj2S_EW0CAuhZrAwOrNPGShKMPFzartpkYi3dHkxm0Wr8XNKqSSoma93nyPP7599TJs_XpeRdw-c2PzayA"
+      "salida": "/comparador/salir/v1.aCi1AE7iOdKCmOztZCeoRCRkr9g7Dx335Tw6ys4LJ8ZZ-N0tCu-QdJ0dK2DSuiPuJ04V2GHhyxXpZ6IVZxPuYpTWuMep96WVO_SEfTQtv-uSAvSuJWQ3afZjxzyRmEJQxlk9Mm7TvCIrAzfjDJ6tncY9lAqvI2sBkoctV_-SXlJcDuNddXNgHY5RLLuvmzdnyjUmk8xPs1JdiX0aM_C6Rl_QXBz9G5xRBGYD5IDyjTIN5JgMs8pYxU32qA"
      },
      {
       "tienda": "bixoto",
@@ -45792,7 +45791,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.h2J72vEkNhmqhpexZ5W7-Y-uP-IXSzJF_S7dHT5QtzEAswOzr4p9eoKTDqPvRp--LNwAZSlzC9C-JW2dD1WoepYIlhTd4KB1ZP5hg5uISJxYWqzLp7YhSfT2czgHSoWj4h41MphREhbIaJPUPvmcmNhlDXOq-0JX_V9okoEVMiyXAmIIcDXMJP_1Eh_aQ9RGeAJrgwHtxDmNRWRjSM0VHENPGu4Bt8tjox1PQVQ"
+      "salida": "/comparador/salir/v1.2z7vIKiH8F9_DViJ7znzWNaXEtteD4Rk3d0VvTJdiF-18wtON5P-g0y_r54x9lZd-Hxts0cezOyXTawF36BLtXbWMB1GxtpwSLQzSnWqGHA_1jb6XNQOeWzYsVVmfVKVuYLYudhxrzHXWuwLF3vnBDJ2C28InSm4w70qf91ZlO0B1AD5hzpJADadlR4y2bxcPRdUS6lWTfIf-mNxeCL5YBbSTHvch-6LECFqgh4"
      },
      {
       "tienda": "mediamarkt",
@@ -45802,7 +45801,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.pBZSTyMIPxkG6WJxMRAOYG1jAqA3ZrlOfXYl-Dq2W_E0alht1Xw50qkQBM_1RL9rsqWuqM9IoiwKuZBMdTpKFAr90tvpbVCJzWIJSN-uo1XajQnT66vb51IEYyM5Ki83hhjanN_4IObUcg8qs2fj5iq2gJel897VLS4Y4MKQKVoduBw2cL9O6k2xf6AJYjgdxZWHA5f_7a0DwURImOXFk7nGIPmWba_rVyerjKYX93HBx7_OD-1pkqE3zxoTGhutpw"
+      "salida": "/comparador/salir/v1.F7Eay_kypeY54jlpcAD1jPWJU6SzJ9tuPgbh6a0PUyeP_GqP1yLILYqSFVAviUK0etFif7pPccLRwh-2c_YlALmxE_KJo37lo7gtQPKcbCPYN4_GFKjjDOijmC1X8CbOcJSDIuxa4N23Eo9Z95fmQwrl7U62KinCuz_8TD2A13TJjfzfh1S67oGS3Z7247bhHKnZymleMRtYPaXsbE6lGbRAx46VRZU99JD2Osw8_Z0e_5NC63hCLt-XsEspfAIBag"
      },
      {
       "tienda": "phonehouse",
@@ -45812,7 +45811,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.qw47LFeacHwj_5rGN9maDNVGymyJhmsR7SxSdnIYev2FOPwahELGdwcuyGKQ45qZ4xRHf8-SzUZhVM4wi4zlZyXI3igF_JH5Cli_8rsEgu4ZC2JgjV3-nEbC1NOLleZnAdNscmx5_BfDlOs6VImo0qgVaNl1Ut-lCx-8a9mFLPChFzfgwsRlKIQmx-TddiarFWUjFLjoU-QBq8HaS6alMhoxFD54ag"
+      "salida": "/comparador/salir/v1.2nk2Bvg2muk2taaMsM4B1cdhNp7zXb01PJ3MjeAFov8iJoWNSLeOTxZdB04uDRr84eIoEGDf-VLdHCkxvRKh8j_5CpahKByjGg15SwZEFp4HkI9pW6Wiw7A8967U1hnsDkHZV3s8sVcbNt-JlpSKpkQDvISA52rBey66IrFJgt9UCyAApoR6uAMJMSigSb-DnK4BJhqDOj3aRgOpwRk7zXld32-pSQ"
      },
      {
       "tienda": "miravia",
@@ -45822,7 +45821,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.YpTyyHWk-PcKoUtmrY-uEXXsu6hNhGeRzHIjiVK7xOVII1_XJFq2j1gRe8te0ngQtFClDLqn2zQiV5_fS1oI2zhiXEJVjnUQjG-xRGLaRIi2aU7dyS3oBkRKSjqMdiVUZG7dqpvCu0Kx32BmW7LTW1E1lW6FVeJ9ZFI5kF2HPaRDcoCy4vlQSIV_W7wQmIPpGSEgAgwLUsB9H5lyCRjDn6OIRPujGceKkMUAFvA"
+      "salida": "/comparador/salir/v1.IXkIht9SXA6WG0dEKpwWuuPHJInLJr8DJIf4rM3Ht2izsqiuLyG0X2a3uZ86XSjOwhyhpMtvGxgYifn_u4-ZEDQWXtz4EQ1lbGlZbgzbl4iaipyxN7-mEVesX3cbYFm_azX8fm4OX-oeWSJNicQh_YC2ldiwW_OTbn-wj_IL-4iURBfYxZHcS0fhpe4y9L4WTwNlvIsXNu4sXWcYEC0H830NA0pD17XvWkXRIlU"
      },
      {
       "tienda": "miravia",
@@ -45832,7 +45831,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.LfcS-E4bZl5d8KGpOWuetY30sd_nmdCr2hnhFVzDh-ylqSChLVl9yszihL8zy8pSuF2Bl-l_a8xs1kML1HARZhc5CNwAUIZToNVtEJEHhmeBSVkOfNCDYAm8WoDMLDrMBRzEcrllGMhcxIiEoeYApOyq6xomipRoC94oClasJh1vljQ46MGYR53PCWkS2j7L6bu_wgLr0B-X3GkcB1YhC7QrJLK0Lt78c9AdWqg"
+      "salida": "/comparador/salir/v1.xxgbtyPY27z0g3V8XkRgS6FnXGwGPtUZBGhG20IT-ylGH_n18CUb5uIsVwvK2JT3_MMh6JHWjRZe4Jw4qujoOSh6pF2M7gaekWplhnEj4qAqrru9-X2BZoTlyc6VnTy-sr7jDXnlc3qoNwksPh8n5ZKmtR_UDRKs0LsyRgy_58EzCwQHwbh9mKUcYFY7fozClihwm_I1V6SHXJWtE46ZOcoCBGNVTYJnp7MeHJ8"
      },
      {
       "tienda": "miravia",
@@ -45842,7 +45841,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Tkt8XxOARjyczxm6ekh40cLpNp0rJRxHyRrw4yJMSzizREGhXCBvGbsE5SiMc0EXfWXyqrL7rMV_42ZLd4wESDFNNg54r6uhzK7rbnLCcXOEXpj8Zd8SeT0VawHsvywlCS6COybVvuvsPlfbxQukxUQCdijiBEwxY3Se5kRJ-EUgvAcoYebv-9KIEZtpjRAqe4RFNNpcz5mJ3t1yTqfxpA-CTv2b6mAyabtkTf8"
+      "salida": "/comparador/salir/v1.-ixsNYSJ0FatrJOxTNZVSPhYzQddSB1iT-96YuMzFc2Zdkm4LujtvN7dDYv66s2_L-XhNabHwrbkXRnx8vTkZs2qsP1NhLXd_2V-Kf7Aywq6eIj3O1CzwULilHjo20Z7qlXSIdhINW-oOmUOpf0GkO4Lr4vNGBGSIwt_5CftsJs7XlBC8pv6E8gmJTK2oZl902hmE4Ohs2aV4oWaPHGmogxNaQ4r6f9p2TjI53w"
      },
      {
       "tienda": "carrefour",
@@ -45852,7 +45851,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.MEfgS8JIFV1F1_mEmrln2rhCm8x1Bt-6Jtee7aoG0bdygevfLBnCLGJSpox-WsLn0SQ9CMdi3w3tzmeXDQdR2OS_zTqEHbtWutNyO7aLA88xRTNE2z5T3mEA1zN1RrCLi3dxHUkZaJ3DY-u59lxx9ypZE7AICtMCmg4BbcPDk1GU3YbfNazHZDR8WDXkmSWzhlrpXwyBz_4tF6MIQuUnUPuMalnnR7ZQr6s_DGRLHc3amUVJdtmBBC_du4cN8slONvOA7us"
+      "salida": "/comparador/salir/v1.DYbQqRBVphQoBmQ4ZDgFPUZcJe7DZCQalOfCk3Mk2fZe0BfHekp6TIyHbUQSZcIJD84bkD4E-7uSMEuQiXWG3y5LPVUoqjGwHRZvJ0Ug3rSeddG_HryC9p7We0UmTdVdQWrf8NJ80ojT4k0ozaXWPJST9snEahd2Ww-8c3LOkaiN2BE7n_B3zHQRZUgh_BqZoJYHkAO5sk0qMUdchEO5a8lkkXDEr6Kk0Yu3DBZeWA1toDMSDAXN_h_QoemxnoW0DvTc2RI"
      },
      {
       "tienda": "pixmania",
@@ -45862,7 +45861,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.UrZOwVtFSClX_koCeVVxm-CPNbIRu9ByWfaNQuqhnDf6kFnufs4RU2vU8-2hgm1M-jfPkkyUMZ2qxYmw0OSAveoLTGNyfLfrR7fpOe9Woknh2jP_S1cQOZkR9P1ChUTtM5SNcc5BbZgonFu6bv98Z2zEQpMo6tHMCpktwLnwi3gE-IEzT3K6pZtS8aGDH08q9aDKmA8WVm96J7MjEtCKuGFPbdkcSnbUiiJiITJ78HL4eHnqi7mTraWKpA"
+      "salida": "/comparador/salir/v1.X34ROU5ia8RjK4cvMi9KJVKDN2PaGw1LnNjhCh2o0MRtHiMHq_mNXyZUoRg-MancKIdJrcHhb8gwEsbcritqR3M1y51zYUnXexC6G7dknFAcxT9ixdZtPb4mNz66cVBI9eWeXj3VFARjGo323EUr9R-prcyQumFXHnLlGig7GqD-x9bBOvtPrEiMxkQNKo9E0uTxbmWom2OHVsdvwmOEIJqtCSaQTmEiColx3Kn7dbsmISJ1z8-6G0LMDA"
      },
      {
       "tienda": "bixoto",
@@ -45872,7 +45871,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.qqoxFLNn7K9guxWeYhKuyN9yGk4fFON17fGeBEdXl8TsrVJrqdqE2LKgOEDuLdXjhif7wsAYt3UsaFSoN4KyBSkby3VWZmueA7mQ0X2ZID5dH6DBOf67-03ZEvUBB37pl9pvqgOjSerXYk5DPOfRkue1sI1OaLKYpaEyyWWMue-WvtL0hmQZZhIEclydU3SgUH6xYV6oXO1Tv-r70wBQf2ZazhLhrVTg9ezQaJwquWrD4g"
+      "salida": "/comparador/salir/v1.7l-pb15k5H5kzLJbO7PnmrmqGWRQKJAROBuY-10nGuOtGD4QJ6K7tDYhnGMsHCQ0FlMMJoWH2FA8j87_BGnrF2KymTNCCsCJUT_aj-jXhbpCXQ9O6EWdB94J0VGzgNwqlX6CGajWWEj681wPwByr0FZ27WoWxLUmhPnQDTfvUEDM3m0zZYCKks0iT2TUbCXbq4CR90pOvNAWfVYJLwEddNO7AiQz_X0TXUdR2oE7MhSMJQ"
      },
      {
       "tienda": "miravia",
@@ -45882,11 +45881,11 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.te15XcDECrx1xAkIaAvUDRG6bTBsWV1g0BGo6EeJw5z6YiQjCaXYyTx1BnaElf-D5OUi6LiMlDSyN5XqWFpdHZEzRuVZ2UbLjzzKEZjRjf87yDgg7czwzmqfcJSJu7kuRaiKmdIm4rGpgbsckP9YO7UQ1JoV05yV37zlePAWpXA6SySBDjhuAdsrlByMDDLd4r5zjyUnF9qvgCjLJxJ3TJ8V0doSbfYKSkwuRCM"
+      "salida": "/comparador/salir/v1.jOvvQpC84He0tZh64HmQE3MFAS5f7ELUt-K0rmCrnoFXunm6gsVgfZftK5DLdhBNSZ_qSZXsz-CCS4Rbo3jWwzSu5eVYCHi9TK9XXWJlRE8sEFvMGsBHr_Y1qyojZGUN2ZxvNR6rjat2XWoLydsWcbsVLmqNywdAN8LGO9_ylcb2F2R_j8j1j5FGFs971zzzWP2LoBqTp1ySVJdF3mg92v67hwHpZZCTN2EZa6c"
      }
     ]
    },
-   "texto": "❌ ya hay ofertas activas de este producto a 25.11 € y la nuestra no es claramente más barata\n• cerca de su mínimo de 2 años (43.79 €, 20 de octubre de 2025)",
+   "texto": "❌ ya hay ofertas activas de este producto a 25.11 € y la nuestra no es claramente más barata\n❌ está un 6% por encima de su mínimo de 2 años (43.79 €, 20 de octubre de 2025)",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/black-myth-wukong-a855857c"
   }
  },
@@ -47279,6 +47278,1546 @@
    },
    "texto": "❌ ya hay ofertas activas de este producto a 17.95 €, 17.59 € y la nuestra no es claramente más barata\n❌ está a precio habitual (28.12 € frente a un habitual de 28.12 €): no hay oferta real\n❌ hace 0 días costó 17.95 € (15 de diciembre de 2026)",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/aceite-de-oliva-virgen-extra-el-nuestro-5-l-bef9028e"
+  }
+ },
+ "8a3b02c0047c977b": {
+  "fecha": "2026-12-15T13:37:42",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "está a precio habitual (31.20 € frente a un habitual de 29.99 €): no hay oferta real",
+    "hace 24 días costó 14.95 € (21 de noviembre de 2026)",
+    "precioreal da 26.99 € en miravia, no 31.20 € (¿otra variante o precio caducado?)"
+   ],
+   "notas": [
+    "solo hay ofertas terminadas: se puede repetir",
+    "solo 6 de los últimos 90 días estuvo más barato"
+   ],
+   "chollometro": {
+    "existe": true,
+    "duplicado": false,
+    "duplicado_dato": null,
+    "ofertas": [
+     {
+      "titulo": "Armored Core VI Fires of Rubicon PS4 (EU)",
+      "precio": 11.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "TodoConsolas",
+      "temperatura": 534,
+      "imagen": "https://static.chollometro.com/threads/raw/uz0BS/1799888_1/re/202x202/qt/70/1799888_1.jpg",
+      "estado": "Terminó el 17 feb",
+      "activa": false,
+      "href": "/ofertas/armored-core-vi-fires-of-rubicon-ps4-eu-1799888",
+      "url": "https://www.chollometro.com/ofertas/armored-core-vi-fires-of-rubicon-ps4-eu-1799888"
+     },
+     {
+      "titulo": "Armored Core VI: Fires of Rubicón ps4",
+      "precio": 16.32,
+      "precio_anterior": null,
+      "descuento": 46,
+      "tienda": "Miravia",
+      "temperatura": 452,
+      "imagen": "https://static.chollometro.com/threads/raw/mgMIz/1802751_1/re/202x202/qt/70/1802751_1.jpg",
+      "estado": "Terminó el 18 mar",
+      "activa": false,
+      "href": "/ofertas/armored-core-vi-fires-of-rubicon-ps4-1802751",
+      "url": "https://www.chollometro.com/ofertas/armored-core-vi-fires-of-rubicon-ps4-1802751"
+     },
+     {
+      "titulo": "Armored Core Vi Fires Of Rubicon Launch Edition",
+      "precio": 19.99,
+      "precio_anterior": null,
+      "descuento": 33,
+      "tienda": "Xtralife",
+      "temperatura": 168,
+      "imagen": "https://static.chollometro.com/threads/raw/pcaWv/1811883_1/re/202x202/qt/70/1811883_1.jpg",
+      "estado": "Terminó el 30 may",
+      "activa": false,
+      "href": "/ofertas/armored-core-vi-fires-of-rubicon-launch-edition-1811883",
+      "url": "https://www.chollometro.com/ofertas/armored-core-vi-fires-of-rubicon-launch-edition-1811883"
+     }
+    ],
+    "activas": [],
+    "mas_barata": null,
+    "minimo_activo": null,
+    "minimo_historico": 11.95,
+    "resumen": "solo hay ofertas terminadas (Terminó el 18 mar), se puede repetir"
+   },
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (31.20 € frente a un habitual de 29.99 €): no hay oferta real",
+     "hace 24 días costó 14.95 € (21 de noviembre de 2026)",
+     "precioreal da 26.99 € en miravia, no 31.20 € (¿otra variante o precio caducado?)"
+    ],
+    "notas": [
+     "solo 6 de los últimos 90 días estuvo más barato"
+    ],
+    "habitual_90d": 29.99,
+    "minimo_2a": 14.95,
+    "fecha_minimo": "21 de noviembre de 2026",
+    "maximo_2a": 29.99,
+    "pct_bajo_habitual": 36,
+    "dias_mas_barato": 6,
+    "mejor_nueva": {
+     "tienda": "tradeinn",
+     "condicion": "new",
+     "precio": 18.99,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.7wV_12k0UD16i8-F3eQS2OGlZ1ewrJ825Z6hrkioxcaGMO5Zmg9_H9znrAEBSUVFQLyOX8IqHrl3MHSQuDYurMIFjEmrBENjW0FzxXvqVwfRaq4UQK4Q9HmPPXm3umYNt8ec-CfcnJnUdZO_l-oq97VPb2dElM1d9rbkSe11UYBij0pvMWkk9jdIkCmgfoAvON3-yCJpnxLiLha2gyL8MHJpdyfE3-9ysqm6ht-6RegKGeDXbSmv70hVIM5QnGqepqo8AMalb58m4sIvfOqJEMqR9bUEJVZalRzg_6KViOjzfxkj"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 18.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.7wV_12k0UD16i8-F3eQS2OGlZ1ewrJ825Z6hrkioxcaGMO5Zmg9_H9znrAEBSUVFQLyOX8IqHrl3MHSQuDYurMIFjEmrBENjW0FzxXvqVwfRaq4UQK4Q9HmPPXm3umYNt8ec-CfcnJnUdZO_l-oq97VPb2dElM1d9rbkSe11UYBij0pvMWkk9jdIkCmgfoAvON3-yCJpnxLiLha2gyL8MHJpdyfE3-9ysqm6ht-6RegKGeDXbSmv70hVIM5QnGqepqo8AMalb58m4sIvfOqJEMqR9bUEJVZalRzg_6KViOjzfxkj"
+     },
+     {
+      "tienda": "game",
+      "condicion": "new",
+      "precio": 19.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.tG8PiFLbB0ruohrmEByDCYH9z3SwRBACU31A4EbkQ4Cll9X4Wk9RadBvF-_a0v_8W0YY642XZu-RbL4ULxHRBbKhUdx9DcsEQrHEBOuUrTReRwVwsO95JbuwXk1UHw_Nbb4GxKtsP0O8ddjC4l6vbMUMmrfXgSd-UIF77MAUQexPU8YkZhSSCYmjkfCXaFBDwjdmz_sTaS0499GKDBMP3dP0UeMxVO2PiLIUZQZi5Ft8hb0"
+     },
+     {
+      "tienda": "wakkap",
+      "condicion": "new",
+      "precio": 24.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.OFUDy7xebYe7Hb4kAbiwj97gJ2AJ9SZCOpZtUmM72LXAzQ3lITH5MqIucVdcnMl-AQQoJGBMpDxVN38Ln1sUhK1FiQi8JZ1H3QF8nHPaXJgSkT9UTSGxk35zkLeD_L-GwvLksRcP7u_eCkQnU7fZ3xYoOMVplQUNqivuTFsNGAT-fbQuMlS7QSEUKljkmpdt77DJxIyDbvGk0sr1QOAMFhXBwyMApNN1hTNUpGAVBQaSGpLGJBCtJNNz8cM5S_TLGsZ7uHG7DTSIpi9ciXWcDMCuVC_-03-9jkgwM93GbAQqZ7nc6z4OKQ6hCupjJzAy6DkU2_2g"
+     },
+     {
+      "tienda": "electropolis",
+      "condicion": "new",
+      "precio": 26.97,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1._acEJ1CC3TWapKb4whcisRuZCMZ6iTdBOHcQsEvgkCAi1Gf-Cb-2T-HLQHAfK-wy8eNzhncGYFYENHTDnloA4RYFT0rsgz6JD_GTHb4lCO79SjYBi2Wp4s5i8ZqqL5ZKWtiztZWNldYmG_gXpL6JOe6f6IUw34lQcYXoe_f_vOBIHEyvbeFa14x-IIGhekOH7QC8sMYwA3HObZaUFrUGrQlvlaApDvOOH1ATZ2Dp34rGEq7mq55jRQjSUEy8DwgVJA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 26.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.f8lCjePffwTNeP7uu73linV1TbTuEcGIb748aAWIg9FBwnwI5pAKBE8TDK3I0ct3BrxPf3g4j5NxRXxtaXBoiBkD-Scc28htaPJhIWiIMA9kYxe0xEWkO57KwWXkc5NSJch0Qp94N1NHqIpotSv2JJU4J-vqxPBoRJ5t7byuR1n3bxl_N3KAoyhIC-WiD7gUcC1RV4vHEBYLJBFfd4dxCZkaqqUHvkfj8e27GeyHNMdSULd-fpI9wNM0jMo"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 31.2,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.WxRxJzafIPmY-XjmxUEbFg1Q0BvYKPpyRePhYKflWaJ7dssWNed6NfI_YHKS_tO89m3Vxm3Tw80w1jS5lKSk9fac2zlvOFYemSN9eSz6bhzffR9VaM4vYb_43f2P99SUhMOLuR8EW47CiTNz68PefkTW_Fit8MZJZ3gY4lQAEXUgHhJQQ5z7YAJ8lllRWG0_Nfus25HOKVFW8kyhJa01xbg5KWz_UzJXiwq9ATpta7cVHhzmH7Tiv-qbsHw"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 31.9,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.EWL9tBa_bGjZWbMzt6vyikn4dqzdU53wepVIaAKs9_JiiuPC8V8MX0MRbQ_60OxyBvB6683Cmx5nerIjsnqQ7h_REFiH0WE94WREuB3B9PK16nToIelj2u0lf6fPzIWEmn50HhVBTVMf1P3vWHE-S73f8ld-pu0omV31fQubBwAnvm5maARjFH4LbSoY2Aam3l58Ele6UjYC1p2pPIipdm6b6Cy2AjQHRSJNqmYG7KKRD3FLZaawupEOEFM"
+     }
+    ]
+   },
+   "texto": "❌ está a precio habitual (31.20 € frente a un habitual de 29.99 €): no hay oferta real\n❌ hace 24 días costó 14.95 € (21 de noviembre de 2026)\n❌ precioreal da 26.99 € en miravia, no 31.20 € (¿otra variante o precio caducado?)\n• solo hay ofertas terminadas: se puede repetir\n• solo 6 de los últimos 90 días estuvo más barato",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/armored-core-vi-fires-of-rubicon-56646df6"
+  }
+ },
+ "b9f980d486c20355": {
+  "fecha": "2026-12-15T13:38:26",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "ya hay ofertas activas de este producto a 28.02 €, 6.50 €, 44.95 € y la nuestra no es claramente más barata",
+    "está a precio habitual (53.90 € frente a un habitual de 45.99 €): no hay oferta real",
+    "fue más barato en 26 de los últimos 90 días: el precio actual no es nada especial",
+    "está un 100% por encima de su mínimo de 2 años (26.90 €, 11 de noviembre de 2026)"
+   ],
+   "notas": [],
+   "chollometro": {
+    "existe": true,
+    "duplicado": false,
+    "duplicado_dato": null,
+    "ofertas": [
+     {
+      "titulo": "Halo: la colección Jefe Maestro, Cyberpunk 2077, Injustice, Pack MK 11 Ultimate + Injustice 2, F.E.A.R. 2, Dead Rising Deluxe",
+      "precio": 6.5,
+      "precio_anterior": 39.9,
+      "descuento": 84,
+      "tienda": "Xbox",
+      "temperatura": 482,
+      "imagen": "https://static.chollometro.com/threads/raw/fHq4b/2109943_1/re/202x202/qt/70/2109943_1.jpg",
+      "estado": "Publicado hace 5d",
+      "activa": true,
+      "href": "/ofertas/halo-la-coleccion-jefe-maestro-2109943",
+      "url": "https://www.chollometro.com/ofertas/halo-la-coleccion-jefe-maestro-2109943"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition incluye Phantom Liberty + DLCs (XBOX/PC)",
+      "precio": 20.16,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Gamivo",
+      "temperatura": 900,
+      "imagen": "https://static.chollometro.com/threads/raw/2bfp3/2103952_1/re/202x202/qt/70/2103952_1.jpg",
+      "estado": "Publicado hace 1 sem",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-incluye-phantom-liberty-dlcs-xboxpc-2103952",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-incluye-phantom-liberty-dlcs-xboxpc-2103952"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition",
+      "precio": 28.02,
+      "precio_anterior": 61.99,
+      "descuento": 55,
+      "tienda": "Amazon",
+      "temperatura": 277,
+      "imagen": "https://static.chollometro.com/threads/raw/txXky/2117180_1/re/202x202/qt/70/2117180_1.jpg",
+      "estado": "Publicado hace 7 h",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2117180",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2117180"
+     },
+     {
+      "titulo": "Cyberpunk 2077 ultimate Edition ps5",
+      "precio": 29.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Xtralife",
+      "temperatura": 292,
+      "imagen": "https://static.chollometro.com/threads/raw/Azjw3/2070857_1/re/202x202/qt/70/2070857_1.jpg",
+      "estado": "Publicado hace 4 sem",
+      "activa": true,
+      "href": "/ofertas/httpswwwxtralifecomproductocyberpunk-2077-ultimate-edition-ps5-edicion-coleccionista82499-2070857",
+      "url": "https://www.chollometro.com/ofertas/httpswwwxtralifecomproductocyberpunk-2077-ultimate-edition-ps5-edicion-coleccionista82499-2070857"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition ps5",
+      "precio": 33.99,
+      "precio_anterior": 52.9,
+      "descuento": 36,
+      "tienda": "Amazon",
+      "temperatura": 1015,
+      "imagen": "https://static.chollometro.com/threads/raw/y4NN4/2077562_1/re/202x202/qt/70/2077562_1.jpg",
+      "estado": "Publicado hace 4 sem",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2077562",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2077562"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition Switch 2",
+      "precio": 44.95,
+      "precio_anterior": 64.95,
+      "descuento": 31,
+      "tienda": "Xtralife",
+      "temperatura": 251,
+      "imagen": "https://static.chollometro.com/threads/raw/fSP8j/2108331_1/re/202x202/qt/70/2108331_1.jpg",
+      "estado": "Publicado hace 6d",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2108331",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2108331"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition PC (algunas tiendas)",
+      "precio": 10.7,
+      "precio_anterior": 47.1,
+      "descuento": 77,
+      "tienda": "Fnac",
+      "temperatura": 594,
+      "imagen": "https://static.chollometro.com/threads/raw/x5pRv/1765226_1/re/202x202/qt/70/1765226_1.jpg",
+      "estado": "Terminó el 12 ene",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-pc-1765226",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-pc-1765226"
+     },
+     {
+      "titulo": "Cyberpunk 2077, Limbo, Inside, Command & Conquer Remastered Collection, Control Ultimate Edition",
+      "precio": 17.99,
+      "precio_anterior": 59.99,
+      "descuento": 70,
+      "tienda": "Epic Games",
+      "temperatura": 1026,
+      "imagen": "https://static.chollometro.com/threads/raw/xaHdc/1995484_1/re/202x202/qt/70/1995484_1.jpg",
+      "estado": "Terminó el 4 oct",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-1995484",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-1995484"
+     },
+     {
+      "titulo": "Cyberpunk 2077, Saga (Dishonored, STAR WARS, Crash, Spyro), Unravel Yarny, Mortal Kombat 11 y 1, MK 11 Ultimate + Injustice 2, Blasphemous",
+      "precio": 19.99,
+      "precio_anterior": 49.99,
+      "descuento": 60,
+      "tienda": "PlayStation Store",
+      "temperatura": 172,
+      "imagen": "https://static.chollometro.com/threads/raw/tOwjp/1999777_1/re/202x202/qt/70/1999777_1.jpg",
+      "estado": "Terminó hace 4 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-1999777",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-1999777"
+     },
+     {
+      "titulo": "Dispatch, Cyberpunk 2077: Ultimate Edition, Horizon Zero Dawn Remastered (6€, Act Propietarios HZDC)",
+      "precio": 23.19,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Steam",
+      "temperatura": 398,
+      "imagen": "https://static.chollometro.com/threads/raw/yvh7I/1920367_1/re/202x202/qt/70/1920367_1.jpg",
+      "estado": "Terminó el 20 jul",
+      "activa": false,
+      "href": "/ofertas/dispatch-cyberpunk-2077-ultimate-edition-steam-1920367",
+      "url": "https://www.chollometro.com/ofertas/dispatch-cyberpunk-2077-ultimate-edition-steam-1920367"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition Xbox Series X (Positron y Play Anywhere) - Pal Francia",
+      "precio": 27.67,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Amazon.fr",
+      "temperatura": 368,
+      "imagen": "https://static.chollometro.com/threads/raw/KlJji/2091183_1/re/202x202/qt/70/2091183_1.jpg",
+      "estado": "Terminó hace 2 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-xbox-series-x-positron-y-play-anywhere-pal-francia-2091183",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-xbox-series-x-positron-y-play-anywhere-pal-francia-2091183"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition ps5",
+      "precio": 29.9,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Wakkap",
+      "temperatura": 418,
+      "imagen": "https://static.chollometro.com/threads/raw/4diq4/1901222_1/re/202x202/qt/70/1901222_1.jpg",
+      "estado": "Terminó el 27 jun",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-ps5-1901222",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-ps5-1901222"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition + Phantom Liberty (Nintendo Switch 2)",
+      "precio": 29.99,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Cdiscount",
+      "temperatura": 850,
+      "imagen": "https://static.chollometro.com/threads/raw/6xyZx/2049606_1/re/202x202/qt/70/2049606_1.jpg",
+      "estado": "Terminó el 30 oct",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-phantom-liberty-nintendo-switch-2-2049606",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-phantom-liberty-nintendo-switch-2-2049606"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition PS5",
+      "precio": 30.99,
+      "precio_anterior": 55.99,
+      "descuento": 45,
+      "tienda": "PcComponentes",
+      "temperatura": 661,
+      "imagen": "https://static.chollometro.com/threads/raw/G4UyZ/2075816_1/re/202x202/qt/70/2075816_1.jpg",
+      "estado": "Terminó hace 3 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-ps5-2075816",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-ps5-2075816"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition PlayStation 5",
+      "precio": 30.99,
+      "precio_anterior": null,
+      "descuento": 45,
+      "tienda": "Amazon",
+      "temperatura": 665,
+      "imagen": "https://static.chollometro.com/threads/raw/i4vGO/2071576_1/re/202x202/qt/70/2071576_1.jpg",
+      "estado": "Terminó hace 2 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2071576",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2071576"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition",
+      "precio": 31.99,
+      "precio_anterior": 79.99,
+      "descuento": 60,
+      "tienda": "Blizzard Entertainment (Battle.net)",
+      "temperatura": 123,
+      "imagen": "https://static.chollometro.com/threads/raw/aEaeD/2065090_1/re/202x202/qt/70/2065090_1.jpg",
+      "estado": "Terminó hace 4 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2065090",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2065090"
+     },
+     {
+      "titulo": "Playstation PS5 Cyberpunk 2077 Ultimate Edition",
+      "precio": 33.99,
+      "precio_anterior": 61.99,
+      "descuento": 45,
+      "tienda": "tradeinn",
+      "temperatura": 693,
+      "imagen": "https://static.chollometro.com/threads/raw/GhhTJ/1988259_1/re/202x202/qt/70/1988259_1.jpg",
+      "estado": "Terminó el 27 sep",
+      "activa": false,
+      "href": "/ofertas/playstation-ps5-cyberpunk-2077-ultimate-edition-1988259",
+      "url": "https://www.chollometro.com/ofertas/playstation-ps5-cyberpunk-2077-ultimate-edition-1988259"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition PS5",
+      "precio": 35.45,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Amazon",
+      "temperatura": 296,
+      "imagen": "https://static.chollometro.com/threads/raw/otei7/1892761_1/re/202x202/qt/70/1892761_1.jpg",
+      "estado": "Terminó el 19 may",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-ps5-1892761",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-ps5-1892761"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition switch 2",
+      "precio": 36.28,
+      "precio_anterior": 43.9,
+      "descuento": 17,
+      "tienda": "MediaMarkt",
+      "temperatura": 1596,
+      "imagen": "https://static.chollometro.com/threads/raw/e2jKd/2077327_1/re/202x202/qt/70/2077327_1.jpg",
+      "estado": "Terminó hace 48 min",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2077327",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2077327"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition",
+      "precio": 37.97,
+      "precio_anterior": 71.99,
+      "descuento": 47,
+      "tienda": "Amazon",
+      "temperatura": 230,
+      "imagen": "https://static.chollometro.com/threads/raw/w8FXD/2054002_1/re/202x202/qt/70/2054002_1.jpg",
+      "estado": "Terminó hace 3 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2054002",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2054002"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition PS5",
+      "precio": 39.9,
+      "precio_anterior": 51.99,
+      "descuento": 23,
+      "tienda": "Amazon",
+      "temperatura": 376,
+      "imagen": "https://static.chollometro.com/threads/raw/vVpSV/1961491_1/re/202x202/qt/70/1961491_1.jpg",
+      "estado": "Terminó el 30 ago",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-ps5-1961491",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-ps5-1961491"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition (Switch 2, AMAZON)",
+      "precio": 43.99,
+      "precio_anterior": 79.99,
+      "descuento": 45,
+      "tienda": "Amazon",
+      "temperatura": 539,
+      "imagen": "https://static.chollometro.com/threads/raw/sJIWD/2082965_1/re/202x202/qt/70/2082965_1.jpg",
+      "estado": "Terminó hace 2 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2082965",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2082965"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition - Nintendo Switch 2",
+      "precio": 43.99,
+      "precio_anterior": 61.99,
+      "descuento": 29,
+      "tienda": "PcComponentes",
+      "temperatura": 1821,
+      "imagen": "https://static.chollometro.com/threads/raw/dJl4h/2075866_1/re/202x202/qt/70/2075866_1.jpg",
+      "estado": "Terminó hace 3 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-nintendo-switch-2-2075866",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-nintendo-switch-2-2075866"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition Switch 2",
+      "precio": 44.9,
+      "precio_anterior": 71.99,
+      "descuento": 38,
+      "tienda": "Amazon",
+      "temperatura": 850,
+      "imagen": "https://static.chollometro.com/threads/raw/RhwAB/1961380_1/re/202x202/qt/70/1961380_1.jpg",
+      "estado": "Terminó el 6 ago",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-1961380",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-1961380"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition Nintendo Switch 2",
+      "precio": 44.9,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "El Corte Inglés",
+      "temperatura": 964,
+      "imagen": "https://static.chollometro.com/threads/raw/boCOI/1961309_1/re/202x202/qt/70/1961309_1.jpg",
+      "estado": "Terminó el 6 ago",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1961309",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-nintendo-switch-2-1961309"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition (Switch 2)",
+      "precio": 44.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Amazon",
+      "temperatura": 439,
+      "imagen": "https://static.chollometro.com/threads/raw/91DNz/2039550_1/re/202x202/qt/70/2039550_1.jpg",
+      "estado": "Terminó el 3 nov",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2039550",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2039550"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition - Switch 2",
+      "precio": 44.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Xtralife",
+      "temperatura": 392,
+      "imagen": "https://static.chollometro.com/threads/raw/siyOx/2038590_1/re/202x202/qt/70/2038590_1.jpg",
+      "estado": "Terminó hace 3 sem",
+      "activa": false,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2038590",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2038590"
+     },
+     {
+      "titulo": "BANDAI NAMCO Entertainment Cyberpunk 2077: Ultimate Edition (Switch 2)",
+      "precio": 49.95,
+      "precio_anterior": 64.94,
+      "descuento": 23,
+      "tienda": "Amazon",
+      "temperatura": 361,
+      "imagen": "https://static.chollometro.com/threads/raw/P1rv3/2038583_1/re/202x202/qt/70/2038583_1.jpg",
+      "estado": "Terminó hace 3 sem",
+      "activa": false,
+      "href": "/ofertas/bandai-namco-entertainment-cyberpunk-2077-ultimate-edition-switch-2-2038583",
+      "url": "https://www.chollometro.com/ofertas/bandai-namco-entertainment-cyberpunk-2077-ultimate-edition-switch-2-2038583"
+     }
+    ],
+    "activas": [
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition",
+      "precio": 28.02,
+      "precio_anterior": 61.99,
+      "descuento": 55,
+      "tienda": "Amazon",
+      "temperatura": 277,
+      "imagen": "https://static.chollometro.com/threads/raw/txXky/2117180_1/re/202x202/qt/70/2117180_1.jpg",
+      "estado": "Publicado hace 7 h",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2117180",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2117180"
+     },
+     {
+      "titulo": "Halo: la colección Jefe Maestro, Cyberpunk 2077, Injustice, Pack MK 11 Ultimate + Injustice 2, F.E.A.R. 2, Dead Rising Deluxe",
+      "precio": 6.5,
+      "precio_anterior": 39.9,
+      "descuento": 84,
+      "tienda": "Xbox",
+      "temperatura": 482,
+      "imagen": "https://static.chollometro.com/threads/raw/fHq4b/2109943_1/re/202x202/qt/70/2109943_1.jpg",
+      "estado": "Publicado hace 5d",
+      "activa": true,
+      "href": "/ofertas/halo-la-coleccion-jefe-maestro-2109943",
+      "url": "https://www.chollometro.com/ofertas/halo-la-coleccion-jefe-maestro-2109943"
+     },
+     {
+      "titulo": "Cyberpunk 2077: Ultimate Edition Switch 2",
+      "precio": 44.95,
+      "precio_anterior": 64.95,
+      "descuento": 31,
+      "tienda": "Xtralife",
+      "temperatura": 251,
+      "imagen": "https://static.chollometro.com/threads/raw/fSP8j/2108331_1/re/202x202/qt/70/2108331_1.jpg",
+      "estado": "Publicado hace 6d",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2108331",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2108331"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition incluye Phantom Liberty + DLCs (XBOX/PC)",
+      "precio": 20.16,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Gamivo",
+      "temperatura": 900,
+      "imagen": "https://static.chollometro.com/threads/raw/2bfp3/2103952_1/re/202x202/qt/70/2103952_1.jpg",
+      "estado": "Publicado hace 1 sem",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-incluye-phantom-liberty-dlcs-xboxpc-2103952",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-incluye-phantom-liberty-dlcs-xboxpc-2103952"
+     },
+     {
+      "titulo": "Cyberpunk 2077 Ultimate Edition ps5",
+      "precio": 33.99,
+      "precio_anterior": 52.9,
+      "descuento": 36,
+      "tienda": "Amazon",
+      "temperatura": 1015,
+      "imagen": "https://static.chollometro.com/threads/raw/y4NN4/2077562_1/re/202x202/qt/70/2077562_1.jpg",
+      "estado": "Publicado hace 4 sem",
+      "activa": true,
+      "href": "/ofertas/cyberpunk-2077-ultimate-edition-2077562",
+      "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-2077562"
+     },
+     {
+      "titulo": "Cyberpunk 2077 ultimate Edition ps5",
+      "precio": 29.95,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Xtralife",
+      "temperatura": 292,
+      "imagen": "https://static.chollometro.com/threads/raw/Azjw3/2070857_1/re/202x202/qt/70/2070857_1.jpg",
+      "estado": "Publicado hace 4 sem",
+      "activa": true,
+      "href": "/ofertas/httpswwwxtralifecomproductocyberpunk-2077-ultimate-edition-ps5-edicion-coleccionista82499-2070857",
+      "url": "https://www.chollometro.com/ofertas/httpswwwxtralifecomproductocyberpunk-2077-ultimate-edition-ps5-edicion-coleccionista82499-2070857"
+     }
+    ],
+    "mas_barata": null,
+    "minimo_activo": 6.5,
+    "minimo_historico": 6.5,
+    "resumen": "hay ofertas activas a 6.50 €, 20.16 €, 28.02 €, 29.95 €"
+   },
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (53.90 € frente a un habitual de 45.99 €): no hay oferta real",
+     "fue más barato en 26 de los últimos 90 días: el precio actual no es nada especial",
+     "está un 100% por encima de su mínimo de 2 años (26.90 €, 11 de noviembre de 2026)"
+    ],
+    "notas": [],
+    "habitual_90d": 45.99,
+    "minimo_2a": 26.9,
+    "fecha_minimo": "11 de noviembre de 2026",
+    "maximo_2a": 71.99,
+    "pct_bajo_habitual": 21,
+    "dias_mas_barato": 26,
+    "mejor_nueva": {
+     "tienda": "mediamarkt",
+     "condicion": "new",
+     "precio": 36.28,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.j20o_JP1OcqmlU7rUjqd6Oi-YF0K9nAAYu2LueabOoU3tC0Wxm482ypJX--MVja1T62DTTBdavnJh8HRb7Dl5fCZEzhOU3SJ89s0nHia4t5jvagpO3L1YGfn1jDekbahPwF_jFF4n-kBGOq5cVcI-QDJwMKfWICNNCupmqtpbtIyt2YjZ35DHYeLGNXulzTcw6tgT1WKQSQSdXR-pbzt1z1_5zpBE0yEbF5cOcc1Wy-aaivC63YwgtQGnh44R6BU2ZN1eIG1gyrXpuKhKEH_yVwDG9QlaacqnN7yKbMk2ui-"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 36.28,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.j20o_JP1OcqmlU7rUjqd6Oi-YF0K9nAAYu2LueabOoU3tC0Wxm482ypJX--MVja1T62DTTBdavnJh8HRb7Dl5fCZEzhOU3SJ89s0nHia4t5jvagpO3L1YGfn1jDekbahPwF_jFF4n-kBGOq5cVcI-QDJwMKfWICNNCupmqtpbtIyt2YjZ35DHYeLGNXulzTcw6tgT1WKQSQSdXR-pbzt1z1_5zpBE0yEbF5cOcc1Wy-aaivC63YwgtQGnh44R6BU2ZN1eIG1gyrXpuKhKEH_yVwDG9QlaacqnN7yKbMk2ui-"
+     },
+     {
+      "tienda": "wakkap",
+      "condicion": "new",
+      "precio": 39.9,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.pDjXnRMjQy0XE_TIKAVOlTE_EXQp50MbDt6wwx1lSgb5GLaEC0xMtrIkyINGabMB861pBxTTsB2yO1WEzL3x2YPizxNVCKgubaIiOXtHEqjuC6t62fzGE72eHb9lDZy6HTM4-XFzp6FDBTimZxjMAMrZwY0CxekRYWZEE36tKBawswY4uiOyccSjvbnwhS63BqvxkDli1leb7CIdOGGp5ceoPEIjy0K_l7h5b6cZjP2DKd-dXQfE8do3lZnBbCqDNsqafa4S1tynyBvgCotx4ra1JszUeOitRbt9MY8Z9K0pDXD4aIGf028z9vfi8A"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 44.9,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.hVvKSMV7mQGCFsaLEkxN6_0rPQpLV_va81BBwhgYSaXRPmGCJvpaF7UERT5z109s6nfEgPt1fHCX0mOn37k4nqQERiHSUacmoELkAg_pPSkQY7neOHasgWtAFZN_qbvWB5QobMz8nIqlYclG274_TRs-T2L1ifSkl8Po3bxYeUdPdBqxNNy7mXadhdo17hYE8enUa0HKdfw7AdmuwFd0cphMadvdVCprEXWqHzr3MRFdTlbNC-1vEB7GbA"
+     },
+     {
+      "tienda": "wakkap",
+      "condicion": "new",
+      "precio": 49.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.efLYWQQCiVspoPIddMWm2RxJnKlIkVBI9Guopv0f8z5J8X-nbIZrAnuILz_HApszvVmE-rI88g3kyUWjfUkC9XKhBurHHST28-KXo1lGV1mDwnm3QpJmSBe8pDuiKSsk58i7bophIZdnblpcd0RHpsmjse874ihITRmMa43MLOOD6yxyKrvW8o86FNpMrWOVgT__f4L1g0n4f86IT-18Eq4Vxvw7bLaAEnW41OEkjm0uhTn7w8JAPFJgdS9cnsg8Lzsx-AxK-voQhGKKE0BWDRHFUCG_tTlV4DMgtW4HPPY9Rc0wAcZ3w7aCvA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 50.9,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.viYuf89plxeZ7Kl8m8udhhbw4WxqijW3nfJ0S0lt2eyGh5yP-2wlP6j1IMY8ZvF7Sba5rlavt_3GPlUHvv0AfEF1bkT4umBt1zqQE-URVpRKDH8lA_NR1PYvxhVbywlf6afk2tO9LlZ6goCUqKGpozu6-LjfqCBpnyo9x_ImKsR81DBVAiTRQTDZMRqhq70M9w9V5XA4S1RTWq_WkZqRLGIhPLjmGq8ihRwVMB0NqyJ3n_d1bOaRIMWqYg"
+     },
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 51.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.CeTsASWk4VNblWVb9Sq7pXS8NEqw9n6qDIlUdA3o_9yKBu-Nj_N5I_8LumxqazGaNnYofHsP79k9ht0G2jkaGiKjAEhnJ0y0RkHl1wbMg8UtoJwW8B5bWzCBGaPoWwgAcRMt1DeGoKh0UEywoU_0jZ1uWT_iyAL1bFfMI8UewgLJjvQ2cJ_dVf1CjWSlUhchVgErV5S98kYQvy_2l0but82DNNi3fOcBZoNhi1u2GmDBm04sqecRxxUZGJWP11Ju4v9A0oNTbQqw_ZA-dC-MWOxFGcRLgObKEE085Jfp8dWHgzL1ZspecT4"
+     },
+     {
+      "tienda": "fnac",
+      "condicion": "new",
+      "precio": 53.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.er0-ABAR772uvKnrRMCjjgJ8GgvmbGX86jQmhVfKNxl0lEu1KhFREZDN5G2GiYi7OODIjaQ-_JvzbD8S3XNnIo5fPQ6S5Pdyl91HQE6azjs2etJTrF1IIn2ym4KYNkCcNEM_oAmXsIkVOzD2hdwWMaKDOPo5FDx3JWr1w0S2ersjl8BHJUfDj7-FL5x0Gu_HCC1gKjLjtseEfdiL4-caMMe4HjszfiPs0zg0chA7pGb82POGcNY70srGAZOnMHEejD1vhfhu9pOsZUj625xR8DEL7Jp7Jv5QA4MhvijN-uc_f8-Ok_dG706_hnkrRFiPRLU"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 53.95,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.7fd_s-SPgE8snOoGyfrfPQ0bzzyYeybSK-joSIrSx-7LSqeBUOSEMsg83oGUrQ_8kMXk35BAli8LrybT3P97jlm0Te6oLKGL5TN3MXCWQPZMF5B0l7S-5vM8vq22jHKfwEZxwhYpRiXcturCLrOXQZQdT8jCSZObJC1UNctNrabuwXydm4HyKqfdzKJgYFhjTT_xAbxy2aKrxHaliGNi6jn1Qxg_xbbKsZ_61hrgRKlBhMwag-ApLBuNqQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 54.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.yen_kGkcfsbKgDFPdPdsVBR2qKSZisma8cADm-4uCzKg5VJ9cfyjhJEhGnKfCtDi73DKdYv1wGSUxiX3EmqvWDsbqlYRuMjJpQtTnQWKvwALv5w-RjfBg195KiPvU27Sb067N8GuPE-7GcWlwYuGJh2J-ROgg2QFK3YiFaIaiGx3TBLKEzLaSJxNUZm5zrVG3E3g722K0U0ttPFniW1rKUPjKaXg26HVvo037oq8RY2xNU-6sAglFuJByw"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 54.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.q95uA52rzA5ICfY5i1kFD5twf4OedIyRIhgUDIkZJ5NalNUOt-w3bkt_ueIRTOmQkuEiZjdYGydxoiI0M6SrRVXkDzjAo2c8Z84FDPrMdCh3YbtXSvPplUuG_JA-ZUAD8jddq4Z1SD_kWcOW5DiQUmLeB5USuwR-nXK01QVpuYFngeQVOuUwjAuetuyTmiEW6bdct0txhqx13iO8k8q5k9nY7be0_q27VfrmCjDwuVJx6avL1f_w_sHVBQ"
+     },
+     {
+      "tienda": "wakkap",
+      "condicion": "new",
+      "precio": 54.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.V5D-4nVvCRY_GcjwGSP2B6cP-f7BQiqiNn48Dys4IZKw600U79z3Xd96h9uXvlgO1XHhMYczPQfBPWpdEwLPSMhMqFLONzbYVd_JXdiO6WhGVCvwx7J8XnpGqRoX04ATOxTvUqs765WuPF-GBWECM-PBkA19PwyxOOFO94Am3x-aTR_uVujbUPaATyBdhhHZxSGcj9Ztv4SXlWqy4R_3wSshpZWBXhZWSemuvkxuptjsGZ4Dl5RC21WCV2TnEzT_9FFF2MaNd9FDjh0YcElDZP-evZpyN6VLiphaIkpdxYryPOP-r2z1wx7PWfde0Q"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 57.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.F-4ie2GujK5QowgE6dAScMoKP-VyBrxn98qJ6B2hYm1S_ssJAn87qg2Ps9alvWE-KUdHx-O52qtAKGNsZx6Wosgi3lqfqwa9kmlk__O1Bs4Blchej1jS2_UMIv2wc1mcjdKlLQnT0s1BxzWUv0S4tDhXPujkGaCckGpWKX-hcve_wPSMHL4BaG1T4A4sSUI2-o65r6wWJMEucQc8m8ac_UxKdX13-bt2OPOQrpfJpQ7Aq-fxF3_3KMI1zw"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 58.3,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.80rTWAGL6ME3dxCD4h8UTxOU5Hz-lp88KIHhzqJHKgr1cJsTgjfkN93Q358q-llXUN2U14BAZx00t81vmB2baJ95F8vFAqpO_wXSOHCSXhUfACrTXxmoglDcUj9K_ZFX1YUEjRlBbbcY0FZBD9T4PR3Ov_g-32OY9m3583mnKzoRryTqLim1VAu4qWhm_SyqXtLa_uRC8WTNWAqYaL3fx_kF5Uqx3w23BdzlM1RHAuxi5SlyOdmEx0x4TA"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 59.49,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Cy2pVZlixB9ovmLDVTIWJY0KdUOUzzwSWiy2qXkouyMJ_4KQSNKBPx066HiJMCMJAmHo200Kq0HRCEoR5LKXLDMtJIJR-HEKp-gAYtoAjkTayJtcCY913BBdcE87zwGlVAZx7bfq4k-pduP-bWpPBhKUt6g7cTTTvIYXNrqmuaiHq4N3iaa2ynNyc7djOcUFL94BcYWccQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 59.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.uSncNEk-bEnuvbozoEsT3tjIZdvmmf5FSIHuII-m4Eeph5jurJzDV8PF6jqjQqNwp92tm8lSNieR0-eyENf8GtgfdncXY_aHn7zyUJ4CzIIskbZ7H12QRIiyQejS-2wvnSWSFhMWM6FsIatjjmVAb9V1gL48fowwGWI4d9FZd5V4rjRfMiCQk38r32NX3VlC4PHJudIW9QwxQ6rtvzlgscN2IKzVaWRu1slJyJPeMCnBurvZgsWEhxVAQg"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 59.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.kRAohzNsxVrB1K-Lafbkiw43yTuv57c5yBqp7PYpH74yXf1dgvxzSbd2hHMO4x8D7yQ_Il7hM7QlZ9XUtynQZpwtYTnn4glp_P-WO6rykN47ZpTOxt7ltBw6lUt-_MTrfRqYjp5mYnnsO4dKU9X2dLmjpQu92-N1XoRnxWM4HWqQQdGTa3XNCrdpLMh4ozFl0ichRK10pNXySupJN9bdKFrlBX_ZZ0BnFh6WfWQE0PNbxqCIE9SwUidJBg"
+     },
+     {
+      "tienda": "todoconsolas",
+      "condicion": "new",
+      "precio": 61.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.ZbgaVQOYQyFHLoa34kCCQgDzEXS6Q-wqpcXBu_gYaljEOX0mikhUhwjBV7SkZ1xIYTHn_f2VQBNSeoUhNJ_Qiz0Q4jsP8RqKF62-8ZOD3IThrNvuFpLf4H_t5jGHRRjUmuT0Fc_YYXY-wU9hnRqi6lEIwgMUPseMNH7zBQO5OU1OOajRB7_UjHHKoHMtdu8OlKYdZBUDIsdA6af0_4p5ls0g9-ZlMbn5DNhW1gf9XT9ZdMtqmpzS9sMVXP2CpvoCVEPB5bNs5mz8FxNRORSsLaGqQh4Y38FJiCIuih3qTdgkLEULJywX1tKzJbRF3LbxkMfvyQh6OCY"
+     },
+     {
+      "tienda": "pccomponentes",
+      "condicion": "new",
+      "precio": 65.5,
+      "envio_gratis": true,
+      "stock": "unknown",
+      "marketplace": true,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.2XBWPkurZW_p83-FWO9fi_935HkwSwr11KxeaDEFd9Ey--ST93ZNN6-oxhEP-h__3buXYFb3qwLmF3CfzHQvve7vbwz5YoEUglf6gIrhNAwPYqGzocTTPMqSVdWWyy8lXRHW6zHgN-SLrU_MYu4ajOLhK6sQMmHy73CsPkqa_sTphF-gpi_l2-xv8zj5myvNnOkQKBXvVE49Ak37MLsnoUqBuiO9SdVerAE1f0b2PGBUqBlAslBjQARIQV3TVOCfns0dCzgNpLWU_tK9C2T1"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 65.66,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.U79aZ2q1dPC_Fm63XLQaS5e8KrMvWwyTdbsX0SosuOeMPWl_-t5KYf3KB2K2ah4IgulTZQ4HlXBbyxDCmw8Y2cDunyt5rFGWpIDErk7FQJX9dN4f5kR4RF_RWbuve6Kr6hbs4yaCZN1FwsPKRdfQ5uwnXHJ_nMhjzeW_8EH_rlhyaChZsa1G2Oep131T-N64jZ3FPADFkd-hQ3-CPLXgS4BT55_Sk2WNd7MRjmeKqnlhCQti5SiAuJH-6g"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 67.5,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.afo2SxQyhnD_yN266AViC369CNAqzDYf7AMxT13maq2_dSDvb55chQy6Lz8UE-VKClHkX3dAuTW6uDd5ab6H_GOYjwH4d8JC3kbXazeH_NzU6gcTFGfkZy6jFBFFlKNLp25LkzHtp1MAVIwzdKWWgRisKfktglToKmYBL-W-lqle_L171eGdLV38mrdMOyN9AbRr3QP4cOaPFWhYq_JfN_02mPmt4INvudTAcwuARylwC0fFjarvXpjkgQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 67.5,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.HbQwO16kWWKrT0WtHtDieoEPH-42hrYLc0nqDDYGzm4F_JOE5zM5spCDlIjlVCPVME0mZiZ3PBzLHjT3TYj584aOqA8ng0KeFKz6tXKtA66vkEPGTPJIQ1WUO-9Z83q7dxqDn7RlErbfpQlts7dpTNr28N_7SBWAyMN0H8Mg6lAq4Q_MJmTTstTDgw7ZyBI08866GSrvXnoizYwE3E0o073YvpxYJQiOnwXpQ7Tg7ZYniF8JuMp4Ej50eQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 68.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.91QqJSg0oHXlJkMjDaiyUMJw_fjuE0wV66rdpfX-P4IVD-pFxF07-U79WQvV8bB_kjWRe0auxj1IGGopZi6LTdiGl06chjbY0-HQLkTmizrQdh0min8lmIB30oEWyxuTV8hvg2R5aFf8hVp8a7-CiUuyJaVc2p3YwPJxGFfOUPEonPfI0eRrKKZ-WYNq3hhEf4bLOt_3S2VnE6k3UiteUPaD16oK2mMiSE9sAzI3f82a2RxTE21ZQSzWoQ"
+     },
+     {
+      "tienda": "game",
+      "condicion": "new",
+      "precio": 69.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.AhzNvGNdnrkH_MB327klvVdD54Z4gyguP8bizL4vWf-3mimQdlRCXsEOU05AJljQD5LR1FHAqZ-Az-YrakCgs8Y2xnUml-RXNtxlwYEp7TQfWmLOxmOgnewBp3Q3yqYI6SV8kNlU9A-clJTC3Lz7y8Q2_a6bUWmTgtrgAbI8I4lPrY0BEkj9KkXDJ5ZRfyrEcSrXVk15ALXLadOWFJtR1cpkWGEF-mOFS_NjlDT00KKt"
+     },
+     {
+      "tienda": "fnac",
+      "condicion": "new",
+      "precio": 71.89,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.c-2iLUYroEBp4Ym5qi4RM1TTPzsFzlWcTR-E-aQCm8B_fOflUkG0DmM0_Sh-bCp6IEiu7yz0CIp4xs7OeK6bSs1aL1RcLe1WMWg32AV6wiSPTvRo5uc-bE5QZP_0tl73Gtljxr4HJgZdX1oPDiEMbGZ_usS2JXmZyCRTTPbTFvOBYNo8RGQ5QLKJpzDtQA1ZKboLMG84gvGK2sCBottv8Qoz1nCEa75UPqLP1hLIGk5K68GdPsn7PUEE0Avnd2C_zxikbwi_elusGvcZJChaPEg5B7l4Eb-KFuXeI8jzD5Wro5xphicP6334vol7IZXgzJA"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 71.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.hgQ6IiT8n6bPy7H1jJ4NqW_SgJHymwd4dU219ch2ncJ7hkdqEcmepyGvEkJcGULGFXphgsmgAFnoEiMhrq4yyH0W-CnR7RDGGv0eJD1gwdR3vQa1N6Uc2wxNO9MhtHHCHw5ndX0dD8raP8ykK3oJfVhrsCliNavQ0U-y99aVNRnyJjjqDdR8VLPaSyh1t7Bug7cMKXE4w5DaM0uwd5Srv_hlgxtQrSOynOSWKisKPTpd9uGh1xsVAqxATOwfNbpmWp3DtbD_8aHZVkTrFZB9CDKVpxaHRhTa0qt6U45LqChiLQiVQw"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 75.11,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.qHz5yP51IM9evbWQo0BE1RfS2KZQXKFiKcTpEPzNem_t7fer7v0NLHeZrxObBDsr2QW_2bC34lUGPvULO5ToLfpdvuhAfP0m9WWtNZ4bs2QXulBi9yXu1IFPsUEhsqphnUAjKYePn2YEpSE8mp0OgE8nIUDsSnGkEDN7D8eWSpj52-TQKqeiGgLGWNfYlIYVFRG49mouwl8tgcryE2hmV9_x9OK3eMmWlTjIth7vamnCfUHweT2JgNMvI2tJXW6au6G4Cctuag7Fgio9-bnEU5AL4jbEe7ZZqFxyOu8BmZQSZgrnJqaWkinZ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 75.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.byITYra4Bu3rzl9yblaPdMUqSD_H4rnJqO2eScDAOhrTk02Vw-UW_qj0vekTZ-BdTg88X4qF4HiCkrjgLDLeNyKFkEOg9QOej4G_RsrNmm-H6L-9Bf3U4pciVwRMFXJZ1sOia7DrHoVnSSD29MGS8t6GcH1-eqFlWxBjGxS-Rs2U59T8VrhKQaN63HQ26Au66Bd0NFIZ1mQzWxVoghuP7YcFdlgHhc1n6UgqoZytTkfzlJEDNXoRex7Kgg"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 77.59,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.yTvFVk375WJgV4WJhxNGsAOc7Hg8mtyY3bDOhFBXKEqdpdD2WUomS3RzA4avuJe_wJtizcwm9PlB0HZXvqnwhj3xUVdA5mAdQWKixU5HLVRga1KZ2Mag9kQPyEeGML6iAGd2V05Ms0k3sJFH4Ure6Kt_Edj5Vy_w4unmlp8h2eAXj9f-nWNpAHuwrj7ZAUzLFPg62DV5JPHW7kHzTsfsel2ozR5DLb_O-tf-yos5CU8bLCdFgRiUXbX4_SPKzO3DkQwpD_cX7LsgTvrwvA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 80.85,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.hUrs8QXsN-JzP0RK6tWXlW4LrKUkk_VqlfItp9Ej14AyM2O9lxVe1w7H-LxRoLf--uSNbZ5hBGDPnrRP-wGLEGQ0uXQazdBradXD8a5wInVlvmGDD0EIOTDj1CCGqH-6gVVI9_nJ0u_OB4Gm8L3QnZewgmiyNVvpkg-WdCITZBLqbrGN17xq0K25hVsNtHhFsbS7KT0M2Mb_yqUAdWZf03yaIp_wXPsIsKbYqBNFuFtl8v1OkzuuqaB3-w"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 81.59,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.j8HvsSiKXM3fuWdZhns9wQs41xwpGxEkteIrLuNL1w0OsOxTZ4WfUvRUNeUxqf37iXmtZ3OdP0GqBvL0OE6gYmvYzQr2ZRuj9K8nT0X5Gg9emoxG2JcdlXFjecgGkkzN19ezk6MK-H2WJihhR4nzp7-N629PKDKcuysjuFKyndM_ZfZqsNgUPzmgzEVVpjkkd4C6x7t-mqwkwVsU608njIVJU4gWmo3oyGpz0Wz5O0GqWTjUKczGD6TI9OFNnyqTZxbK50zUvJfLDycnNPwir9WgUCPPPjGw5JgSncY416GOFcA"
+     },
+     {
+      "tienda": "electropolis",
+      "condicion": "new",
+      "precio": 87.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.zzKwC38IArv3WFL02tUeDZSxiQd_EVqv_QXgizx6emqkLgzVLLnXZING1zZNLjAui4DMvfKJA986nnMV3gW_GES2FYzvIjSLO-7Q-NpiO0UXkf8sImdXAcnDMKFWuWa65JL5VCN0_CZev4D738WBj1I_RIzh9Vw_xjVf0SgGzjrAbvglr5HaMaADTWoQ3uuw2ar45bvrRoTBuuv-tAfNEIoEpZRZiJpen4l2cyVN7yEi_g6kBKntIE2VJRFo6KrrQVL-rV3nzFLTVJjMxX8CVhmVRDXez4UE9UJwXYeFKSmxYsOeZ9L1Qmm47lYTCzWy7UVPNlKcuSDVWLLPvuR2kIEtKDllXQYeKxPbHBQBv7E_iGYlGtxjenHrXVTqE_q30pk2DSSYsjAZz9kNqKE3b7-7"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 90.18,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.GTAIlI08LCtZ0ftXUhSP0il308TWhMPtxLX9wRniLk-h4MfFuU-GRpXI6f6f9SYzL07kb5RcIXGj48_bVfaCDPntaGlImvJHCz2h6zWGzF-p7XOJ__ruu5nqz00kI7__gQvGPhxQr5KYNvKFWsNEgHJ0BjFY8eMBmhoEwWIy3n7gLYjpA4FgBUD90EaRDd7JDL3kwsGqs6XcmX1eA7auuugN1bfCMR2gY8IYf_7wr4tfcTzqZlLprts9nzNIUw24"
+     }
+    ]
+   },
+   "texto": "❌ ya hay ofertas activas de este producto a 28.02 €, 6.50 €, 44.95 € y la nuestra no es claramente más barata\n❌ está a precio habitual (53.90 € frente a un habitual de 45.99 €): no hay oferta real\n❌ fue más barato en 26 de los últimos 90 días: el precio actual no es nada especial\n❌ está un 100% por encima de su mínimo de 2 años (26.90 €, 11 de noviembre de 2026)",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/cyberpunk-2077-ultimate-edition-ad2f77b5"
+  }
+ },
+ "dcf5a669d0b1eef3": {
+  "fecha": "2026-12-15T13:38:45",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "ya hay ofertas activas de este producto a 38.76 €, 28.99 €, 53.90 € y la nuestra no es claramente más barata",
+    "hace 0 días costó 53.64 € (15 de diciembre de 2026)"
+   ],
+   "notas": [
+    "precioreal lo marca como ya publicado"
+   ],
+   "chollometro": {
+    "existe": true,
+    "duplicado": false,
+    "duplicado_dato": null,
+    "ofertas": [
+     {
+      "titulo": "Peluche de elefante Simba de Nintendo Super Mario,35cm, +0 Personaje de Nintendo licencia oficial:Super Mario Bros. Wonder;tejido extrasuave",
+      "precio": 28.99,
+      "precio_anterior": 34.99,
+      "descuento": 17,
+      "tienda": "Amazon",
+      "temperatura": 157,
+      "imagen": "https://static.chollometro.com/threads/raw/zJTOa/2092001_1/re/202x202/qt/70/2092001_1.jpg",
+      "estado": "Publicado hace 3 sem",
+      "activa": true,
+      "href": "/ofertas/peluche-de-elefante-simba-de-nintendo-super-mario35cm-0-personaje-de-nintendo-licencia-oficialsuper-mario-bros-wondertejido-extrasuave-2092001",
+      "url": "https://www.chollometro.com/ofertas/peluche-de-elefante-simba-de-nintendo-super-mario35cm-0-personaje-de-nintendo-licencia-oficialsuper-mario-bros-wondertejido-extrasuave-2092001"
+     },
+     {
+      "titulo": "Super Mario Bros. Wonder",
+      "precio": 38.76,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Amazon",
+      "temperatura": 411,
+      "imagen": "https://static.chollometro.com/threads/raw/aMbtq/2117448_1/re/202x202/qt/70/2117448_1.jpg",
+      "estado": "Publicado hace 4 h",
+      "activa": true,
+      "href": "/ofertas/super-mario-bros-wonder-2117448",
+      "url": "https://www.chollometro.com/ofertas/super-mario-bros-wonder-2117448"
+     },
+     {
+      "titulo": "Super Mario Bros. Wonder Nintendo Switch 2 Edition",
+      "precio": 53.9,
+      "precio_anterior": 61.99,
+      "descuento": 13,
+      "tienda": "MediaMarkt",
+      "temperatura": 334,
+      "imagen": "https://static.chollometro.com/threads/raw/Ser9Q/1925334_1/re/202x202/qt/70/1925334_1.jpg",
+      "estado": "Publicado el 23 jun",
+      "activa": true,
+      "href": "/ofertas/super-mario-bros-wonder-nintendo-switch-2-edition-1925334",
+      "url": "https://www.chollometro.com/ofertas/super-mario-bros-wonder-nintendo-switch-2-edition-1925334"
+     },
+     {
+      "titulo": "Figura coleccionable Nintendo Talking Flower Super Mario Bros. Wonder multicolor con sonido",
+      "precio": 25.99,
+      "precio_anterior": 29.99,
+      "descuento": 13,
+      "tienda": "PcComponentes",
+      "temperatura": 93,
+      "imagen": "https://static.chollometro.com/threads/raw/U4uv5/2085169_1/re/202x202/qt/70/2085169_1.jpg",
+      "estado": "Terminó hace 2 sem",
+      "activa": false,
+      "href": "/ofertas/figura-coleccionable-nintendo-talking-flower-super-mario-bros-wonder-multicolor-con-sonido-2085169",
+      "url": "https://www.chollometro.com/ofertas/figura-coleccionable-nintendo-talking-flower-super-mario-bros-wonder-multicolor-con-sonido-2085169"
+     },
+     {
+      "titulo": "Super Mario Bros. Wonder",
+      "precio": 38.99,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Amazon",
+      "temperatura": 193,
+      "imagen": "https://static.chollometro.com/threads/raw/cPn5j/2065768_1/re/202x202/qt/70/2065768_1.jpg",
+      "estado": "Terminó el 12 nov",
+      "activa": false,
+      "href": "/ofertas/super-mario-bros-wonder-2065768",
+      "url": "https://www.chollometro.com/ofertas/super-mario-bros-wonder-2065768"
+     },
+     {
+      "titulo": "Super Mario Bros. Wonder Nintendo Switch 2 Edition",
+      "precio": 53.49,
+      "precio_anterior": null,
+      "descuento": 40,
+      "tienda": "Amazon",
+      "temperatura": 469,
+      "imagen": "https://static.chollometro.com/threads/raw/V6bLa/2076596_1/re/202x202/qt/70/2076596_1.jpg",
+      "estado": "Terminó hace 2 sem",
+      "activa": false,
+      "href": "/ofertas/super-mario-bros-wonder-nintendo-switch-2-edition-2076596",
+      "url": "https://www.chollometro.com/ofertas/super-mario-bros-wonder-nintendo-switch-2-edition-2076596"
+     }
+    ],
+    "activas": [
+     {
+      "titulo": "Super Mario Bros. Wonder",
+      "precio": 38.76,
+      "precio_anterior": null,
+      "descuento": null,
+      "tienda": "Amazon",
+      "temperatura": 411,
+      "imagen": "https://static.chollometro.com/threads/raw/aMbtq/2117448_1/re/202x202/qt/70/2117448_1.jpg",
+      "estado": "Publicado hace 4 h",
+      "activa": true,
+      "href": "/ofertas/super-mario-bros-wonder-2117448",
+      "url": "https://www.chollometro.com/ofertas/super-mario-bros-wonder-2117448"
+     },
+     {
+      "titulo": "Peluche de elefante Simba de Nintendo Super Mario,35cm, +0 Personaje de Nintendo licencia oficial:Super Mario Bros. Wonder;tejido extrasuave",
+      "precio": 28.99,
+      "precio_anterior": 34.99,
+      "descuento": 17,
+      "tienda": "Amazon",
+      "temperatura": 157,
+      "imagen": "https://static.chollometro.com/threads/raw/zJTOa/2092001_1/re/202x202/qt/70/2092001_1.jpg",
+      "estado": "Publicado hace 3 sem",
+      "activa": true,
+      "href": "/ofertas/peluche-de-elefante-simba-de-nintendo-super-mario35cm-0-personaje-de-nintendo-licencia-oficialsuper-mario-bros-wondertejido-extrasuave-2092001",
+      "url": "https://www.chollometro.com/ofertas/peluche-de-elefante-simba-de-nintendo-super-mario35cm-0-personaje-de-nintendo-licencia-oficialsuper-mario-bros-wondertejido-extrasuave-2092001"
+     },
+     {
+      "titulo": "Super Mario Bros. Wonder Nintendo Switch 2 Edition",
+      "precio": 53.9,
+      "precio_anterior": 61.99,
+      "descuento": 13,
+      "tienda": "MediaMarkt",
+      "temperatura": 334,
+      "imagen": "https://static.chollometro.com/threads/raw/Ser9Q/1925334_1/re/202x202/qt/70/1925334_1.jpg",
+      "estado": "Publicado el 23 jun",
+      "activa": true,
+      "href": "/ofertas/super-mario-bros-wonder-nintendo-switch-2-edition-1925334",
+      "url": "https://www.chollometro.com/ofertas/super-mario-bros-wonder-nintendo-switch-2-edition-1925334"
+     }
+    ],
+    "mas_barata": null,
+    "minimo_activo": 28.99,
+    "minimo_historico": 25.99,
+    "resumen": "hay ofertas activas a 28.99 €, 38.76 €, 53.90 €"
+   },
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "hace 0 días costó 53.64 € (15 de diciembre de 2026)"
+    ],
+    "notas": [],
+    "habitual_90d": 66.9,
+    "minimo_2a": 53.64,
+    "fecha_minimo": "15 de diciembre de 2026",
+    "maximo_2a": 69.95,
+    "pct_bajo_habitual": 19,
+    "dias_mas_barato": null,
+    "mejor_nueva": {
+     "tienda": "mediamarkt",
+     "condicion": "new",
+     "precio": 53.64,
+     "envio_gratis": true,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": true,
+     "salida": "/comparador/salir/v1.l4CIciIdEuvT4Xn2jhbJll9qlipcLrKVexpLVcVG44icdH27zwTzW9cWYWyoR1xR0kyG5jNEpKTs6phI7mSexCChIkO9NSMaotzL9D2T6wzZeLpgVzsve2ZNfmwD73gTyWfgPVc9CfKD_s5mn5xswCcyJTrhzC6UAb4ndwBcocIgbK0O5dwnn7ETag56hNtK9svhmteL0TQ3PJXadhN9f7bPSLhhWXBQltQcqvv9AP9pDPtTuTlKEQl9i05bYM4FRQt8lNY_MLLTyGRvpq7YnTZ6ENgjNIkaORmHfPN9WaZIYadTJ5KknqlO2joLWlE7RDJZRQ"
+    },
+    "en_chollometro": true,
+    "ofertas": [
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 53.64,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": true,
+      "salida": "/comparador/salir/v1.l4CIciIdEuvT4Xn2jhbJll9qlipcLrKVexpLVcVG44icdH27zwTzW9cWYWyoR1xR0kyG5jNEpKTs6phI7mSexCChIkO9NSMaotzL9D2T6wzZeLpgVzsve2ZNfmwD73gTyWfgPVc9CfKD_s5mn5xswCcyJTrhzC6UAb4ndwBcocIgbK0O5dwnn7ETag56hNtK9svhmteL0TQ3PJXadhN9f7bPSLhhWXBQltQcqvv9AP9pDPtTuTlKEQl9i05bYM4FRQt8lNY_MLLTyGRvpq7YnTZ6ENgjNIkaORmHfPN9WaZIYadTJ5KknqlO2joLWlE7RDJZRQ"
+     },
+     {
+      "tienda": "fnac",
+      "condicion": "new",
+      "precio": 61.5,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.hmSp97VArxYz_c5fpXNh7uJnZPX9syzXkOLNTcw_SDJdp0dpeK3tXsDYCes4yRVcesfEJwFX5T_esSHXMm_oGP7wTnNI11E1TuTYaK9lwGQn5kTKqf_44wP2hpok1hprertQs62TiTSybxOrZJHdh2swEHPuY1A7bsV3B3KVz16KbqNP6r3wueNCLyCuBZyIHEZTMggzdDuxHxFPg65hdEFctT2rLZHYaa28y8UcN4Xjwfb-tew-R2y3Mv21Q3hOxm5y6C6MBchRTcuyjkqEk_eOLLNediibi20sSQluYr7XDl6vB6BsWLqriXE5CFIcwjHUqTqEPjX2vIFMN4QIV5FlFMOWYTy96ENHxO4SewMSlaIBX8NJcskImw"
+     },
+     {
+      "tienda": "pccomponentes",
+      "condicion": "refurbished",
+      "precio": 66.9,
+      "envio_gratis": true,
+      "stock": "unknown",
+      "marketplace": true,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.EofwuYWCTyNtPxVK_b4QovJYBH3BQ4ZoSaXO6O0BVgtqSeG8EwXFbPvNn9p9elr1YCWSVSNrkw0tFZ2DDcI4A2xVKizP-0cWY9GWTP9YFLrO_4xipGaeiOLlN3XzDt499FQbMLjukB1Ey6eLPj7ytlqyYz4MW4-s0UM2mndHK6mfT_lIawvZ2uJWG76w3aDo5O8tsv25O3lrEz0B2AO4iWR7cT5Mm_PIBQpUtO6SmtUUSo7gTLW5RLVIr3ywPliGH1IAWLWxxlhPtfhGw2Ft5WkNRcATPxfYA-VyHRUjwd6TXSvXuBeDTp53V7A"
+     },
+     {
+      "tienda": "wakkap",
+      "condicion": "new",
+      "precio": 66.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.MNRC3oMve4W1SdG0Jx7BophYCIv6RWk8Qx7J3eD7Di8p4CiiOFTitIiueRyggL_cbFB2jfMxqSU8GBduY9ERacIoU5gTMYpjIMYrYiIS5THR_IwQLIZ6w_12PmU2PNnBPi8pCx9q75tLGY5j1VMwUrMLN5XRvwZymEhU3KDwern6Q9Awwfewf50_6kOG-YQz9b_hGQ7ZTPBlsLpsdE2XkAuJVW1hBzBMZgLd5CNCSMnVqtgydzcUd9tNJAiVI9i9z0KHNlde1CIzbZNw3X3xx4mDlLHvefJYmAeqApM0sPQMGaDtKuJzoMQaAJ-OOVbcsF5RX0NLyDr8sNveaPc"
+     },
+     {
+      "tienda": "alcampo",
+      "condicion": "new",
+      "precio": 69.89,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.LP0ar6tUaxbafUctnkWg2x6XnebEWtegHWhIv4bQptafOvGSurF-rQ_A4Ez1BkT2WFSIM3Wloe4cSKilkv-FLRhCBfJ1DDp8tdj91mEqvr1IQBnpCD5WhLhiKhSj9Z8jZPBoeUQ-gIGRu6ttIDQcy542roY1Mh-6wPXbd3xygfUBTTJOTrMcPsw8-2K54ZQgxNIX0YfoqYgUxUfLZ4ZPXn_Bw9XmqFcLgTT_xXAuhU54MfZvrf69RKCzr0wL_-xKODN-L1qmbAQ8GfUzOcmPpVi2leo-ktnTU31kWt8RW1eNm5s-Z4YeOv4rO6yNihIr0I_isyubj8Y"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 69.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.xnd6sYOCPcSGgA8d2gY1SXP88yQv8GfZvRbL4u0ZO3LxkcDHzznRoLfABqvPVaGJXpPcDvqFo808L9AMua-ug6AIvSTbXs_1Mt8j1nesSCKgn99_LESqvyd8iuBBogu_5p18ai2422AmkufxEeHeeElnobMglSwMoQ5JbuJjharI4xX99nPU8dC-tLKk4tvYLHEjuhViCCUOENGFRy1QJn2RyfgY77GSi-oWX6U1Z3kYMSo-ODQ_5KUL1CrB9etfolO4WfxtmmF9JhokZ-YdInZ-Q0kZublMwkI4AQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 69.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.cj0qQVpsv--4cuGDy6KXY6xFEJiuuarXGm0X0T4cnREnTuqKWqBiZrOpRA6mMORsbJGB2QdGOXMnMqIN7_kN_0yawcXQu-3GVdOI8YxKs0q7nQ6rw_BDPpjMXBUh2Gza72BGCqe0d4rXxLbvhmHANGMrUKueAfstlv6Y4ZzG4YA5dnJ3TfwPQiFpdmssg2Tuo2aHMPzaPVGkEDz0d4ZinlAm1HdjJZTTEu9jbFgf9VuCwugtCzsDPIjnUU-zUc5-8WmOh7VuZMRz3FkiUg"
+     },
+     {
+      "tienda": "xtralife",
+      "condicion": "new",
+      "precio": 69.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.jm1bttQIkSEiPM50eYxrBjAd5nfwqUV4AdrioqDIYBwSBYR8GppUQLj_urQNFSgdUsFWIu-4VOe2Lk_9f6qIZvmR74I5V6H0-6dy_ZjWx7eok8RQJSfTnp4Je6t2BorrjX7lWdll7twwJjbM9KC5c2gwg_cG8zuxGGD30NjtYY0i7GskEcS-Ovquqs5TsCuYEm1tvE-IjTM1hTsEONK04TYac0IBR_HX6bVsIctzGOk3Jv7l-XCz"
+     },
+     {
+      "tienda": "game",
+      "condicion": "new",
+      "precio": 69.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.9IcE6byjXdkwYpVWfdJsqwY3YeH9A_95mfyC3u5diG0bhuPwkK6nhgrnYIWpadlr1b22Dh3fm3SnI5vnHaAj7zwpN9Kze3FerCDQWLe2L-y5ZuqbIloERzJu0krXe2upD_g0IwGygI-3Tv55K4Rj11ALvHHapwaQCsHtUiMXGPwmkY9p1mhHxSXLz21Aa6IdYz8p39hgmnesrjWie9IbVUaNJfXJS55igNseTtVb0ua2QV3wcPdoJoN5rJVg3RZipHeOU0NjHBaiAdE80SigPm0wnyl8NnSpH7iqIv2J4HLn5w9Fbdnn"
+     },
+     {
+      "tienda": "pccomponentes",
+      "condicion": "new",
+      "precio": 69.99,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.AzA6jxOl4qMWifR-XQOqibof8UGvq234nG-tdsh_JK2GaP-SeBzrsO1VZhmLurAofbWkEVL2cTwN2Suos1Z0rMrkVEMJxk1fvbyjPQYWa8zi0w52WryxqDqiXAZ4KGA3fEdmYRvocaVc4hcqeR4GuxoTWtPPyC5L5jO5E-gYS4oivnFLemzcl3QnZYT56VBz5y0fsQY3Qx08CL6bOH2Ta6RmEU8Whi0sKFAObY1NvCUBegMk3Xv88YQug_21fmhtv-phgGptlY1uk28siWH17TcsQivL7_7S"
+     },
+     {
+      "tienda": "powerplanet",
+      "condicion": "new",
+      "precio": 71.95,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.qS07YwbPnjvmhh0ogu-ot5MM-t5N312oX-0JacIK9B6xmYh4coh3m-55xfgcgCdL8rvy8ltGehByYD7k7lNyczdV-aPlfxlqwYkY-A9bd-nL6KiLcBw2S2TzG_5YSKDQFLuCc_dH3RiRJZTPLLDlV16MImYQxzAtETk5oOr8U5fqYwfDbnbY72EEV67b-B-BIlwwOy7UfqUoCeh40Fub_iEYARvFuliTCN0AdV-lctY8uVMikcm12KSN8s1b0rNTPpNIPE_DciO6ilXNCIO5agkvQZZl1NXAoUIa7cE-1yoBQdzaVP0"
+     },
+     {
+      "tienda": "aliexpress",
+      "condicion": "new",
+      "precio": 73.9,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1._RCtUZrSWotqAMQ3IfKiTqYBKqGTaEly018QuNMsNRD_C8TmVCGA-FkBHZr6PoyDW9RtxlNfHwjlignPQ81IMncSGpW9wK5Fl2I5NIyI6_8UJKszZ103R-J5-Wy7ZCTiUhFZjsRGkD8MFbv9eDiRAuPLXj3PliFBw9WN5yesFyC-2kMjnKJLIVFJ0Zu9dAju-3qKGbaQrMxtg9pOr1XQk2rTsSMuDvxL5RSRdTScNaVEyn8n7r0jJ2eA7pt0L2_KbBZQCE4KWgAKmeB5oEHBYVUfe6jFwETjbcLcIJkCXVSSYwew4_-iqboUokI_OmWX2JMA0i0f1W49pLIhS7vV0OPIm2LCc8GmXmbXnr3KfOHXA-LYfSZYkWEWf87aTfz50IHXk57rZbYBrFfjC8H-8kcC7DKbogmt"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 73.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.H6Sg5F1Lv_zo_Rn7uRErf3nNESFHnEKMKgQi_Mmhy13iACJCFAlQ3SMFxONlrJWwVI8fEiqgAmqfhgLlHJYygYh7Lgo2Ohcmn1xMcQI7-pDInqy5QQ1ZNXUrFlSYcZSTq75XmJuj_HPDRcxHru2zzctfmxTv6-plYZjx-cR8tzd_auUQ8mKZHkpawOMLnvOIgqu2osh-RbIQTUMfQPH3-MhjhwW3BJfw-3TMfFKxRXLfQZcACWv0HGKFgnputIVAJVaDC9KMfrkl2gabxQ"
+     },
+     {
+      "tienda": "electroprecio",
+      "condicion": "new",
+      "precio": 77.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.zitd48DjgfXRx5drd_PQTkJuIKVsIkSXXgHUcQ4WBJr2xONU6l0cAn5ByfYzcQ897bJOb8XVkHhzCs9AIDVS_ETN9rfClMfrOFbKSeXwgy1mWDooRwag3l3zG_BfrVBMGxlisFODTNqQD2QthxzlD2uuroJSK3GapeGmfzCQb7ihj6qwccerC2F34hTxMW7jl7L5WLBfZwspd02eb6YQiKFdYaW95tTmf5BWdi4Jise5xTW-aGeJbcNSuJ09iA4yA4a-d-tkPw-hpsvjmf-jqGmOrdalFEDnqnVST2q7SwegNf8HuKRk7NRGSk21sSta6eVY7Gj4l-2kQEY"
+     },
+     {
+      "tienda": "efecto2000",
+      "condicion": "new",
+      "precio": 77.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.VEMfQWysVB2_a-idj301suGe9ob4LOXPFgj-Z0l-p4OMiWGW9EmVQ1PPC0cjU-Bnq_Q9w10Aj0k2Ky4oOGnql__AWli64WOf73uUvT5rsUJ0rLRCNEqvZox5bJEg0G0whjAR97zoU5qDsLEKCOGEHxbaDMDfJOo15XFa_aRKEZ8Tdtn9_FPgNlLyvFrr-hYUFyUdEI9tCuCf8Ef6WtKvE67tZ3oE1k7gbtMfQvNx_8Ui1gwFTWUb01OchtAqc04yDx0SD0XNCSrGzdylWWjEdWYU6ihCx2FVFkTMJkaXRDsvNNsTOMSO1OuS_Jd3zOqstwuED7vR8fVw-vW2dtqg2R9oXujr2n0LYr155GcwZkrajoFkJi-OgWPb-Zqt-LI"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 79.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.czZ7UD-R6-IppYjHtiiKYQGKc5NcKzW-qBPdtQARR-vdTcsp_9-0FgSg4v5JfMqYufD0APK7-3Z_VdN6UZJSnOKQhukvFhTd-kwefOJ3xfZyw9B5dRxnJI6HE3rUrH1jgf1s_zQwSEqNF_wwWezV1XObc2HFNvkCmB7XNkjOY-ZgwaNGiXE5ESisY8wmaP0DjCfxMGrUR5-baz6pRlzLM_KvL4bbY5yV84d3yDSn6K0Qr1IvEhLVMFR6KiW2TbzQJJ2KMgMYbyWslobEOg"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 79.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.DQY_cYfhYQIJ6FaNxF_KDgNhuxHlwIg8yoZZ6Dm7fLlBEBLdYDUp0_EZWq-GSFbLvbbyYofCuByJoMZFSLvd7LtiAKXhYdtoTiSF_oGbv7hEplbB3z5wFA19qd4YemTWZiluFTz5-lWymfttV8K-jmiqdptVmOB0SsjlFuqb1ZOt9lGwOnJdmErqEr8KYuYdpZrj9cl3YGdMfRwdCT3aOM5gXefxxaDCuPagA39qIXk0Bi7JIrXhGUbR9862pZQCGy3GAD-hcgJq4u_Nn-o1LT4n2HVrtMPZEEMu5SkBTZ_yLt79c0DW69mK2mDrAp1n1APRGhwH2UqzZb8w9xHi7XwXesynlfeLKmnRJFK5Jg"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 79.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.HGhcuXenZwa1KMvwzSEDJqssgrStoY8Ek84SCPbawDzI2vBuZGp5o_msbiqlZg073JTQj_WV4Nay3v_PH20sJcWDmJZrz-3zy63dkHveuZxwY_781uC3wT4MnLricCZbRukYOvKkGj3Y1KtaI0Xa66uPnZBsGVlNL9PP98AVHhwNvPaa5bCtRtdAu-umEN-fRt7EIgoOEAGNDgCTgt_sAmxcb7_TchX6dY0ada-3UZo2N47ATUORU4HmkchY7hEJxZ0R2RlCSTK25E1TAQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 79.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.c8lMeakgREoqtVYHKRv7Lb0jTFG4oxB66DGvWOw27OfC0NyYn1lOKrAgKoy7kHp2lj4WP0kl0Sj4CUsDVkyj9c-bvUjYBy2PD7XyW0rV4D0Lt8ZHJRVpoJU8uGdivqdHpoPr2P39xqIJy4n-P4i_Ygu6REqERzIDqRpqvR5l4CG-3tN2A35e9RIZnCkzKMuXkgvs-mVTHb1DGGoObsLb2Quags6pp47EnQqS1hxdClE81Pt4Ggz7bZ7-eDdwPDdNEJv8FXm3auMz73HgGA"
+     },
+     {
+      "tienda": "gangaelectronica",
+      "condicion": "new",
+      "precio": 83.23,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.7DsM2D66Mryr2SgFu3hxmdQIvPKCbsW5jBZVIdjtaOwsEi9P_ksJ0mzP35bfq_W99eYivEWMsyK9_H47aVx-FihHJGXY9TOnovEKOPqnNmoYL8wnkFcUx2uUqsOfaqIT0xJeGeOHzO_bnn0RyTu-x6sZq5yTVvo-lY-py_F903yWigdU4Qa19bBLajJ9OE90-jO6ZIE8WlvhxkN--yWiBeJmVnOPnEBBaDkgh0JBXKZOXfcBFn7RyG9E4gLtFLJP5GLy6eE9IooqxAuAr-LzdNb7aYO_IWYnq60Pkp21uI3TM6yie0c-jbRnlmQX5kp2EfeD75PduGFGACQw1S_mGi58EmOJkDtXYBY7BdkunCy2xdVDxPAR1lWn-p-xB1bgnMKhmKtG_7yNRQzEtw"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 83.93,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.GaL7E3QTaoatdGqMKh--y3fREOMcrwU6Hq-W412qeXAtGyLw0td9tPinnjIw6-Wx3J6wXxhvfuSJBvIFG6ScjciZhwBkRBcGnOsqW9nhl5Grw8MLvkVbKpcqnpKq0ESvmCg8s0sQGefxH6SZrGzeJlTQSKSLQ4gOUSClaVZy6u3O0p6tmg2Wvmu2zN4uh1lQaTQypshYNlkxYrh-pJp2gnlRZXmnL5zc5CzOpegsB7vnbX3FWSr46GRIquxkxq-rstLWhLZnFcnJCtG61pUIAU8xHjEFug"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 84.5,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.EFw-rUcoX0ix5J0dQ9A9SKNMAWF6i4QSR3i2pkA2nl2zDS9mtmzw5iTKaOscvic7-RnY2izlsuPgXfe7zSosExg6lMx8gLMBg8dVG7GhEKkIrFxrDxhedarMfV6nao_u2cZfruuYebzGejAx7FpK8vxoiJKWdKjfPSDdyBUaUfSUWWI1h59T4tFR0bbbPYLZT_0Jd1mKqusUNldu7WRiI_YXyVpCL4Mus13ClX_WCEHy-DW4QYeBo8afQGs90zGuIMUDjiXr78RJx4bi3PembBvkODZJgAUWN143aYx-Tsq8w_DZpHtPTXLP8nrs109-Pfo0plNoJM1k0WXo7bNwHLFo-APFCVg"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 87.93,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Lsd__J-PY5hPDmnUtFBPSnRekn3hndCI22xK_qKsZAPPcEB5YFEu5i4E4YB5yFKz35qCU_g_yjvc_HeNcQe7FLo1rAzLfR_9Uji_D-99mF2gTpd9GwezxvgtdD0Frr3YeCtmQLdW99ljI7CKqq4ahsKVwF_jMUpN34Vues65XZr6QkWAktf55BfitSEcvng8kie8eV42oh3jUPd9LeIwY9LCHHU0rBuzb2G2hfyW_STgl8ikmre3_ppD3xcRHUpyXcsoHKH7w0gMF3v1tw"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 89.1,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.EKC4UwM30_MCsisF7xQWrOrdvP08FlvuPxnYlwTLZQ_B9Of-v39bzhtGO3qVX1KUBz47QYkyFPGwM3O_LkcKXKG1JI5MOV5XZgtGDQ1tmtDJz1ThRouAj3wSRQVmgkQS999pIN0jTkgzkRTtsSzCEWUSu8qelybpI-2y_y_0y_vH7B8i-CTQiYKEeoqD-CYsIdXMAoy1f9u0DGIe8i8V_ISgxvE4O8pnCOcOZjSRTvm2tosd0ikv3zfUy9Q5SHWlql4Hv3WK10EyihCrCA"
+     }
+    ]
+   },
+   "texto": "❌ ya hay ofertas activas de este producto a 38.76 €, 28.99 €, 53.90 € y la nuestra no es claramente más barata\n❌ hace 0 días costó 53.64 € (15 de diciembre de 2026)\n• precioreal lo marca como ya publicado",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/super-mario-bros-wonder-nintendo-switch-2-edition-13fcfbe6"
+  }
+ },
+ "d3e21b6b565dbc94": {
+  "fecha": "2026-12-15T13:39:37",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "está a precio habitual (12999.00 € frente a un habitual de 9999.00 €): no hay oferta real",
+    "está un 1201% por encima de su mínimo de 2 años (999.00 €, 23 de octubre de 2026)"
+   ],
+   "notas": [
+    "solo hay ofertas terminadas: se puede repetir",
+    "está entre los precios más bajos de los últimos 90 días"
+   ],
+   "chollometro": {
+    "existe": true,
+    "duplicado": false,
+    "duplicado_dato": null,
+    "ofertas": [
+     {
+      "titulo": "TCL QD-MiniLED C7K",
+      "precio": 552.2,
+      "precio_anterior": null,
+      "descuento": 17,
+      "tienda": "Centro Hogar Sánchez",
+      "temperatura": 148,
+      "imagen": "https://static.chollometro.com/threads/raw/5NRX1/1822738_1/re/202x202/qt/70/1822738_1.jpg",
+      "estado": "Terminó el 9 abr",
+      "activa": false,
+      "href": "/ofertas/tcl-qd-miniled-c7k-1822738",
+      "url": "https://www.chollometro.com/ofertas/tcl-qd-miniled-c7k-1822738"
+     },
+     {
+      "titulo": "TCL C7K/Q7C 65\" - Amazon Como Nuevo - AHORA MÁS BARATA",
+      "precio": 708.07,
+      "precio_anterior": null,
+      "descuento": 21,
+      "tienda": "Amazon",
+      "temperatura": 168,
+      "imagen": "https://static.chollometro.com/threads/raw/gJIU0/1809612_1/re/202x202/qt/70/1809612_1.jpg",
+      "estado": "Terminó el 26 feb",
+      "activa": false,
+      "href": "/ofertas/tcl-c7kq7c-65-pulgadas-amazon-segunda-mano-como-nueva-1809612",
+      "url": "https://www.chollometro.com/ofertas/tcl-c7kq7c-65-pulgadas-amazon-segunda-mano-como-nueva-1809612"
+     }
+    ],
+    "activas": [],
+    "mas_barata": null,
+    "minimo_activo": null,
+    "minimo_historico": 552.2,
+    "resumen": "solo hay ofertas terminadas (Terminó el 9 abr), se puede repetir"
+   },
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (12999.00 € frente a un habitual de 9999.00 €): no hay oferta real",
+     "está un 1201% por encima de su mínimo de 2 años (999.00 €, 23 de octubre de 2026)"
+    ],
+    "notas": [
+     "está entre los precios más bajos de los últimos 90 días"
+    ],
+    "habitual_90d": 9999.0,
+    "minimo_2a": 999.0,
+    "fecha_minimo": "23 de octubre de 2026",
+    "maximo_2a": 12999.0,
+    "pct_bajo_habitual": 87,
+    "dias_mas_barato": 1,
+    "mejor_nueva": {
+     "tienda": "outletpc",
+     "condicion": "new",
+     "precio": 999.0,
+     "envio_gratis": false,
+     "stock": "out",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.FHzdnXp3iEAnzrcvP4xfeWWnFsRtfuC-vaG90oHYwdkDRKJ21iXZrEXDPz-LIXETD4AAwNtzhkUT_hDnDxct1mmXvWTBABsi9HpnSmj_jU8o93nL4CJs5nKhFBKttY1CIJNdTZNgC4L7SfAxDHH3JZFpss2FrOkpnzpfRNvFwyt6HeM0W4ZgTi33tK7SiQHivUK6YVdrmtGYaaUcuAuYHLma--TJTfky6vkmGILXQdlUr3THJmLTonw87CpIr5pmZCIUZnsyVrWF0bCLi2A2cS5EB1ZdcPUTLl-4M8LR6KaiiDV8_Fye0Ey7r2AKBZYuNkj-3jxzF8sc61RiUY1m14ZKKYdOYKl7xyCxWN1A1PHz9KI"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "outletpc",
+      "condicion": "new",
+      "precio": 999.0,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.FHzdnXp3iEAnzrcvP4xfeWWnFsRtfuC-vaG90oHYwdkDRKJ21iXZrEXDPz-LIXETD4AAwNtzhkUT_hDnDxct1mmXvWTBABsi9HpnSmj_jU8o93nL4CJs5nKhFBKttY1CIJNdTZNgC4L7SfAxDHH3JZFpss2FrOkpnzpfRNvFwyt6HeM0W4ZgTi33tK7SiQHivUK6YVdrmtGYaaUcuAuYHLma--TJTfky6vkmGILXQdlUr3THJmLTonw87CpIr5pmZCIUZnsyVrWF0bCLi2A2cS5EB1ZdcPUTLl-4M8LR6KaiiDV8_Fye0Ey7r2AKBZYuNkj-3jxzF8sc61RiUY1m14ZKKYdOYKl7xyCxWN1A1PHz9KI"
+     },
+     {
+      "tienda": "kaufland",
+      "condicion": "new",
+      "precio": 1290.36,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.N7b_iRh4mOI933h6xs_NR99q8pVu3xcZw07ph5vjmML4k-mgzwH8kJ_ljFPhObInQzHJVwY69zmvPopLutDDrQQ4GbCO8zu1xCtxV8ifdBo80iphmXiYjig6nu2RAoKaaYRNfVHfb5QrS7yT9GGWZ3CZl9Am64rD4GrHvB0lF7EYGVKod_7iirmVCwFmO9a7_XfdYQ9Of5bcx84dzA-ZcLP-jATFBA4lHo-2HJM"
+     },
+     {
+      "tienda": "powerplanet",
+      "condicion": "new",
+      "precio": 1598.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.-bfuW5a9n_i-ccNLecNoRjdmub4r1j90k1C_Zhylh8LinhwbU-d-ZVvmLPpOWlbOW8gcwf-_q-dxRSlnfmbJ7t8gaZEiOgSnnx1ODWiInTjYlq-lgCaa055mZQEzup5bjOhdDaQFNrdgEGnT3TDwA0OJA0Oxik4m5l2TihnaFXCtQJ8EbkOjXVki_Bf5pXNx20buURmfyX3u9BnuHxKzxwiHHT70xiGmc0nHmm3p-LdK2xTrZ9TKQoRf6e8KfPxdJbUgVaLiiDpT1Ul4NE8NjSYn2csLZOm9rgFjpzGTNII"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 2073.53,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.jf0TcJUn7OV512UOLh3DqXL47AqpmFea11vGg1DjldmLg0OrFas7cUxmKolFztvOrwwmVDuJPrkzzK02GCiaDIbQRKsHWlXlb5ppFiwjVHEPJj8bPe2RZdV5pEyh0fEsTctNBEbsXHVAwSX1W5H4r8UOFB6K6iG0fsIahotJZpmFiMGhzmzGsBeXvxFLYnVkUd1ZZlQBEiQbUpSdFNRZ"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 10395.87,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.f6a9Nqk4V8p8k8u_wJRYbizxXOyclnOI8m5yhzdDEqSTHvSHiSCLcUnoh9hwIgVCqLfOWy3rCoGGyqPIzxRWUNdNsZFdISCL-idk3Zhbz5YOGoQnqUtrWOWdENDG-mpTTzHGrZsi25GoFwddaiueq6hs3xb0z7jjMpXkQQhEwEjqdcTBFaNGYC15ZMViIYUpgoyNu7W4DAtXSBsnLGWnyqCdkkM7zyrLqzd56aAyFpCjNOm196oFbqu_-TQiZ26mLWASugLkC99WqJJ5txMURaap3oPeKwmZ5AqNaHs_bVja5kEWVCOO5j29fae4WIDaHBp6XSgEY_Gwz0CN9WKvPLjhbm-NWHNBGcw"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 12999.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.T71QbCqdcXB8PbGNjGamatfAfrZhfDJ-wwhuOdzOUsVCLT2BZ5XAsnv4y4vasTeCGuVf9ol9OMjPH2498vcy3qabeLI7dcQbxufNXH1XXb6F_J7qRD_Bpes1OM9WcCP8wwbkLQxGUvjCsTz0CoEfEBMfZOmYVFMEimIFe6fyuZUrVEVy1WfVB_nlhmmEZNRiQ1qMQlNvpDyOBQhDiQQY4xx-H3wNhNY0PELaiKDP4p_Meh-w5QgtVBtpgGG0YiYaq8nAX1744-99cU7rcwrJoAn70xg9WPt4H9OGI6cjaY2927WfQ5XijXRwSgPcAEdn1ePpV3w2rqkqoslQfqV9ZIDJeHVmir-r2hBLJ7M5KCGR5f6G_bXo1b0tyEkCtNcWhizQAX_z7hRA0BRALQpafR-p4hUcsWj-dW6zuPlmaeb35CHaENw5biuLEVEQ2mvEr2Hj"
+     }
+    ]
+   },
+   "texto": "❌ está a precio habitual (12999.00 € frente a un habitual de 9999.00 €): no hay oferta real\n❌ está un 1201% por encima de su mínimo de 2 años (999.00 €, 23 de octubre de 2026)\n• solo hay ofertas terminadas: se puede repetir\n• está entre los precios más bajos de los últimos 90 días",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/tcl-c7k-55-qd-mini-led-4k-uhd-google-tv-f87ca77d"
   }
  }
 }

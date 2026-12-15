@@ -94,7 +94,7 @@ CATEGORIAS = [
     "supermercado-y-alimentacion",
 ]
 
-MIN_PCT = 15
+MIN_PCT = 12
 MAX_EVALUAR = 12
 PRECIO_MIN = 5
 PRECIO_MAX = 2500

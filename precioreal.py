@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 import finder
 
 BASE = "https://www.precioreal.com"
-DTO_MINIMO = 15      # % por debajo del habitual para considerarla buena
+DTO_MINIMO = 12      # % por debajo del habitual para considerarla buena
 DTO_MINIMO_TOP = 10  # % si además está entre los días más baratos
 DIAS_TOP = 3
 DIAS_FRECUENTE = 20  # si fue más barato en tantos días de 90, no es chollo
