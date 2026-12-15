@@ -33,6 +33,7 @@ def main():
     print(f"{len(cands)} candidatos (>= {args.min}%, páginas "
           f"{args.desde}-{args.desde + args.paginas - 1})", flush=True)
 
+    enviadas = 0
     for cand in cands[:args.max]:
         v = ofertas_tech.evaluar(cand)
         if not v:
@@ -78,9 +79,9 @@ def main():
         estado["ultima"] = datetime.now().isoformat(timespec="seconds")
         ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1),
                           encoding="utf-8")
-        return
+        enviadas += 1
 
-    print("ninguna pasó el control", flush=True)
+    print(f"{enviadas} propuestas enviadas", flush=True)
 
 
 if __name__ == "__main__":

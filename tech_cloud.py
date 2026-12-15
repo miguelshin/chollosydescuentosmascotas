@@ -70,7 +70,12 @@ def _fecha(txt):
 
 
 def en_silencio():
-    h = datetime.now().hour
+    # hora peninsular española, no la UTC del runner
+    try:
+        from zoneinfo import ZoneInfo
+        h = datetime.now(ZoneInfo("Europe/Madrid")).hour
+    except Exception:
+        h = (datetime.utcnow().hour + 1) % 24
     return h >= 23 or h < 7
 
 
