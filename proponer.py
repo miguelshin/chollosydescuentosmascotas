@@ -108,42 +108,136 @@ def _es_digital(titulo):
                                 "digital", "code in"))
 
 
+def _plataforma(titulo):
+    t = (titulo or "").lower()
+    if "switch 2" in t:
+        return "Nintendo Switch 2"
+    if "switch" in t:
+        return "Nintendo Switch"
+    if "ps5" in t or "playstation 5" in t:
+        return "PS5"
+    if "ps4" in t or "playstation 4" in t:
+        return "PS4"
+    if "xbox series" in t:
+        return "Xbox Series"
+    if "xbox one" in t:
+        return "Xbox One"
+    return None
+
+
+def _gancho(titulo):
+    """Primera frase de la descripción: qué es y por qué merece la pena."""
+    t = (titulo or "").lower()
+    plat = _plataforma(titulo)
+
+    if any(x in t for x in ("aspirador", "roborock", "roomba", "dreame")):
+        if any(x in t for x in ("robot", "roborock", "roomba")):
+            return ("Robot aspirador: se encarga de la limpieza él solo y te "
+                    "ahorra tiempo todos los días.")
+        return "Aspiradora cómoda y práctica para tener la casa limpia sin esfuerzo."
+
+    if any(x in t for x in ("televisor", "smart tv", "bravia", "qled", "qned")) \
+            or ("tcl" in t and "pulgada" in t):
+        return ("Smart TV ideal para cine y series: buena imagen y todo el "
+                "entretenimiento en un solo mando.")
+
+    if any(x in t for x in ("portátil", "portatil", "notebook", "macbook",
+                            "omnibook", "thinkpad", "ideapad")):
+        if any(x in t for x in ("gaming", "rog", "legion", "omen", "predator",
+                                "nitro", "victus", "tuf")):
+            return "Portátil gaming con buena gráfica, listo para jugar y trabajar."
+        return "Portátil versátil para estudiar, trabajar o ver series con soltura."
+
+    if any(x in t for x in ("móvil", "movil", "5g", "smartphone", "iphone",
+                            "galaxy", "pixel", "xiaomi", "redmi", "nubia",
+                            "honor", "motorola", "oppo", "realme")):
+        return "Móvil 5G para el día a día: buena pantalla y batería para llegar a todo."
+
+    if "tablet" in t or "ipad" in t:
+        return "Tablet cómoda para leer, ver series y trabajar."
+
+    if "monitor" in t:
+        return "Monitor con buena imagen, perfecto para trabajar o jugar."
+
+    if any(x in t for x in ("auricular", "altavoz", "soundbar", "barra de sonido",
+                            "cascos")):
+        return "Buen sonido a precio rebajado."
+
+    if any(x in t for x in ("mando", "cargador", "funda", "volante", "teclado",
+                            "ratón", "webcam")):
+        return (f"Accesorio para {plat}, perfecto para completar tu equipo." if plat
+                else "Accesorio perfecto para completar tu equipo.")
+
+    if "consola" in t:
+        return "Consola de última generación, lo mejor para jugar a lo grande."
+
+    if plat or "juego" in t or "edición" in t or "videojuego" in t:
+        if "saturn tribute" in t:
+            return ("Versión remasterizada de un clásico de Sega Saturn"
+                    + (f" para {plat}." if plat else "."))
+        if any(x in t for x in ("mario", "zelda", "pokémon", "pokemon", "kirby",
+                                "donkey kong", "metroid", "splatoon", "luigi",
+                                "animal crossing")):
+            return "Exclusivo de Nintendo, de los que cuesta ver rebajados."
+        if any(x in t for x in ("fifa", "ea sports fc", "madden", "nba",
+                                "motogp", "moto go", "f1", "fórmula")):
+            return "Deportivo con licencia oficial, ideal para partidas rápidas."
+        if any(x in t for x in ("assassin", "resident evil", "diablo", "elden",
+                                "dark souls", "witcher", "cyberpunk", "final fantasy",
+                                "persona", "dragon quest", "monster hunter",
+                                "tomb raider")):
+            return "Título de acción y aventura muy bien valorado."
+        if "dance" in t or "sing" in t:
+            return "Para moverse y pasarlo bien en grupo."
+        return (f"Buen juego para {plat}, de los que mantienen el precio." if plat
+                else "Buen título, de los que mantienen el precio.")
+    return ""
+
+
 def descripcion_gaming(d, chk):
-    """Descripción breve y concreta (sin plantilla repetitiva)."""
+    """Descripción breve, con gancho y en positivo (para retocar a mano)."""
     v = chk.get("precioreal") or {}
     tienda = nombre_tienda(d.get("tienda"))
     precio = d["precio"]
     habitual, de_tienda = habitual_de(d, chk)
     partes = []
 
+    gancho = _gancho(d["titulo"])
+    if gancho:
+        partes.append(gancho)
+
     if habitual and habitual > precio:
         pct = round((1 - precio / habitual) * 100)
         if de_tienda:
-            partes.append(f"En {tienda} está a {chollometro.eur(precio)} €, "
-                          f"un {pct}% menos que su precio anterior "
+            partes.append(f"Ahora está a {chollometro.eur(precio)} € en {tienda}, "
+                          f"un {pct}% por debajo de su precio anterior "
                           f"({chollometro.eur(habitual)} €).")
         else:
-            partes.append(f"Ahora cuesta {chollometro.eur(precio)} €, un {pct}% "
-                          f"por debajo de su precio habitual "
+            partes.append(f"Ahora está a {chollometro.eur(precio)} € en {tienda}, "
+                          f"un {pct}% por debajo de su precio habitual "
                           f"({chollometro.eur(habitual)} €).")
+    elif tienda:
+        partes.append(f"Ahora está a {chollometro.eur(precio)} € en {tienda}.")
 
     minimo = v.get("minimo_2a")
     if minimo and abs(minimo - precio) <= 0.05:
-        partes.append("Es su precio más bajo registrado en los últimos dos años.")
+        partes.append("Además es su precio más bajo de los últimos dos años.")
     elif minimo and minimo < precio:
-        fecha = f" ({v['fecha_minimo']})" if v.get("fecha_minimo") else ""
-        partes.append(f"Su mínimo de los últimos dos años fue "
-                      f"{chollometro.eur(minimo)} €{fecha}.")
+        partes.append(f"Está muy cerca de su mínimo de los últimos dos años "
+                      f"({chollometro.eur(minimo)} €).")
 
     if "game key" in (d["titulo"] or "").lower():
         partes.append("Ojo: es un código de descarga, no un cartucho.")
     elif _es_digital(d["titulo"]):
-        partes.append("Es la versión digital (código de descarga).")
+        partes.append("Versión digital (código de descarga).")
 
     if tienda and not d.get("envio_gratis"):
         partes.append("Envío no incluido.")
 
-    return " ".join(partes) + " Precio comprobado hoy."
+    cierres = ["Precio comprobado hoy.", "Si te encaja, es buen momento.",
+               "Buen momento para hacerte con él.", "Oferta comprobada hoy."]
+    cierre = cierres[sum(map(ord, d["titulo"])) % len(cierres)]
+    return " ".join(partes) + " " + cierre
 
 
 def texto_gaming(d, chk):

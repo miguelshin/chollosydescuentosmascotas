@@ -7269,7 +7269,8 @@
   "envio_gratis": false,
   "fecha": "2026-12-15T07:40:24",
   "estado": "pendiente",
-  "propuesta": true
+  "propuesta": true,
+  "chollometro": true
  },
  {
   "id": "b928319356a3",
@@ -7286,7 +7287,8 @@
   "envio_gratis": false,
   "fecha": "2026-12-15T07:40:51",
   "estado": "pendiente",
-  "propuesta": true
+  "propuesta": true,
+  "chollometro": true
  },
  {
   "id": "4488ab70d58d",
@@ -7337,6 +7339,7 @@
   "envio_gratis": false,
   "fecha": "2026-12-15T07:42:48",
   "estado": "pendiente",
-  "propuesta": true
+  "propuesta": true,
+  "chollometro": true
  }
 ]
