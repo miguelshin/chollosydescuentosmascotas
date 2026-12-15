@@ -40,7 +40,7 @@ ESTADO = BASE / "data" / "tech_cloud_estado.json"
 TIENDAS_NUBE = {"mediamarkt", "game", "amazon"}
 MIN_ENTRE = 20 * 60
 DIAS_REPETIR = 7
-MAX_EVALUAR = 8
+MAX_EVALUAR = 60
 
 
 def buscar_amazon(cand, precio_ref):
@@ -195,14 +195,15 @@ def main():
     except Exception:
         hora = datetime.now().strftime("%H:%M")
     avisar(token, chat, f"🔎 Buscando ofertas (nube)… ({hora})")
+    desde = int(estado.get("pagina") or args.desde)
     try:
-        cands = ofertas_tech.descubrir(args.min, args.paginas, args.desde)
+        cands = ofertas_tech.descubrir(args.min, args.paginas, desde)
     except Exception as e:
         log(f"descubrir falló: {type(e).__name__}")
         avisar(token, chat, "— No se encontró nada (nube): fallo al buscar.")
         return
-    log(f"{len(cands)} candidatos")
-    estado["pagina"] = (args.desde + args.paginas - 1) % 20 + 1
+    log(f"{len(cands)} candidatos (páginas {desde}-{desde + args.paginas - 1})")
+    estado["pagina"] = (desde + args.paginas) if (desde + args.paginas) <= 24 else 1
     guardar_estado(estado)
     if not cands:
         avisar(token, chat, "— No se encontró nada (nube) que pase el filtro.")

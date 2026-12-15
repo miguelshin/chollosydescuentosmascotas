@@ -46,8 +46,8 @@ DIAS_REPETIR = 7          # no repetir producto
 SILENCIO_DESDE = 23       # hora a la que deja de enviar
 SILENCIO_HASTA = 7        # hora a la que vuelve a enviar
 MIN_PCT = 15
-PAGINAS = 3
-MAX_EVALUAR = 12
+PAGINAS = 2
+MAX_EVALUAR = 300         # sin tope práctico: se envían todas las que pasen el filtro
 PAGINA_MAX = 24           # se recorre el catálogo por tramos y se vuelve a empezar
 
 

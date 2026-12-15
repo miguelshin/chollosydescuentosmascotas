@@ -55,7 +55,7 @@ def quizas_buscar():
                         encoding="utf-8")
     try:
         subprocess.run([sys.executable, str(BASE / "vigilar_ofertas.py"), "--una"],
-                       cwd=str(BASE), timeout=10 * 60)
+                       cwd=str(BASE), timeout=20 * 60)
     except subprocess.TimeoutExpired:
         pass
     except Exception:
