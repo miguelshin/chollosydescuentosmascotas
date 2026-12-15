@@ -58,6 +58,7 @@ jobs:
           done
 
   tech_nube:
+    needs: publicar
     runs-on: ubuntu-latest
     timeout-minutes: 25
 
@@ -77,6 +78,9 @@ jobs:
         run: echo "$CONFIG_YAML" > config.yaml
         env:
           CONFIG_YAML: ${{ secrets.CONFIG_YAML }}
+
+      - name: Sincronizar estado
+        run: git pull --rebase --autostash origin main || true
 
       - name: Buscar y proponer (tecnología)
         continue-on-error: true

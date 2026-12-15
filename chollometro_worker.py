@@ -83,6 +83,18 @@ with sync_playwright() as p:
 
     while True:
         time.sleep(1.5)
+        # recuperar la pestaña si se ha cerrado (o salir para que el
+        # supervisor reinicie el worker si se cerró el navegador entero)
+        try:
+            if page.is_closed():
+                page = ctx.new_page()
+                try:
+                    page.goto("https://www.chollometro.com/",
+                              wait_until="domcontentloaded")
+                except Exception:
+                    pass
+        except Exception:
+            raise SystemExit(1)
         if not CMD.exists():
             continue
         try:

@@ -125,8 +125,9 @@ def parecidas_chollometro(page, titulo, precio):
     if cands:
         mejor = cands[0]
         if (mejor["precio"] - precio) > max(1.0, mejor["precio"] * 0.05):
-            return {"ok": True, "nota": f"la más barata activa está a "
-                                        f"{mejor['precio']:.2f} €; la nuestra es más barata"}
+            return {"ok": True, "mas_barata": True,
+                    "nota": f"la más barata activa está a "
+                            f"{mejor['precio']:.2f} €; la nuestra es más barata"}
         return {"ok": False, "motivo": f"hay ofertas activas a {mejor['precio']:.2f} € "
                                        f"y la nuestra no es claramente más barata"}
     return {"ok": True}
@@ -233,6 +234,11 @@ def main():
                 continue
             if not dup.get("ok"):
                 log(f"descartada {nombre[:40]}: {dup.get('motivo')}")
+                continue
+            # precioreal avisa de que esa oferta ya está publicada: solo
+            # seguimos si somos claramente más baratos que una oferta activa
+            if of.get("en_chollometro") and not dup.get("mas_barata"):
+                log(f"descartada {nombre[:40]}: precioreal la marca como ya publicada")
                 continue
 
             d = {
