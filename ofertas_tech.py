@@ -148,6 +148,7 @@ def descubrir(min_pct=MIN_PCT, paginas=2, desde=1):
                     continue
                 if not (PRECIO_MIN <= p["precio"] <= PRECIO_MAX):
                     continue
+                p["categoria"] = cat
                 cands.append(p)
     cands.sort(key=lambda p: -(p["pct"] or 0))
     return cands

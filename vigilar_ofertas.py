@@ -145,6 +145,12 @@ def pasada(token, chat):
         log(f"descubrir falló: {type(e).__name__}")
         return False
     log(f"pasada (páginas {desde}-{desde + PAGINAS - 1}): {len(cands)} candidatos")
+    JUEGOS = {"videojuegos", "juegos-de-nintendo-switch", "juegos-ps5", "juegos-ps4",
+              "juegos-xbox", "mandos", "accesorios-gaming", "accesorios-gaming-para-pc",
+              "consolas", "consolas-portatiles", "accesorios-playstation",
+              "accesorios-para-nintendo"}
+    cands.sort(key=lambda p: (0 if p.get("categoria") in JUEGOS else 1,
+                              -(p.get("pct") or 0)))
     estado["pagina"] = (desde + PAGINAS) if desde + PAGINAS <= PAGINA_MAX else 1
     guardar_estado(estado)
 
