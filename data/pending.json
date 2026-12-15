@@ -5629,7 +5629,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwe5298fcf/images/alimento_humedo_true_origins_wild_salmon_TRU40345.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "aprobada",
+  "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5655,10 +5655,7 @@
     "precio": 132.04,
     "promo": "¡Pack ahorro!"
    }
-  ],
-  "publicada": true,
-  "mensaje_id": 36,
-  "fecha_publicada": "2026-12-15T11:47:27"
+  ]
  },
  {
   "id": "d8bf74c667e9",
@@ -7359,6 +7356,23 @@
   "imagen": "https://static.fnac-static.com/multimedia/Images/ES/NR/6a/f0/91/9564266/1505-1.jpg",
   "envio_gratis": false,
   "fecha": "2026-12-15T12:09:24",
+  "estado": "pendiente",
+  "propuesta": true
+ },
+ {
+  "id": "96dfc3be13dc",
+  "tienda": "carrefour",
+  "titulo": "Dell DC15250",
+  "url": "https://www.carrefour.es/portatil-dell-dc15250-156-intel-core-i5-1334u-16gb-512gb-ssd-windows-11-pro-negro/5397184958117/p",
+  "precio": 589.0,
+  "precio_anterior": null,
+  "precio_habitual": 1044.76,
+  "descuento": null,
+  "categoria": "gaming",
+  "descripcion": "Atención a este Dell DC15250 disponible en Carrefour, un equipo de gama alta ideal para quienes buscan renovar su setup con potencia de sobra. Se desploma nada menos que un 44 por ciento, marcando su mínimo histórico en los últimos dos años. Te ahorras más de 450 euros respecto a su precio habitual, una oportunidad gigante que no se ve todos los días. ¡Corre a por él antes de que vuele!",
+  "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_100x_/5397184958117_1.jpg",
+  "envio_gratis": false,
+  "fecha": "2026-12-15T12:54:04",
   "estado": "pendiente",
   "propuesta": true
  }

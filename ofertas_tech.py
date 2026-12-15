@@ -161,6 +161,30 @@ def evaluar(cand):
     precio = tiendas.precio_html(final, html)
     anterior = tiendas.precio_anterior(final, html)
 
+    # el título de la ficha debe corresponder al producto (evita páginas raras)
+    try:
+        titulo_tienda = tiendas.titulo_producto(html) or ""
+    except Exception:
+        titulo_tienda = ""
+    if titulo_tienda:
+        def _pal(t):
+            return {w for w in re.findall(r"[a-z0-9áéíóúüñ]{3,}", (t or "").lower())}
+        if len(_pal(titulo_tienda) & _pal(cand["nombre"])) < 2:
+            return {"error": f"título de tienda no coincide: {titulo_tienda[:45]}",
+                    **cand}
+
+    # el precio de la tienda puede ser igual o MEJOR que el de precioreal;
+    # si es peor (subió) o sospechosamente mucho menor (otra variante), fuera
+    if not precio:
+        return {"error": "sin precio en la ficha de la tienda", **cand}
+    if precio > of["precio"] + max(0.5, of["precio"] * 0.03):
+        return {"error": f"la tienda marca más que precioreal "
+                         f"({precio:.2f} € vs {of['precio']:.2f} €)", **cand}
+    if precio < of["precio"] * 0.55:
+        return {"error": f"precio de tienda demasiado bajo "
+                         f"({precio:.2f} € vs {of['precio']:.2f} €): ¿otra variante?",
+                **cand}
+
     # AliExpress: solo si el envío sale de España
     if of["tienda"] == "aliexpress":
         texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).lower()
@@ -169,23 +193,11 @@ def evaluar(cand):
             return {"error": "AliExpress sin envío desde España confirmado", **cand}
 
     # MediaMarkt: si no está disponible no muestra bloque de precio, así que
-    # el control de "sin precio" de más abajo ya lo descarta
-
-    if not precio:
-        return {"error": "sin precio en la ficha de la tienda", **cand}
-
-    # el precio de la tienda debe coincidir con el que anuncia precioreal
-    if abs(precio - of["precio"]) > max(0.5, of["precio"] * 0.03):
-        return {"error": f"precio distinto: precioreal {of['precio']:.2f} €, "
-                          f"tienda {precio:.2f} €", **cand}
+    # el control de "sin precio" de más arriba ya lo descarta
 
     # el nombre de precioreal a veces omite la plataforma ("Undisputed");
     # si la tienda lo titula más completo, se usa el de la tienda
     nombre = cand["nombre"]
-    try:
-        titulo_tienda = tiendas.titulo_producto(html)
-    except Exception:
-        titulo_tienda = None
     if (titulo_tienda and nombre.lower() in titulo_tienda.lower()
             and len(titulo_tienda) <= len(nombre) + 45):
         nombre = titulo_tienda
