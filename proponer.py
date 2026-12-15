@@ -130,6 +130,18 @@ def _gancho(titulo):
     t = (titulo or "").lower()
     plat = _plataforma(titulo)
 
+    if "juego de mesa" in t or "juegos de mesa" in t:
+        return "Juego de mesa para una tarde en buena compañía."
+    if any(x in t for x in ("pañal", "panal", "dodot", "pampers", "huggies")):
+        return "Pañales del día a día, de los que más se gastan en casa."
+    if "cerveza" in t:
+        return "Cerveza para reponer la nevera a buen precio."
+    if any(x in t for x in ("refresco", "coca-cola", "coca cola", "pepsi", "fanta",
+                            "aquarius", "zumo")):
+        return "Refrescos para tener la nevera llena sin gastar de más."
+    if any(x in t for x in ("café", "cafe", "nespresso", "cápsulas", "capsulas")):
+        return "Café para la cafetera a buen precio."
+
     if any(x in t for x in ("aspirador", "roborock", "roomba", "dreame")):
         if any(x in t for x in ("robot", "roborock", "roomba")):
             return ("Robot aspirador: se encarga de la limpieza él solo y te "
@@ -197,6 +209,12 @@ def _gancho(titulo):
 def _tipo_producto(titulo):
     t = (titulo or "").lower()
     for claves, tipo in (
+            (("juego de mesa", "juegos de mesa"), "juego de mesa"),
+            (("paña", "pana", "dodot", "pampers", "huggies"), "pañales"),
+            (("cerveza",), "cerveza"),
+            (("refresco", "coca-cola", "coca cola", "pepsi", "fanta", "aquarius",
+              "zumo"), "refresco"),
+            (("café", "cafe", "nespresso", "cápsulas", "capsulas"), "café"),
             (("aspirador", "roborock", "roomba", "dreame"), "aspiradora"),
             (("televisor", "smart tv", "bravia", "qled", "qned"), "televisor"),
             (("portátil", "portatil", "notebook", "macbook", "omnibook"), "portátil"),
@@ -222,9 +240,16 @@ def descripcion_gaming(d, chk):
     try:
         import ia as _ia
         if _ia.disponible():
+            rebaja = None
+            ahorro = None
+            if habitual and habitual > precio:
+                rebaja = round((1 - precio / habitual) * 100)
+                ahorro = chollometro.eur(habitual - precio)
             texto_ia = _ia.descripcion(d["titulo"], {
                 "precio": chollometro.eur(precio),
                 "habitual": chollometro.eur(habitual) if habitual else None,
+                "rebaja_pct": rebaja,
+                "ahorro": ahorro,
                 "minimo": (chollometro.eur(v["minimo_2a"])
                            if v.get("minimo_2a") else None),
                 "tienda": tienda,

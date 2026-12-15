@@ -7341,5 +7341,22 @@
   "estado": "pendiente",
   "propuesta": true,
   "chollometro": true
+ },
+ {
+  "id": "ab32a9fe5e2a",
+  "tienda": "fnac",
+  "titulo": "Oppo Reno12 FS 4G",
+  "url": "https://www.fnac.es/OPPO-Reno12FS-6-67-512GB-Naranja-Telefono-movil-Smartphone/a11493113",
+  "precio": 162.47,
+  "precio_anterior": null,
+  "precio_habitual": 254.15,
+  "descuento": null,
+  "categoria": "gaming",
+  "descripcion": "Menuda rebaja tiene ahora mismo este Oppo Reno12 FS 4G en Fnac, quedándose en 162,47 euros frente a los más de 250 que suele costar habitualmente. Es una oportunidad fantástica si andabas buscando renovar el móvil sin gastar un dineral, ya que marca su precio mínimo histórico. Date prisa en echarle un vistazo antes de que vuele.",
+  "imagen": "https://static.fnac-static.com/multimedia/Images/ES/NR/6a/f0/91/9564266/1505-1.jpg",
+  "envio_gratis": false,
+  "fecha": "2026-12-15T12:09:24",
+  "estado": "pendiente",
+  "propuesta": true
  }
 ]

@@ -57,11 +57,21 @@ CATEGORIAS = [
     "tv-y-televisores",
     "aspiradoras",
     "audio-y-hi-fi",
+    # ocio, bebidas y hogar
+    "juegos-y-juegos-de-mesa",
+    "juguetes",
+    "bebidas",
+    "refrescos",
+    "cafe",
+    "panales",
+    "cuidado-infantil-y-bebe",
+    "toallitas-humedas-para-bebe",
+    "supermercado-y-alimentacion",
 ]
 
 MIN_PCT = 15
 MAX_EVALUAR = 12
-PRECIO_MIN = 10
+PRECIO_MIN = 5
 PRECIO_MAX = 2500
 PAGINA_MAX = 24
 
