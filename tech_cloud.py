@@ -37,10 +37,34 @@ import tiendas
 BASE = Path(__file__).resolve().parent
 ESTADO = BASE / "data" / "tech_cloud_estado.json"
 
-TIENDAS_NUBE = {"mediamarkt", "game"}
+TIENDAS_NUBE = {"mediamarkt", "game", "amazon"}
 MIN_ENTRE = 20 * 60
 DIAS_REPETIR = 7
 MAX_EVALUAR = 8
+
+
+def buscar_amazon(cand, precio_ref):
+    """Busca el producto en Amazon con el adaptador de siempre (best-effort).
+    Devuelve (url, titulo, precio, anterior, imagen) o None si no lo encuentra
+    o si Amazon bloquea la petición."""
+    try:
+        deals, _err = finder.buscar_amazon(
+            {"busqueda": "https://www.amazon.es/s?k={q}"}, cand["nombre"])
+    except Exception:
+        return None
+    if not deals:
+        return None
+    for d in deals:
+        try:
+            if abs(d["precio"] - precio_ref) > max(0.6, precio_ref * 0.04):
+                continue
+        except Exception:
+            continue
+        if not duplicados.parecido(cand["nombre"], d.get("titulo") or ""):
+            continue
+        return (d["url"], d.get("titulo") or cand["nombre"], d["precio"],
+                d.get("precio_anterior"), d.get("imagen"))
+    return None
 
 
 def log(msg):
@@ -211,14 +235,23 @@ def main():
             if any(k.startswith(oid) for k in estado["propuestas"]):
                 log(f"repetida: {cand['nombre'][:40]}")
                 continue
-            try:
-                final, html = resolver_enlace(page, of["salida"])
-            except Exception as e:
-                log(f"abrir tienda {cand['nombre'][:30]}: {type(e).__name__}")
-                continue
-            final = limpiar(final)
-            precio = tiendas.precio_html(final, html)
-            anterior = tiendas.precio_anterior(final, html)
+            html = None
+            imagen = None
+            if of["tienda"] == "amazon":
+                res = buscar_amazon(cand, of["precio"])
+                if not res:
+                    log(f"amazon no responde o no lo encuentro: {cand['nombre'][:30]}")
+                    continue
+                final, titulo_amz, precio, anterior, imagen = res
+            else:
+                try:
+                    final, html = resolver_enlace(page, of["salida"])
+                except Exception as e:
+                    log(f"abrir tienda {cand['nombre'][:30]}: {type(e).__name__}")
+                    continue
+                final = limpiar(final)
+                precio = tiendas.precio_html(final, html)
+                anterior = tiendas.precio_anterior(final, html)
             if not precio or abs(precio - of["precio"]) > max(0.5, of["precio"] * 0.03):
                 log(f"precio no coincide {cand['nombre'][:30]}: "
                     f"{precio} vs {of['precio']}")
@@ -232,7 +265,7 @@ def main():
 
             nombre = cand["nombre"]
             try:
-                tt = tiendas.titulo_producto(html)
+                tt = tiendas.titulo_producto(html) if html else None
             except Exception:
                 tt = None
             if tt and nombre.lower() in tt.lower() and len(tt) <= len(nombre) + 45:
@@ -261,7 +294,7 @@ def main():
                 "precio_anterior": anterior,
                 "categoria": "gaming",
                 "envio_gratis": of["envio_gratis"],
-                "imagen": tiendas.imagen_de(html, final),
+                "imagen": tiendas.imagen_de(html, final) if html else imagen,
                 "fecha": datetime.now().isoformat(timespec="seconds"),
             }
             chk = {"ok": True, "motivos": [], "precioreal": v,
