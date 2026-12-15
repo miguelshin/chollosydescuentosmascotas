@@ -29,7 +29,7 @@ DTO_MINIMO_TOP = 10  # % si además está entre los días más baratos
 DIAS_TOP = 3
 DIAS_FRECUENTE = 20  # si fue más barato en tantos días de 90, no es chollo
 DIAS_RECIENTE = 30   # si el mínimo fue tan reciente, no es chollo
-MARGEN_MINIMO = 1.10  # no proponer si está >10% por encima de su mínimo de 2 años
+MARGEN_MINIMO = 1.04  # no proponer si está >4% por encima de su mínimo de 2 años
 _CACHE = {}
 
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
