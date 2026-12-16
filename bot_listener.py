@@ -31,11 +31,14 @@ PENDING = BASE / "data" / "pending.json"
 PROPUESTA = BASE / "data" / "propuesta.json"
 OFFSET = BASE / "data" / "tg_offset.json"
 BUSQUEDA = BASE / "data" / "ultima_busqueda.json"
+VUELOS_ESTADO = BASE / "data" / "vuelos_estado.json"
 LOG = BASE / "data" / "listener.log"
 INTERVALO_BUSQUEDA = 20 * 60
+INTERVALO_VUELOS = 4 * 60 * 60
 HORA_INICIO = 7
 HORA_FIN = 23
 PASADA = {"proc": None}
+VUELOS = {"proc": None, "intento": 0.0}
 _ENERGIA = {"ac": None, "ultimo": 0.0}
 
 
@@ -163,6 +166,37 @@ def quizas_buscar():
             stderr=subprocess.DEVNULL)
     except Exception:
         PASADA["proc"] = None
+
+
+def quizas_vuelos():
+    """Lanza cada 4 h (07:00-23:00) la búsqueda de vuelos baratos en
+    Skyscanner (Madrid y Málaga) en segundo plano."""
+    p = VUELOS.get("proc")
+    if p is not None and p.poll() is None:
+        return
+    ahora = datetime.now()
+    if not (HORA_INICIO <= ahora.hour < HORA_FIN):
+        return
+    if time.time() - VUELOS.get("intento", 0.0) < 1800:
+        return
+    ultimo = None
+    if VUELOS_ESTADO.exists():
+        try:
+            ultimo = datetime.fromisoformat(
+                json.loads(VUELOS_ESTADO.read_text(encoding="utf-8")).get("ultimo"))
+        except Exception:
+            ultimo = None
+    if ultimo and (ahora - ultimo).total_seconds() < INTERVALO_VUELOS:
+        return
+    VUELOS["intento"] = time.time()
+    try:
+        VUELOS["proc"] = subprocess.Popen(
+            [sys.executable, str(BASE / "vuelos.py")], cwd=str(BASE),
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        _log("vuelos: búsqueda en Skyscanner lanzada")
+    except Exception as e:
+        VUELOS["proc"] = None
+        _log(f"vuelos: no se pudo lanzar ({type(e).__name__})")
 
 
 def cfg():
@@ -411,6 +445,7 @@ def main():
     t_ultimo = time.time()
     while True:
         quizas_buscar()
+        quizas_vuelos()
         mantener_despierto()
         ahora = time.time()
         if ahora - t_ultimo > 90:

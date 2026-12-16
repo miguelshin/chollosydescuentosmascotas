@@ -12,10 +12,45 @@ Reglas:
 """
 import re
 import unicodedata
+from datetime import datetime
 
 import puente
 
 TOLERANCIA = 0.05
+DIAS_RECIENTE = 31          # publicación activa con más de esto: ya es "antigua"
+MESES_CORTOS = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
+                "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12}
+
+
+def antiguedad_dias(estado):
+    """Días transcurridos según el texto del estado de una tarjeta.
+    'Publicado hace 6 h' -> 0 · 'hace 4 sem' -> 28 · 'Publicado el 2 nov' -> días."""
+    s = normaliza(estado)
+    m = re.search(r"hace\s+(\d+)\s*(min|hora|h\b|dia|d\b|sem|mes|ano)", s)
+    if m:
+        n = int(m.group(1))
+        u = m.group(2)
+        if u.startswith("min") or u.startswith("hora") or u == "h":
+            return 0
+        if u.startswith("dia") or u == "d":
+            return n
+        if u.startswith("sem"):
+            return n * 7
+        if u.startswith("mes"):
+            return n * 30
+        if u.startswith("ano"):
+            return n * 365
+    m = re.search(r"(?:publicado|actualizado)\s+el\s+(\d{1,2})\s+([a-z]{3})", s)
+    if m and m.group(2) in MESES_CORTOS:
+        ahora = datetime.now()
+        try:
+            fecha = datetime(ahora.year, MESES_CORTOS[m.group(2)], int(m.group(1)))
+            if fecha > ahora:
+                fecha = fecha.replace(year=ahora.year - 1)
+            return (ahora - fecha).days
+        except ValueError:
+            return None
+    return None
 
 
 def normaliza(t):
@@ -166,17 +201,29 @@ def revisar(titulo, precio):
                  if parecido(titulo, o["titulo"])
                  and _plat_compatible(plat_cand, _plataforma_oferta(o))]
     activas = [o for o in parecidas if o["activa"]]
+    for o in activas:
+        o["dias"] = antiguedad_dias(o.get("estado"))
 
     def mismo_precio(o):
         return abs(o["precio"] - precio) <= max(0.6, precio * TOLERANCIA)
 
-    candidatas = sorted(activas, key=lambda o: o["precio"])
+    # Regla de Chollometro: una oferta activa de hace MÁS de un mes con un
+    # precio distinto ya no bloquea (se puede publicar la nueva); la misma
+    # oferta al mismo precio sí es duplicado.
+    def antigua_permitida(o):
+        return (o.get("dias") is not None and o["dias"] > DIAS_RECIENTE
+                and not mismo_precio(o))
+
+    antiguas_permitidas = [o for o in activas if antigua_permitida(o)]
+    bloqueantes = [o for o in activas if not antigua_permitida(o)]
+
+    candidatas = sorted(bloqueantes, key=lambda o: o["precio"])
     duplicado = next((o for o in candidatas if mismo_precio(o)), None)
 
     # ¿la nuestra es más barata que lo que hay activo? (regla de Chollometro:
     # >5% y más de 1 € de diferencia)
     mas_barata = None
-    if activas and not duplicado:
+    if bloqueantes and not duplicado:
         mejor = candidatas[0]
         if (mejor["precio"] - precio) > max(1.0, mejor["precio"] * TOLERANCIA):
             mas_barata = mejor
@@ -188,10 +235,14 @@ def revisar(titulo, precio):
     if duplicado:
         resumen.append(f"ya publicada a {duplicado['precio']:.2f} € en "
                        f"{duplicado['tienda'] or '?'} ({duplicado['estado'] or 'activa'})")
-    elif activas:
-        precios = sorted({o["precio"] for o in activas})
+    elif bloqueantes:
+        precios = sorted({o["precio"] for o in bloqueantes})
         resumen.append("hay ofertas activas a " +
                        ", ".join(f"{p:.2f} €" for p in precios[:4]))
+    elif antiguas_permitidas:
+        o = antiguas_permitidas[0]
+        resumen.append(f"hay una oferta activa antigua ({o['estado']}) a "
+                       f"{o['precio']:.2f} € con otro precio: se puede publicar")
     else:
         viejas = [o for o in parecidas if not o["activa"]]
         if viejas:
@@ -203,7 +254,9 @@ def revisar(titulo, precio):
         "duplicado": bool(duplicado),
         "duplicado_dato": duplicado,
         "ofertas": sorted(parecidas, key=lambda o: (not o["activa"], o["precio"])),
-        "activas": activas[:10],
+        "activas": bloqueantes[:10],
+        "activas_todas": activas[:10],
+        "antiguas_permitidas": antiguas_permitidas[:10],
         "mas_barata": mas_barata,
         "minimo_activo": minimo_activo,
         "minimo_historico": minimo_historico,

@@ -226,8 +226,9 @@ def descubrir(min_pct=MIN_PCT, paginas=2, desde=1):
                 if p["url"] in vistos or not p["precio"]:
                     continue
                 vistos.add(p["url"])
-                if p["en_chollometro"]:
-                    continue
+                # la marca "En Chollometro" de precioreal NO descarta aquí:
+                # puede ser una oferta activa antigua o de otra variante.
+                # Quien decide es el control de duplicados (regla de 1 mes).
                 if (p["pct"] or 0) < min_pct:
                     continue
                 if not (PRECIO_MIN <= p["precio"] <= PRECIO_MAX):

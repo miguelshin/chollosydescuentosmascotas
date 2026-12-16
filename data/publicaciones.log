@@ -74,4 +74,3 @@ Traceback (most recent call last):
     with open(LOG, "a", encoding="utf-8") as f:
          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Miguel\\Documents\\chollosydescuentosmascotas\\chollos\\data\\publicaciones.log'
-OK kiwoko | 30% | True Origins Wild Adult Salmón con arándanos lata para perros

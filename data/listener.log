@@ -15,3 +15,8 @@
 2026-12-16 09:31:28 listener iniciado (PID 27208)
 2026-12-16 09:31:28 mantener despierto: activado (enchufado) -> -2147483648
 2026-12-16 09:36:03 getUpdates error: ConnectionError
+2026-12-16 10:09:47 getUpdates error: ConnectTimeout
+2026-12-16 10:11:58 getUpdates error: ConnectionError
+2026-12-16 10:15:24 getUpdates error: ConnectTimeout
+2026-12-16 10:32:06 listener iniciado (PID 22304)
+2026-12-16 10:32:06 mantener despierto: activado (enchufado) -> -2147483648

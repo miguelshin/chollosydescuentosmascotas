@@ -144,6 +144,11 @@ def revisar(titulo, url, precio, precio_anterior=None, url_precioreal=None,
             res["motivos"].append(
                 f"ya hay ofertas activas de este producto a {precios} y la "
                 f"nuestra no es claramente más barata")
+        elif d.get("antiguas_permitidas"):
+            o = d["antiguas_permitidas"][0]
+            res["notas"].append(
+                f"hay una oferta activa antigua ({o.get('estado')}) a "
+                f"{o['precio']:.2f} € con otro precio: se puede publicar")
         elif d["existe"] and not d["activas"]:
             res["notas"].append("solo hay ofertas terminadas: se puede repetir")
         elif d.get("minimo_historico") and d["minimo_historico"] >= precio * 0.6:
