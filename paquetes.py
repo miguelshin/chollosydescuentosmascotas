@@ -205,4 +205,5 @@ def mejor(lista):
 
 def url(origen, destino, salida, vuelta):
     return (f"https://www.skyscanner.es/paquetes-vacaciones/"
-            f"{origen}/{destino}/{salida.isoformat()}/{vuelta.isoformat()}?adultsv2=1")
+            f"{origen}/{destino}/{salida.isoformat()}/{vuelta.isoformat()}"
+            f"?adultsv2=1&sort=CHEAPEST")

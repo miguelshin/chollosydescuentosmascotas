@@ -186,7 +186,7 @@ def url_paquete(o):
     """Enlace de Skyscanner Paquetes (vuelo + hotel juntos) para esas fechas."""
     return (f"https://www.skyscanner.es/paquetes-vacaciones/"
             f"{o['origen']}/{o['destino']}/{o['salida']}/{o['vuelta']}"
-            f"?adultsv2=1")
+            f"?adultsv2=1&sort=CHEAPEST")
 
 
 def _orden_categorias():
