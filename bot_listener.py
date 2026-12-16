@@ -9,6 +9,7 @@ Escucha los botones del mensaje de propuesta y publica en Chollometro.
 Uso: python bot_listener.py   (dejar en segundo plano)
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -30,15 +31,117 @@ PENDING = BASE / "data" / "pending.json"
 PROPUESTA = BASE / "data" / "propuesta.json"
 OFFSET = BASE / "data" / "tg_offset.json"
 BUSQUEDA = BASE / "data" / "ultima_busqueda.json"
+LOG = BASE / "data" / "listener.log"
 INTERVALO_BUSQUEDA = 20 * 60
 HORA_INICIO = 7
 HORA_FIN = 23
+PASADA = {"proc": None}
+_ENERGIA = {"ac": None, "ultimo": 0.0}
+
+
+def _log(msg):
+    linea = f"{datetime.now():%Y-%m-%d %H:%M:%S} {msg}"
+    try:
+        with open(LOG, "a", encoding="utf-8") as f:
+            f.write(linea + "\n")
+    except Exception:
+        pass
+
+
+def _en_corriente():
+    """True si el portátil está enchufado a la corriente."""
+    try:
+        import ctypes
+
+        class _SPS(ctypes.Structure):
+            _fields_ = [("ACLineStatus", ctypes.c_ubyte),
+                        ("BatteryFlag", ctypes.c_ubyte),
+                        ("BatteryLifePercent", ctypes.c_ubyte),
+                        ("Reserved1", ctypes.c_ubyte),
+                        ("BatteryLifeTime", ctypes.c_ulong),
+                        ("BatteryFullLifeTime", ctypes.c_ulong)]
+
+        st = _SPS()
+        if ctypes.windll.kernel32.GetSystemPowerStatus(ctypes.byref(st)):
+            return st.ACLineStatus == 1
+    except Exception:
+        pass
+    return True
+
+
+def mantener_despierto():
+    """Con el cargador puesto, impide que el portátil entre en suspensión
+    moderna (S0) por inactividad: si no, al apagarse la pantalla el bot deja
+    de recibir los botones. Desenchufado se suelta para no gastar batería."""
+    if sys.platform != "win32":
+        return
+    ahora = time.time()
+    if ahora - _ENERGIA["ultimo"] < 20:
+        return
+    _ENERGIA["ultimo"] = ahora
+    ac = _en_corriente()
+    try:
+        import ctypes
+        ES_CONTINUOUS = 0x80000000
+        ES_SYSTEM_REQUIRED = 0x00000001
+        ES_DISPLAY_REQUIRED = 0x00000002
+        flags = ES_CONTINUOUS | (ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED if ac else 0)
+        r = ctypes.windll.kernel32.SetThreadExecutionState(flags)
+        if _ENERGIA["ac"] != ac:
+            _ENERGIA["ac"] = ac
+            _log(f"mantener despierto: {'activado (enchufado)' if ac else 'soltado (batería)'}"
+                 f" -> {r}")
+    except Exception as e:
+        _log(f"mantener despierto: error {type(e).__name__}")
+
+
+def _pasada_en_marcha():
+    p = PASADA.get("proc")
+    return p is not None and p.poll() is None
+
+
+def parar_pasada():
+    """Corta la búsqueda en segundo plano para atender una publicación."""
+    p = PASADA.get("proc")
+    if p is None or p.poll() is not None:
+        PASADA["proc"] = None
+        return
+    flag = BASE / "data" / "parar_pasada"
+    try:
+        flag.write_text("1", encoding="utf-8")
+    except Exception:
+        pass
+    try:
+        p.wait(timeout=4)
+    except Exception:
+        try:
+            p.terminate()
+            p.wait(timeout=5)
+        except Exception:
+            try:
+                p.kill()
+            except Exception:
+                pass
+    # si murió con algún bloqueo cogido, soltarlo
+    for nombre in ("cdp_lock", "pasada.lock"):
+        try:
+            f = BASE / "data" / nombre
+            if f.exists() and f.read_text(encoding="utf-8").strip() == str(p.pid):
+                f.unlink()
+        except Exception:
+            pass
+    try:
+        flag.unlink(missing_ok=True)
+    except Exception:
+        pass
+    PASADA["proc"] = None
 
 
 def quizas_buscar():
-    """Lanza una pasada de búsqueda cada 20 min (07:00-23:00), de forma
-    secuencial: mientras busca no atiende botones, y viceversa. Así el
-    escáner y la publicación nunca usan Chrome a la vez."""
+    """Lanza una pasada cada 20 min (07:00-23:00) en segundo plano, para
+    seguir atendiendo los botones mientras busca."""
+    if _pasada_en_marcha():
+        return
     ahora = datetime.now()
     if not (HORA_INICIO <= ahora.hour < HORA_FIN):
         return
@@ -54,12 +157,12 @@ def quizas_buscar():
     BUSQUEDA.write_text(json.dumps({"fecha": ahora.isoformat(timespec="seconds")}),
                         encoding="utf-8")
     try:
-        subprocess.run([sys.executable, str(BASE / "vigilar_ofertas.py"), "--una"],
-                       cwd=str(BASE), timeout=20 * 60)
-    except subprocess.TimeoutExpired:
-        pass
+        PASADA["proc"] = subprocess.Popen(
+            [sys.executable, str(BASE / "vigilar_ofertas.py"), "--una"],
+            cwd=str(BASE), stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL)
     except Exception:
-        pass
+        PASADA["proc"] = None
 
 
 def cfg():
@@ -69,6 +172,8 @@ def cfg():
 
 
 def api(token, metodo, **datos):
+    if metodo == "sendMessage":
+        _log("mensaje: " + str(datos.get("text", ""))[:140].replace("\n", " "))
     return requests.post(f"https://api.telegram.org/bot{token}/{metodo}",
                          json=datos, timeout=30)
 
@@ -129,9 +234,33 @@ def verificar_y_publicar(token, chat, oferta_id):
     if not d:
         api(token, "sendMessage", chat_id=chat, text="No encuentro esa oferta.")
         return
+    if d.get("chollometro") or d.get("estado") == "publicada":
+        api(token, "sendMessage", chat_id=chat,
+            text=f"Esa oferta ya está marcada como publicada; no hago nada.\n{d['titulo'][:80]}")
+        return
 
-    # 1) sigue existiendo la página y el precio
-    precio, _ = finder.precio_actual(d["url"])
+    # 1) sigue existiendo la página y el precio. Primero por HTTP; si la
+    #    tienda bloquea la petición (Fnac, Amazon...), con el Chrome del worker,
+    #    igual que hace el buscador.
+    precio = None
+    for intento in range(2):
+        try:
+            precio, _ = finder.precio_actual(d["url"])
+        except Exception:
+            precio = None
+        if not precio:
+            try:
+                import tiendas
+                final, html = tiendas.abrir(d["url"], espera_ms=3000)
+                limpia = tiendas.limpiar(final)
+                precio = (tiendas.precio_html(limpia or "", html)
+                          or tiendas.precio_html(final or "", html))
+            except Exception:
+                precio = None
+        if precio:
+            break
+        time.sleep(2)
+    _log(f"precio comprobado {d['id']}: {precio} (guardado {d['precio']})")
     if not precio:
         api(token, "sendMessage", chat_id=chat,
             text="⚠️ No he podido comprobar el precio. No publico.")
@@ -277,29 +406,48 @@ def main():
             pass
 
     print("escuchando botones...")
+    _log(f"listener iniciado (PID {os.getpid()})")
+    mantener_despierto()
+    t_ultimo = time.time()
     while True:
         quizas_buscar()
+        mantener_despierto()
+        ahora = time.time()
+        if ahora - t_ultimo > 90:
+            _log(f"reanudado tras pausa de {int(ahora - t_ultimo)} s (posible suspensión)")
+        t_ultimo = ahora
         try:
+            # sondeo corto (sin long-poll): si el PC se suspende no queda una
+            # conexión abierta que pueda perder la pulsación al despertar
             r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates",
-                             params={"offset": offset, "timeout": 30}, timeout=45)
+                             params={"offset": offset, "timeout": 0}, timeout=15)
             datos = r.json()
-        except Exception:
-            time.sleep(5)
+        except Exception as e:
+            _log(f"getUpdates error: {type(e).__name__}")
+            time.sleep(2)
             continue
 
-        for upd in datos.get("result", []):
+        updates = datos.get("result", [])
+        for upd in updates:
             offset = upd["update_id"] + 1
             OFFSET.write_text(json.dumps({"offset": offset}), encoding="utf-8")
 
             cq = upd.get("callback_query")
             if not cq:
+                m = upd.get("message") or {}
+                _log(f"update {upd['update_id']}: mensaje '{str(m.get('text') or '')[:60]}'")
                 continue
             data = cq.get("data", "")
-            api(token, "answerCallbackQuery", callback_query_id=cq["id"])
+            _log(f"update {upd['update_id']}: botón '{data}'")
+            try:
+                api(token, "answerCallbackQuery", callback_query_id=cq["id"])
+            except Exception:
+                pass
 
             if data.startswith("pub:"):
                 api(token, "sendMessage", chat_id=chat,
                     text="Comprobando precio y duplicados...")
+                parar_pasada()
                 verificar_y_publicar(token, chat, data.split(":", 1)[1])
             elif data == "otra":
                 proponer.main()
@@ -311,6 +459,9 @@ def main():
                         o["estado"] = "descartada"
                 guardar_ofertas(ofertas)
                 api(token, "sendMessage", chat_id=chat, text="Descartada.")
+
+        if not updates:
+            time.sleep(1.5)
 
 
 if __name__ == "__main__":

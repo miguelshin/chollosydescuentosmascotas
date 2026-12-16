@@ -38,6 +38,7 @@ ESTADO = BASE / "data" / "vigilancia.json"
 PROPUESTA = BASE / "data" / "propuesta.json"
 LOG = BASE / "data" / "vigilancia.log"
 BLOQUEO = BASE / "data" / "pasada.lock"
+PARAR = BASE / "data" / "parar_pasada"
 
 INTERVALO = 20 * 60       # entre búsquedas
 MIN_ENTRE = 20 * 60       # entre propuestas
@@ -48,7 +49,7 @@ SILENCIO_HASTA = 7        # hora a la que vuelve a enviar
 MIN_PCT = 12
 PAGINAS = 2
 MAX_EVALUAR = 300         # sin tope práctico: se envían todas las que pasen el filtro
-PAGINA_MAX = 24           # se recorre el catálogo por tramos y se vuelve a empezar
+PAGINA_MAX = 12           # las páginas profundas tienen muy pocos productos; se rota 1-12
 
 
 def log(msg):
@@ -155,7 +156,12 @@ def pasada(token, chat):
     guardar_estado(estado)
 
     enviadas = 0
+    interrumpida = False
     for cand in cands[:MAX_EVALUAR]:
+        if PARAR.exists():
+            interrumpida = True
+            log("pasada interrumpida para atender una publicación")
+            break
         try:
             v = ofertas_tech.evaluar(cand)
         except Exception as e:
@@ -202,6 +208,9 @@ def pasada(token, chat):
         log(f"propuesta enviada: {v['tienda']} {v['tienda_precio']:.2f} € "
             f"{v['nombre'][:50]}")
 
+    if interrumpida:
+        log(f"pasada interrumpida ({enviadas} propuestas enviadas antes)")
+        return enviadas > 0
     log(f"{enviadas} propuestas enviadas en esta pasada")
     if enviadas == 0:
         avisar(token, chat, "— No se encontró nada que pase el filtro.")
@@ -235,6 +244,11 @@ def main():
     if args.una and not tomar_bloqueo():
         log("ya hay una pasada en marcha: salgo")
         return
+    if args.una:
+        try:
+            PARAR.unlink(missing_ok=True)
+        except Exception:
+            pass
 
     token, chat = proponer.cargar_cfg()
     log(f"vigilante iniciado (cada {INTERVALO // 60} min, máx. 1 propuesta/"
