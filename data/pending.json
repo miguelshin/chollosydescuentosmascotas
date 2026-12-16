@@ -5671,7 +5671,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwc111ff05/images/nath_humedo_gatos_hipoalergenico_sobre_85g_NTH41790_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5697,7 +5697,10 @@
     "precio": 56.97,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 39,
+  "fecha_publicada": "2026-12-16T03:26:45"
  },
  {
   "id": "d9f6726f36e4",
