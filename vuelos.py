@@ -32,6 +32,13 @@ FUENTES = {
     "Madrid (MAD)": "https://www.skyscanner.es/vuelos-desde/mad/vuelos-baratos-de-madrid-barajas-aeropuerto.html",
     "Málaga (AGP)": "https://www.skyscanner.es/vuelos-desde/agp/vuelos-baratos-de-malaga-aeropuerto.html",
 }
+# Palma (PMI) se mira aparte, priorizando verano (junio-septiembre)
+RUTAS_PALMA = {
+    "Madrid (MAD)": ("MAD", "https://www.skyscanner.es/rutas-aereas/mad/pmi/x.html"),
+    "Málaga (AGP)": ("AGP", "https://www.skyscanner.es/rutas-aereas/agp/pmi/x.html"),
+}
+MESES_PALMA = {6, 7, 8, 9}
+CAT_VERANO = ("verano", "Palma en verano (jun-sep, solo ida)")
 CABECERAS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"),
@@ -97,6 +104,9 @@ def parsear(html, origen_pagina):
             continue
         if dias < 2 or dias > 16:
             continue
+        # Palma: solo interesa en verano (junio-septiembre)
+        if m.group(2).upper() == "PMI" and salida.month not in MESES_PALMA:
+            continue
         clave = f"{m.group(1)}|{m.group(2)}|{m.group(3)}|{m.group(4)}"
         if clave in out:
             continue
@@ -122,7 +132,64 @@ def parsear(html, origen_pagina):
     return out
 
 
+def parsear_ruta_palma(html, origen_code):
+    """Ofertas de solo ida hacia Palma (PMI) en verano, de la página de ruta."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    out = {}
+    hoy = date.today()
+    for a in soup.find_all("a", href=True):
+        href = a.get("href") or ""
+        m = re.search(r"/transport/flights/([A-Z]{3})/(PMI)/(\d{8})", href)
+        if not m or m.group(1) != origen_code or re.search(r"/\d{8}/\d{8}", href):
+            continue
+        texto = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        if "por pasajero" not in texto.lower() or "€" not in texto:
+            continue
+        precio = _precio(texto)
+        if not precio:
+            continue
+        try:
+            salida = datetime.strptime(m.group(3), "%Y%m%d").date()
+        except ValueError:
+            continue
+        if salida < date.fromordinal(hoy.toordinal() + 2):
+            continue
+        if salida.month not in MESES_PALMA:
+            continue
+        clave = f"RUTA|{m.group(1)}|PMI|{m.group(3)}|oneway"
+        if clave in out:
+            continue
+        directo = "directo" in texto.lower()
+        aerolinea = None
+        ma = re.search(r"con ([A-Za-zÁÉÍÓÚáéíóúñÑ0-9 .&'-]+?)(?:\.|$)", texto)
+        if ma:
+            aerolinea = ma.group(1).strip()[:30]
+        out[clave] = {
+            "clave": clave,
+            "origen": m.group(1),
+            "destino": "PMI",
+            "ciudad": "Palma de Mallorca",
+            "precio": precio,
+            "salida": salida.isoformat(),
+            "vuelta": None,
+            "dias": None,
+            "solo_ida": True,
+            "directo": directo,
+            "aerolinea": aerolinea,
+            "url": ("https://www.skyscanner.es" + href.split("?")[0]
+                    + "?locale=es-ES&market=ES&currency=EUR"),
+        }
+    return out
+
+
 def categoria_de(o):
+    if o.get("destino") == "PMI":
+        mes = datetime.fromisoformat(o["salida"]).month
+        if mes in MESES_PALMA:
+            return CAT_VERANO
+        return None, None
+    if o.get("solo_ida"):
+        return None, None
     for clave, nombre, dmin, dmax, pmax in CATEGORIAS:
         if dmin <= o["dias"] <= dmax and o["precio"] <= pmax:
             return clave, nombre
@@ -134,16 +201,24 @@ def _fecha_corta(iso):
     return f"{d.day} {list(MESES_CORTOS)[d.month - 1]}"
 
 
+def _orden_categorias():
+    return [(CAT_VERANO[0], CAT_VERANO[1])] + [
+        (c[0], c[1]) for c in CATEGORIAS]
+
+
 def mensaje(origen_nombre, lista):
     lineas = [f"✈️ Vuelos baratos desde {origen_nombre} (Skyscanner)", ""]
-    for cat_clave, cat_nombre, _, _, _ in CATEGORIAS:
+    for cat_clave, cat_nombre in _orden_categorias():
         grupo = [o for o in lista if o.get("_cat") == cat_clave]
         if not grupo:
             continue
         lineas.append(f"{cat_nombre}:")
         for o in grupo:
             extra = []
-            extra.append(f"{_fecha_corta(o['salida'])} → {_fecha_corta(o['vuelta'])}")
+            if o.get("solo_ida") or not o.get("vuelta"):
+                extra.append(f"{_fecha_corta(o['salida'])} · solo ida")
+            else:
+                extra.append(f"{_fecha_corta(o['salida'])} → {_fecha_corta(o['vuelta'])}")
             if o.get("directo"):
                 extra.append("directo")
             if o.get("aerolinea"):
@@ -204,6 +279,21 @@ def una_pasada(seco=False):
         total += len(deals)
         log(f"{origen_nombre}: {len(deals)} ofertas en la página")
 
+    # Palma en verano (junio-septiembre): ofertas de solo ida de su página de ruta
+    for origen_nombre, (codigo, url_ruta) in RUTAS_PALMA.items():
+        try:
+            r = requests.get(url_ruta, headers=CABECERAS, timeout=30)
+            if r.status_code != 200:
+                log(f"Palma verano {origen_nombre}: HTTP {r.status_code}")
+                continue
+            deals = parsear_ruta_palma(r.text, codigo)
+        except Exception as e:
+            log(f"Palma verano {origen_nombre}: error {type(e).__name__}")
+            continue
+        por_origen.setdefault(origen_nombre, {}).update(deals)
+        total += len(deals)
+        log(f"Palma verano {origen_nombre}: {len(deals)} ofertas solo ida")
+
     vistos = estado.setdefault("vistos", {})
     nuevos = {}
     for origen_nombre, deals in por_origen.items():
@@ -232,7 +322,7 @@ def una_pasada(seco=False):
     else:
         for origen_nombre in FUENTES:
             elegidos = []
-            for cat_clave, _, _, _, _ in CATEGORIAS:
+            for cat_clave, _cat_nombre in _orden_categorias():
                 grupo = sorted(nuevos.get((origen_nombre, cat_clave), []),
                                key=lambda x: x["precio"])[:MAX_POR_CATEGORIA]
                 elegidos.extend(grupo)
@@ -240,7 +330,9 @@ def una_pasada(seco=False):
                 continue
             texto = mensaje(origen_nombre, elegidos)
             if enviar(token, chat, texto):
-                for o in elegidos:
+                # se marcan todas las vistas de ese origen: solo se avisa de
+                # los mejores huecos y no se va rellenando con el resto
+                for o in por_origen.get(origen_nombre, {}).values():
                     vistos[o["clave"]] = {"precio": o["precio"],
                                           "visto": ahora.isoformat(timespec="seconds")}
                 log(f"avisado {origen_nombre}: {len(elegidos)} vuelos")
