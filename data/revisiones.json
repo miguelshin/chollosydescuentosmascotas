@@ -53157,5 +53157,260 @@
    "texto": "❌ precioreal no tiene histórico de este producto: no puedo confirmar que sea buena oferta\n• la más barata activa está a 268.99 €; la nuestra es más barata",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/lenovo-idea-tab-11-06e5aadd"
   }
+ },
+ "ef4bda037fb7f670": {
+  "fecha": "2026-12-16T02:04:47",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "5c9d5cc89840955f": {
+  "fecha": "2026-12-16T02:06:19",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "f21549b6f5e9b75e": {
+  "fecha": "2026-12-16T02:07:51",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "dac908ca5e478246": {
+  "fecha": "2026-12-16T02:09:23",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "bff78b58737926d3": {
+  "fecha": "2026-12-16T02:10:56",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "solo baja un 3% respecto al habitual (89.74 €)"
+   ],
+   "notas": [
+    "solo 9 de los últimos 90 días estuvo más barato"
+   ],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "solo baja un 3% respecto al habitual (89.74 €)"
+    ],
+    "notas": [
+     "solo 9 de los últimos 90 días estuvo más barato"
+    ],
+    "habitual_90d": 89.74,
+    "minimo_2a": 77.03,
+    "fecha_minimo": "24 de abril de 2025",
+    "maximo_2a": 99.99,
+    "pct_bajo_habitual": 3,
+    "dias_mas_barato": 9,
+    "mejor_nueva": {
+     "tienda": "goldpet",
+     "condicion": "new",
+     "precio": 86.71,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.69yUa3CUXTsxTzQx5rfO7wfutGBB9ujMaEvhF3QulmY4JHDxZRYippfITqB0y4ig6mrNvIcKodLdqPrrM3WckOmthvgOnFVa_fCNAqHSK_TJ2erLsFNaghOHBRvFIV5OCw_PMZrXAQUnulqBuPsALgyz1SAyaXadxrTsybtX02qruxJyS2X6hi70bSa0Y-F-P5VHs_lwVkJz4AN5rwwS9dO09_sH9gU_DqHVdXTgQS-UFgzjO_KoL1hZTqpm5VbK3EpSC9QT2S0I3U19dn_YooL4Vm2v2FeCD2DbxkgSUxpNKdJk9homPC3FASU"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 86.71,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.69yUa3CUXTsxTzQx5rfO7wfutGBB9ujMaEvhF3QulmY4JHDxZRYippfITqB0y4ig6mrNvIcKodLdqPrrM3WckOmthvgOnFVa_fCNAqHSK_TJ2erLsFNaghOHBRvFIV5OCw_PMZrXAQUnulqBuPsALgyz1SAyaXadxrTsybtX02qruxJyS2X6hi70bSa0Y-F-P5VHs_lwVkJz4AN5rwwS9dO09_sH9gU_DqHVdXTgQS-UFgzjO_KoL1hZTqpm5VbK3EpSC9QT2S0I3U19dn_YooL4Vm2v2FeCD2DbxkgSUxpNKdJk9homPC3FASU"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 99.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.W6c9vzUANVWlVFVSG_aywHocDL_BJdaItrxwDV8eOHHiU-C981c_QZl9aYIM5zfg983sBwB6aQvAb3NvfGKwTzHIAnh-WqL5VkZ415BoO9biti6auoeKsxmyawKO2AFPgJhVjIjyMjGhIO_vpd4m7eD-HN5fYckeUb5tJNelThV9W_svpj67B_D8uNdFCpGaGW2e-KKNZNmUUjcxcjtBwuzGJvIxphYl4BPiF26ZN96NLXUMN-ouILhuJdocrALeAva4L3E07KbSR6tgB4nVng"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 99.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.7KEGiYUOkPMHlgoP5DYbML1rCGvj7OUBa3YcTeM1cxCix3uqxIgD8UAHL9CcurfrtDYaa8TVqxbKvJvyn6CtFKmKUsViej3EA9SDu45v9_PoYYqNN-L6lhU0MoX9b1Y1c1ifvzMlOk14ZKD1l57gxlqxJyUtkjTE6yKWZQLqb31hZJmoCIv7dLkG8WUQP8YvfAtCml-xq8vefuPYh44i5NJjn0WZsHKeHLhCY0vwn_p4NgLr0lRD5uciTi5duNnfoPq8LM_mdfgTYsmp8vzPSbf8cqAJd2u2lTMTdPSepitf0bbf1xvQOQ"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 100.82,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.g7Tgllyt6YP6BBHDemIOHgbqIWrAD2mxjnAdNhMIDpTi-7uQ9zxkcQaAuiB_YmTY2meoUUQfLBWOOETBLLKs6ALPo9kfblHXI6OLgNrlHHtopg5_ki3A8HhXzacRo9iA0fLpY9VQqrZbBRRY2pa_KAlcvugWu3duUJSHxC1Ccj8GQx4o2sSvJQ6tnBed49RhzUHZaXg8r4KxbUND0k3732lEYh48p8P7h_XzKwbIx7PvtKofxP06cAfHfe6_WKRVa53aqXs"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 100.82,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Wh-CYKGZfUqkpx3bflVep76RZNjTibYHo4yqFVnvmDbKfdewOBwgYtCq5lygbRjA01xQacJ8f1-JVL8gJR5Z5ZuKJE-6TEeMpjWk5kTaKwCO8pdNrFecctMEFSoUry5RcSEbm6hAACKbzMYwS_fpSG9pZoyo37P7a4fTmrn9C6sYDEckU6-0peVuO4C_PXLGqW9tJX9PJ6q5PQY9ORgUJpIijhMLsakOhMmzrXx_aqU8i-yeF9LdVy-GTT5EoqTVkW8rtZcRy-JeFe-bb9A6vW1o"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 100.82,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.nDuzHlhB-lsbUNLZN88HdTLkCqjUNCwGJM7hZCXxPcQWl924Johmv9WyboyBnjGruzgFAYlT4ESYbCojkhCFaYQMOKJpjf2G0jpPAApuyGRPT8eSKc5V5HRobKc-gw5XQveLijTbksOoUkPO40DbMxAvNQzd1KgUmog_jSL-iZg2Wb0bumj5v9CcrCAKqTyz1noOUlFt4jXLwYskTAX4ttv04Tz6ZPLEH2B2LDvR1EhqnFKdYuRzjxnMfujyqCaNUw-t490H"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 115.13,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Yv2p5L2g-DoOLGMHak47Sb9yg7J66iH4mY2jnA6XMiX_mNb1fW9fbTtKpj2tW7g0eQdAKVzil0Z7JQ5XFZ2K0f_c4LtkvUDffyerMECsezHQLjNnIt8l8iXTRjcRHX8zyLg7jmTqZqb5Xd-gtFK4qcA4B2lEM2bt6gduGSfuCxeuMAfXVRp08OzHXI-Eyz1KGZBK8H8N7fU0wIk8ubp3MUff5YjutzeS5L2j14vC1-jjW_nUCCpndtsLXTKMQrwehm4NELYnGhhiu3xBYdh2tt8DA9bjSKqI9plDODCNgjLobHgczzOsUA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 123.75,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.DIFSTNGcspTUXH4h8ULVzcBmPPfzSLTCUmmSIuChFf-SStHHlGThsPlF5LAsppuwcuLb85oUgrtVEWquzmFHXHAJLXi-V7bWLOg3Qdec2gH4mm_VQLij421VXrWGoj3XtOxJGh-2hop7NMKxQpJsDEWpA4FcYIl_JFBKdMgN_WYAQdDxNx3JuYAnyKCQHghALGTV_yXtpRtuTT1NSUUFfC9-wkh-H6DQh4BBwTs_E4abc4ZMmSEjW2H9jwHZdAgooJrOw1a2"
+     },
+     {
+      "tienda": "manomano",
+      "condicion": "new",
+      "precio": 124.9,
+      "envio_gratis": true,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.8LWdbeahP7hBLl9oX-e0nN7ixl-YT7b2IPZE_BIOVe9P9YwcG_Ps17fidGIyJBAfdBkFxUs5Y7mX8lxjJYnak4Gfp1bmIMeFqwMiFczfm6AuZ5YC2pM2EGSW6P17cXBylCTn_ASQVcs9qhTAao3MYs0iKwQy82EMsEsp-RXXPhMLY-6MSMuLvf09uclCJ1pcy_WAF5IJJt89b1LHlBgPbugiDaL4dFW66IgBIUf4wwJWLXcEmGOYVGi4crnhnUm4cTvWLbJZgUkvwc7CQuUH4vweiPFgiqbj1G2Sss-kU_gN"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 125.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.u2H72V2TQJsoEzIaJmS1mJ97U3iK6okvaicgSkmKR4b2AtOT7eGjMTStwsbpkj8Kyr19x0cRgAblvt6t4l0_b6jN9KmbLGz2JWg-sa1BELY8yQQSX1U4Awb0TQrTKC_bPM-nVbsGvUcBrkRuKCms0fKj8b_UgFuycbXnfUKhnsvSzwhhO72EjcTjg7nXwFmle7x0hwXJ3ap9iyeXV3Mj7dVYBuYxCQvkyEzm9bZsHhaeO06PYT_fx3V9dAkwfckajpuu2U42QQm7J4QURP3py6Vj2PZJVdwMh6O3eADMZ3vIQwGnw2JCPot1bD8aQPI"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 135.16,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.kn6V_l2AZMGvPoG_UyPmy__uNDx1NziOn55PWGG8B9cebxVJWYuzpCS2uiwmujWEJWy9GmLsC1GASFiJzlrCP6e0J0wAc-aIoW2lyOaad_GKC5L7ElDNaNKO41cFvSU2PlGERPI6XvakibYBhJSsNoPUiQFYIqcCVFLmQsV96xVSUKzeHQ9xbxxRQ6SgRMZ0UBm6xVsRXS1W3bJJdjiOQAi6JY_0FJjPZz8JVjbGzRPWBXz9Vu-0C6xQCcimk_gqfNs9lNEq"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 179.98,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.6yhzhEQUCaQOLLBrs9HEetxldRVC4as39ManL1eP2NyfCwSOE4N5yPD5n24cLTXRQbWPmEIng5zQH94KbWCgqNtAdxtvSMpGHFJSPEaxcjbnhHPGvJPTgHP6p3Y04CR9FSexgsZkiUkHrnQGu5vzqQjSkSDUh-0Gtj1HROkvDLvzC7RXoVMTUmWm1jbEdYNWZSX7TJyhBGXrp2ApQuDzjOG5egBrjfSmaYEr1wuTTOIYBT_77g6lhzQ7phGUncNKfwKz_4fOWw9ju8VdOHsdCiQW2g4B8hm4OCGA-8Tbkb4DRv7abYkpYuDj1no2c_gksG7yB6qW1U_1St0fDNPmHlDdKg0h8yqGbw"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ solo baja un 3% respecto al habitual (89.74 €)\n• solo 9 de los últimos 90 días estuvo más barato",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/acana-adult-dog-pienso-para-perros-adultos-e857f1fd"
+  }
+ },
+ "e8a43c1215ba233d": {
+  "fecha": "2026-12-16T02:12:28",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "96ecf0be609d2e37": {
+  "fecha": "2026-12-16T02:13:59",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "5cb52df7af574482": {
+  "fecha": "2026-12-16T02:15:31",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {},
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
  }
 }
