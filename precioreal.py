@@ -253,7 +253,8 @@ def veredicto(url, precio, tienda=None, relajar_reciente=False):
         recent.sort()
         d, p_hist = recent[0]
         cuando = "ayer" if d == 1 else f"hace {d} días"
-        msg = f"ya costó {p_hist:.2f} € {cuando} (casi lo mismo): es su precio habitual"
+        msg = (f"ya costó {p_hist:.2f} € {cuando} según el histórico reciente: "
+               f"no es una bajada nueva")
         if relajar_reciente:
             nota(msg + " · pero no está activa en Chollometro desde hace más de una semana")
         else:

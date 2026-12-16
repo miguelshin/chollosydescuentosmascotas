@@ -56,13 +56,18 @@ def antiguedad_dias(estado):
 def normaliza(t):
     s = unicodedata.normalize("NFD", (t or "").lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
-    return re.sub(r"[^a-z0-9 ]", " ", s)
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    # "Collector's/Collectors" en inglés = "Coleccionista" en español
+    s = re.sub(r"\bcollectors?\b", "coleccionista", s)
+    return s
 
 
 GENERICAS = {"nintendo", "switch", "playstation", "sony", "microsoft", "xbox",
              "juego", "juegos", "para", "con", "del", "los", "las", "the",
-             "edicion", "fisica", "fisico", "nuevo", "nueva", "consola",
+             "edicion", "edition", "fisica", "fisico", "nuevo", "nueva", "consola",
              "version", "standard", "estandar", "unidad", "pack"}
+EDICIONES = {"coleccionista", "deluxe", "ultimate", "complete", "completa",
+             "premium", "gold", "legendary", "definitiva"}
 
 
 def palabras(t):
@@ -82,6 +87,9 @@ def parecido(a, b):
         return False
     na, nb = _num_modelo(a), _num_modelo(b)
     if na and nb and not (na & nb):
+        return False
+    # una edición coleccionista/deluxe no es el juego estándar (ni al revés)
+    if (pa & EDICIONES) != (pb & EDICIONES):
         return False
     comunes = pa & pb
     return len(comunes) / min(len(pa), len(pb)) >= 0.7
@@ -197,9 +205,27 @@ def revisar(titulo, precio):
     q = " ".join(utiles[:3])
     ofertas = buscar(q)
     plat_cand = plataforma(titulo)
-    parecidas = [o for o in ofertas
-                 if parecido(titulo, o["titulo"])
-                 and _plat_compatible(plat_cand, _plataforma_oferta(o))]
+
+    def _filtrar(lista):
+        return [o for o in lista
+                if parecido(titulo, o["titulo"])
+                and _plat_compatible(plat_cand, _plataforma_oferta(o))]
+
+    parecidas = _filtrar(ofertas)
+    # si con 3 palabras no sale nada, probar con la palabra más distintiva
+    # (p. ej. "Outbound Collectors Edition" -> "Outbound")
+    if not parecidas and len(utiles) > 1:
+        try:
+            extra = buscar(utiles[0])
+        except Exception:
+            extra = []
+        vistos = {(o.get("url"), o.get("precio")) for o in ofertas}
+        for o in extra:
+            clave = (o.get("url"), o.get("precio"))
+            if clave not in vistos:
+                ofertas.append(o)
+                vistos.add(clave)
+        parecidas = _filtrar(ofertas)
     activas = [o for o in parecidas if o["activa"]]
     for o in parecidas:
         o["dias"] = antiguedad_dias(o.get("estado"))

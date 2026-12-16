@@ -197,6 +197,7 @@ def pasada(token, chat):
             "precio": v["tienda_precio"],
             "precio_anterior": v["tienda_anterior"],
             "categoria": "gaming",
+            "videojuego": cand.get("categoria") in JUEGOS,
             "envio_gratis": v.get("envio_gratis"),
             "imagen": v.get("imagen"),
             "fecha": datetime.now().isoformat(timespec="seconds"),

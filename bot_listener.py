@@ -235,6 +235,16 @@ def descargar_pending_github():
         print("no se pudo sincronizar:", type(e).__name__)
 
 
+def _es_videojuego(d):
+    """¿La oferta es un videojuego? Se guarda al proponerla; si no, se deduce."""
+    if d.get("videojuego") is not None:
+        return bool(d.get("videojuego"))
+    t = (d.get("titulo") or "").lower()
+    return any(x in t for x in ("nintendo switch", "switch 2", "ps5", "ps4",
+                                "playstation", "xbox", "nintendo", "videojuego",
+                                "juego para"))
+
+
 MOTIVOS = {
     "ya_existe_mismo_precio": "hay una oferta activa al mismo precio en Chollometro",
     "duplicada": "Chollometro la detecta como duplicada",
@@ -309,7 +319,8 @@ def verificar_y_publicar(token, chat, oferta_id):
         chk = revisar.revisar(d["titulo"], d["url"], float(d["precio"]),
                               d.get("precio_anterior"),
                               categoria=d.get("categoria"),
-                              usar_cache_min=revisar.CACHE_MIN)
+                              usar_cache_min=revisar.CACHE_MIN,
+                              videojuego=_es_videojuego(d))
     except Exception as e:
         api(token, "sendMessage", chat_id=chat,
             text=f"⚠️ No puedo comprobar duplicados ({type(e).__name__}). No publico.")

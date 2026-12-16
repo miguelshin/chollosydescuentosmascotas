@@ -59,3 +59,12 @@
 2026-12-16 13:24:39 getUpdates error: ConnectionError
 2026-12-16 13:26:06 listener iniciado (PID 3640)
 2026-12-16 13:26:06 mantener despierto: activado (enchufado) -> -2147483648
+2026-12-16 13:32:10 update 102028123: botón 'pub:8a586a4a7dd6'
+2026-12-16 13:32:10 mensaje: Comprobando precio y duplicados...
+2026-12-16 13:32:12 precio comprobado 8a586a4a7dd6: 54.9 (guardado 54.9)
+2026-12-16 13:32:18 mensaje: ⛔ No la publico: ❌ ya costó 54.90 € ayer (casi lo mismo): es su precio habitual
+2026-12-16 13:35:38 listener iniciado (PID 17948)
+2026-12-16 13:35:38 mantener despierto: activado (enchufado) -> -2147483648
+2026-12-16 13:35:42 mensaje: Comprobando precio y duplicados...
+2026-12-16 13:35:45 precio comprobado 8a586a4a7dd6: 54.9 (guardado 54.9)
+2026-12-16 13:36:31 mensaje: ✅ Publicada y enviada a moderación: Outbound Collectors Edition Nintendo Switch  🔗 https://www.chollometro.com/ofertas/outbound-collectors-e

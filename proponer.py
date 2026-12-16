@@ -369,6 +369,7 @@ def enviar(d, chk, token, chat):
         "descuento": round((1 - d["precio"] / d["precio_anterior"]) * 100)
         if d.get("precio_anterior") else None,
         "categoria": d.get("categoria") or "mascotas",
+        "videojuego": bool(d.get("videojuego")),
         "descripcion": guardar["descripcion"],
         "imagen": d.get("imagen"),
         "envio_gratis": bool(d.get("envio_gratis")),
