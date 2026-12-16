@@ -5435,10 +5435,13 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwadbb1f09/images/CHnew_Felix-Party-Mix-Grill-Bocaditos-para-gatos_FLX12183087_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
-  "formato": "60 g"
+  "formato": "60 g",
+  "publicada": true,
+  "mensaje_id": 40,
+  "fecha_publicada": "2026-12-16T04:39:04"
  },
  {
   "id": "741ec205e3b5",
