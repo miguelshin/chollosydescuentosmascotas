@@ -5629,7 +5629,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwe5298fcf/images/alimento_humedo_true_origins_wild_salmon_TRU40345.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5655,7 +5655,10 @@
     "precio": 132.04,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 44,
+  "fecha_publicada": "2026-12-16T09:01:51"
  },
  {
   "id": "d8bf74c667e9",
