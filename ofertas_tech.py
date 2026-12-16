@@ -103,6 +103,44 @@ def _condicion_usada(html):
     return None
 
 
+def _motivo_descarte(html):
+    """Reacondicionado, usado, outlet o pocas unidades: no proponer."""
+    cond = _condicion_usada(html)
+    if cond:
+        return f"la tienda lo vende como reacondicionado/2ª Vida ({cond}): no es nuevo"
+    html = html or ""
+    m = re.search(r'"availability"\s*:\s*"([^"]+)"', html)
+    if m and re.search(r"OutOfStock|SoldOut|Discontinued|LimitedAvailability", m.group(1)):
+        return f"disponibilidad {m.group(1).rsplit('/', 1)[-1]}"
+    try:
+        soup = BeautifulSoup(html, "html.parser")
+        for s in soup.find_all(["script", "style", "noscript"]):
+            s.decompose()
+        texto = re.sub(r"\s+", " ", soup.get_text(" ", strip=True)).lower()
+    except Exception:
+        texto = ""
+    malos = [
+        (r"estado\s*:\s*(?:reacondicionado|renovado|usado|de\s+segunda\s+mano|de\s+exposici[oó]n)",
+         "reacondicionado/usado"),
+        (r"producto\s+(?:reacondicionado|renovado|usado|de\s+exposici[oó]n|de\s+segunda\s+mano)",
+         "reacondicionado/usado"),
+        (r"art[ií]culo\s+(?:reacondicionado|usado|de\s+exposici[oó]n|de\s+segunda\s+mano)",
+         "reacondicionado/usado"),
+        (r"(?:producto|art[ií]culo)\s+de\s+outlet", "outlet"),
+        (r"últimas?\s+unidades?", "últimas unidades"),
+        (r"última\s+unidad", "última unidad"),
+        (r"s[oó]lo\s+quedan?\s+\d+", "pocas unidades"),
+        (r"quedan?\s+(?:solo\s+|s[oó]lo\s+)?\d+\s+unidades?", "pocas unidades"),
+        (r"pocas\s+unidades", "pocas unidades"),
+        (r"menos\s+de\s+\d+\s+unidades", "pocas unidades"),
+        (r"stock\s+limitado", "stock limitado"),
+    ]
+    for pat, motivo in malos:
+        if re.search(pat, texto):
+            return f"descarte por {motivo}"
+    return None
+
+
 CATEGORIAS = [
     # gaming
     "videojuegos",
@@ -230,12 +268,11 @@ def _validar_oferta(cand, of):
     precio = tiendas.precio_html(final, html)
     anterior = tiendas.precio_anterior(final, html)
 
-    # la ficha debe ser un producto NUEVO: si la tienda lo vende reacondicionado
-    # o de segunda mano (Fnac 2ª Vida, etc.), no se propone como oferta normal
-    cond = _condicion_usada(html)
-    if cond:
-        return {"error": f"la tienda lo vende como {cond} "
-                         f"(reacondicionado/2ª Vida): no es nuevo", **cand}
+    # producto NUEVO y con stock normal: fuera reacondicionados/2ª Vida,
+    # outlet, segunda mano, últimas unidades o stock limitado
+    motivo_descarte = _motivo_descarte(html)
+    if motivo_descarte:
+        return {"error": motivo_descarte, **cand}
 
     # el título de la ficha debe corresponder al producto (evita páginas raras)
     try:
