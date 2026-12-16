@@ -237,6 +237,24 @@ def veredicto(url, precio, tienda=None):
             nota(f"cerca de su mínimo de 2 años ({minimo:.2f} €"
                  + (f", {f['fecha_minimo']}" if f["fecha_minimo"] else "") + ")")
 
+    # --- ¿es un "mínimo" que en realidad es su precio habitual? ---
+    # Si hace poco (≤30 días) ya estuvo a un precio casi igual (≤6% más),
+    # los moderadores lo rechazan como "es su precio habitual" aunque hoy
+    # figure como mínimo de 2 años. Ej.: Lenovo IdeaPad Flex 5 14ABR8 a
+    # 559,93 €, que ya estaba a 559,93 € el día anterior y a 577,69 € hacía 8 días.
+    recent = []
+    for fecha_txt, p_hist in (f.get("historial") or []):
+        d = _dias_desde(fecha_txt)
+        if d is None or d <= 0:
+            continue
+        if d <= DIAS_RECIENTE and p_hist <= precio * 1.06:
+            recent.append((d, p_hist))
+    if recent:
+        recent.sort()
+        d, p_hist = recent[0]
+        cuando = "ayer" if d == 1 else f"hace {d} días"
+        no(f"ya costó {p_hist:.2f} € {cuando} (casi lo mismo): es su precio habitual")
+
     # --- coherencia con la tienda concreta ---
     if tienda:
         iguales = [o for o in f["ofertas"]
