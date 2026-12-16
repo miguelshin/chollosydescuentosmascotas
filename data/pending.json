@@ -7071,11 +7071,14 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwfeb10b07/images/comida_humeda_gatos_purina_one_junior_ONE12364499_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-13T21:35:26",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "anterior_estimado": true,
   "canal": "nicho",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "publicada": true,
+  "mensaje_id": 41,
+  "fecha_publicada": "2026-12-16T05:37:18"
  },
  {
   "id": "a3c951661364",
