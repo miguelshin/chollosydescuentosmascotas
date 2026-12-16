@@ -182,6 +182,13 @@ def _fecha_corta(iso):
     return f"{d.day} {list(MESES_CORTOS)[d.month - 1]}"
 
 
+def url_paquete(o):
+    """Enlace de Skyscanner Paquetes (vuelo + hotel juntos) para esas fechas."""
+    return (f"https://www.skyscanner.es/paquetes-vacaciones/"
+            f"{o['origen']}/{o['destino']}/{o['salida']}/{o['vuelta']}"
+            f"?adultsv2=1")
+
+
 def _orden_categorias():
     return [(CAT_VERANO[0], CAT_VERANO[1])] + [
         (c[0], c[1]) for c in CATEGORIAS]
@@ -207,7 +214,7 @@ def mensaje(origen_nombre, lista):
                     extra.append(f"vuelo+hotel est. {o['precio'] + o['hotel_total']:.0f} €")
             lineas.append(f"• {o['ciudad']} ({o['destino']}): {o['precio']:.0f} € · "
                           + " · ".join(extra))
-            lineas.append("  " + o["url"])
+            lineas.append("  🔗 Vuelo + hotel: " + url_paquete(o))
         lineas.append("")
     return "\n".join(lineas).strip()
 
