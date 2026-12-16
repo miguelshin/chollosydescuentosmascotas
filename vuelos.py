@@ -25,7 +25,7 @@ import yaml
 from bs4 import BeautifulSoup
 
 import sky
-import hoteles
+import paquetes
 
 BASE = Path(__file__).resolve().parent
 ESTADO = BASE / "data" / "vuelos_estado.json"
@@ -208,12 +208,18 @@ def mensaje(origen_nombre, lista):
                 extra.append("directo")
             if o.get("aerolinea"):
                 extra.append(o["aerolinea"])
-            if o.get("hotel_noche"):
-                extra.append(f"hotel desde {o['hotel_noche']:.0f} €/noche")
-                if o.get("hotel_total"):
-                    extra.append(f"vuelo+hotel est. {o['precio'] + o['hotel_total']:.0f} €")
-            lineas.append(f"• {o['ciudad']} ({o['destino']}): {o['precio']:.0f} € · "
-                          + " · ".join(extra))
+            lineas.append(f"• {o['ciudad']} ({o['destino']}): vuelo solo "
+                          f"{o['precio']:.0f} € · " + " · ".join(extra))
+            pq = o.get("paquete")
+            if pq:
+                est = f"{pq['estrellas']}★ " if pq.get("estrellas") else ""
+                sc = f" ({pq['score']}/5)" if pq.get("score") else ""
+                comida = pq.get("comida") or ""
+                agente = pq.get("agente") or ""
+                lineas.append(f"  🏨 {pq['hotel']} {est}{sc} · vuelo+hotel "
+                              f"{pq['precio']:.0f} €"
+                              + (f" · {agente}" if agente else "")
+                              + (f" · {comida}" if comida else ""))
             lineas.append("  🔗 Vuelo + hotel: " + url_paquete(o))
         lineas.append("")
     return "\n".join(lineas).strip()
@@ -319,16 +325,15 @@ def una_pasada(seco=False):
                 elegidos.extend(grupo)
             if not elegidos:
                 continue
-            # hoteles en Skyscanner para las mismas fechas (estimación vuelo+hotel)
+            # paquete real de Skyscanner: hotel concreto + precio total
             for o in elegidos:
                 try:
-                    h = hoteles.precio(o.get("ciudad", ""), o.get("destino", ""),
-                                       o["salida"], o["vuelta"])
+                    d1 = datetime.strptime(o["salida"], "%Y-%m-%d").date()
+                    d2 = datetime.strptime(o["vuelta"], "%Y-%m-%d").date()
+                    o["paquete"] = paquetes.mejor(
+                        paquetes.buscar(o["origen"], o["destino"], d1, d2))
                 except Exception:
-                    h = None
-                if h:
-                    o["hotel_noche"] = h["noche"]
-                    o["hotel_total"] = h["total"]
+                    o["paquete"] = None
             texto = mensaje(origen_nombre, elegidos)
             if enviar(token, chat, texto):
                 # se marcan todas las vistas de ese origen: solo se avisa de
