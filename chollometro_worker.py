@@ -29,6 +29,13 @@ RES = BASE / "data" / "cdp_result.json"
 PERFIL.mkdir(parents=True, exist_ok=True)
 
 ultimo = 0
+# al arrancar, no re-ejecutar la última orden que quedó en el fichero
+# (podría ser un flujo_auto con publicar=True ya procesado antes de reiniciar)
+if CMD.exists():
+    try:
+        ultimo = int(json.loads(CMD.read_text(encoding="utf-8")).get("id", 0))
+    except Exception:
+        pass
 
 MESES_ES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
             "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9,
@@ -507,16 +514,19 @@ with sync_playwright() as p:
                         page.wait_for_timeout(800)
 
                         page.get_by_role("button", name="Siguiente").first.click(timeout=6000)
-                        page.wait_for_timeout(2500)     # galería
+                        page.wait_for_timeout(3500)     # galería
                         imagenes_antes = page.evaluate(
                             "() => document.querySelectorAll("
                             "'.threadSubmission-gallery--thumbnail img').length")
                         imagen_anadida = False
-                        if orden.get("imagen") and not imagenes_antes:
+                        # la imagen viene en el candidato (cand["imagen"]); se
+                        # admite también en la orden por compatibilidad
+                        imagen_url = cand.get("imagen") or orden.get("imagen")
+                        if imagen_url and not imagenes_antes:
                             try:
                                 campo = page.locator('input[name="url"]').first
                                 campo.click(timeout=5000)
-                                campo.type(orden["imagen"], delay=8)
+                                campo.type(imagen_url, delay=8)
                                 page.wait_for_timeout(900)
                                 page.locator(
                                     'button[data-t="uploadImgViaUrl"]'
@@ -533,15 +543,15 @@ with sync_playwright() as p:
                             if not imagen_anadida:
                                 try:
                                     import requests as _rq
-                                    ext = ".png" if ".png" in orden["imagen"].lower() else ".jpg"
+                                    ext = ".png" if ".png" in imagen_url.lower() else ".jpg"
                                     ruta = BASE / "data" / f"img_subida_{int(time.time())}{ext}"
-                                    resp = _rq.get(orden["imagen"], timeout=25,
+                                    resp = _rq.get(imagen_url, timeout=25,
                                                    headers={"User-Agent": "Mozilla/5.0"})
                                     if resp.status_code == 200 and len(resp.content) > 1500:
                                         ruta.write_bytes(resp.content)
-                                        page.set_input_files(
-                                            'input[type="file"][name="files[]"]',
-                                            str(ruta))
+                                        page.locator(
+                                            'input[type="file"]'
+                                        ).first.set_input_files(str(ruta))
                                         page.wait_for_timeout(5000)
                                         imagen_anadida = page.evaluate(
                                             "() => document.querySelectorAll("
