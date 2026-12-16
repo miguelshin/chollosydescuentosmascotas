@@ -88,7 +88,7 @@ def tienda_de(url):
 
 
 def revisar(titulo, url, precio, precio_anterior=None, url_precioreal=None,
-            categoria=None, usar_cache_min=0):
+            categoria=None, usar_cache_min=0, videojuego=False):
     """
     Devuelve dict:
       ok        -> bool, se puede proponer
@@ -106,7 +106,7 @@ def revisar(titulo, url, precio, precio_anterior=None, url_precioreal=None,
     """
     precio = float(precio)
     tienda = tienda_de(url)
-    clave = _clave(url, precio)
+    clave = _clave(url, precio) + (":juego" if videojuego else "")
 
     if usar_cache_min:
         guardado = _leer_cache(clave, usar_cache_min)
@@ -155,6 +155,14 @@ def revisar(titulo, url, precio, precio_anterior=None, url_precioreal=None,
             res["notas"].append(
                 f"ya se ha publicado antes (mínimo {d['minimo_historico']:.2f} €)")
 
+    # ---------- 1b. Videojuegos: ¿lleva más de una semana sin estar
+    # activo en Chollometro y no hay ninguna oferta activa suya? ----------
+    ausente_semana = False
+    if d:
+        hay_activa = bool(d.get("activas") or d.get("antiguas_permitidas"))
+        ult = d.get("ultima_terminada_dias")
+        ausente_semana = (not hay_activa) and (ult is None or ult > 7)
+
     # ---------- 2. ¿Es buena oferta? ----------
     if url_precioreal:
         hallados = [{"nombre": titulo, "url": url_precioreal}]
@@ -175,7 +183,9 @@ def revisar(titulo, url, precio, precio_anterior=None, url_precioreal=None,
 
     if hallados:
         try:
-            v = precioreal.veredicto(elegido["url"], precio, tienda)
+            v = precioreal.veredicto(
+                elegido["url"], precio, tienda,
+                relajar_reciente=bool(videojuego and ausente_semana))
         except Exception as e:
             v = {"buena": False, "motivos": [f"error leyendo precioreal: {e}"],
                  "notas": []}

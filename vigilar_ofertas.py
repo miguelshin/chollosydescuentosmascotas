@@ -178,7 +178,8 @@ def pasada(token, chat):
         try:
             chk = revisar.revisar(v["nombre"], v["url_tienda"],
                                   v["tienda_precio"], v["tienda_anterior"],
-                                  url_precioreal=v["ficha"], categoria="gaming")
+                                  url_precioreal=v["ficha"], categoria="gaming",
+                                  videojuego=(cand.get("categoria") in JUEGOS))
         except Exception as e:
             log(f"revisar {v['nombre'][:40]}: {type(e).__name__}")
             continue

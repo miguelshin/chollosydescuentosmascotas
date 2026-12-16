@@ -29,3 +29,33 @@
 2026-12-16 11:16:37 getUpdates error: ConnectionError
 2026-12-16 11:17:06 getUpdates error: ConnectionError
 2026-12-16 11:18:08 getUpdates error: ConnectionError
+2026-12-16 11:57:23 getUpdates error: ConnectionError
+2026-12-16 12:04:15 getUpdates error: ConnectTimeout
+2026-12-16 12:04:30 getUpdates error: ConnectionError
+2026-12-16 12:12:53 getUpdates error: ConnectionError
+2026-12-16 12:13:40 getUpdates error: ConnectionError
+2026-12-16 12:14:16 getUpdates error: ConnectionError
+2026-12-16 12:15:31 getUpdates error: ConnectionError
+2026-12-16 12:16:46 getUpdates error: ConnectionError
+2026-12-16 12:18:17 getUpdates error: ConnectionError
+2026-12-16 12:22:20 getUpdates error: ConnectTimeout
+2026-12-16 12:31:43 getUpdates error: ConnectTimeout
+2026-12-16 12:34:01 getUpdates error: ConnectionError
+2026-12-16 12:40:41 getUpdates error: ConnectionError
+2026-12-16 12:40:56 getUpdates error: ConnectionError
+2026-12-16 12:51:51 getUpdates error: ConnectionError
+2026-12-16 12:53:12 getUpdates error: ConnectionError
+2026-12-16 13:00:32 getUpdates error: ConnectTimeout
+2026-12-16 13:02:18 getUpdates error: ConnectionError
+2026-12-16 13:04:22 getUpdates error: ConnectionError
+2026-12-16 13:05:22 getUpdates error: ConnectionError
+2026-12-16 13:05:35 getUpdates error: ConnectionError
+2026-12-16 13:08:11 getUpdates error: ConnectionError
+2026-12-16 13:11:09 getUpdates error: ConnectTimeout
+2026-12-16 13:15:13 getUpdates error: ConnectionError
+2026-12-16 13:15:24 getUpdates error: ConnectionError
+2026-12-16 13:18:29 getUpdates error: ConnectionError
+2026-12-16 13:19:23 getUpdates error: ConnectionError
+2026-12-16 13:24:39 getUpdates error: ConnectionError
+2026-12-16 13:26:06 listener iniciado (PID 3640)
+2026-12-16 13:26:06 mantener despierto: activado (enchufado) -> -2147483648

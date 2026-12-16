@@ -167,7 +167,7 @@ def ficha(url):
     }
 
 
-def veredicto(url, precio, tienda=None):
+def veredicto(url, precio, tienda=None, relajar_reciente=False):
     """
     ¿Es buena oferta? Devuelve dict con:
       buena   -> bool
@@ -253,7 +253,11 @@ def veredicto(url, precio, tienda=None):
         recent.sort()
         d, p_hist = recent[0]
         cuando = "ayer" if d == 1 else f"hace {d} días"
-        no(f"ya costó {p_hist:.2f} € {cuando} (casi lo mismo): es su precio habitual")
+        msg = f"ya costó {p_hist:.2f} € {cuando} (casi lo mismo): es su precio habitual"
+        if relajar_reciente:
+            nota(msg + " · pero no está activa en Chollometro desde hace más de una semana")
+        else:
+            no(msg)
 
     # --- coherencia con la tienda concreta ---
     if tienda:

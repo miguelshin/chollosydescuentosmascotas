@@ -40,7 +40,7 @@ def antiguedad_dias(estado):
             return n * 30
         if u.startswith("ano"):
             return n * 365
-    m = re.search(r"(?:publicado|actualizado)\s+el\s+(\d{1,2})\s+([a-z]{3})", s)
+    m = re.search(r"(?:publicado|actualizado|termino)\s+el\s+(\d{1,2})\s+([a-z]{3})", s)
     if m and m.group(2) in MESES_CORTOS:
         ahora = datetime.now()
         try:
@@ -201,8 +201,11 @@ def revisar(titulo, precio):
                  if parecido(titulo, o["titulo"])
                  and _plat_compatible(plat_cand, _plataforma_oferta(o))]
     activas = [o for o in parecidas if o["activa"]]
-    for o in activas:
+    for o in parecidas:
         o["dias"] = antiguedad_dias(o.get("estado"))
+    dias_terminadas = [o["dias"] for o in parecidas
+                       if not o["activa"] and o.get("dias") is not None]
+    ultima_terminada_dias = min(dias_terminadas) if dias_terminadas else None
 
     def mismo_precio(o):
         return abs(o["precio"] - precio) <= max(0.6, precio * TOLERANCIA)
@@ -257,6 +260,7 @@ def revisar(titulo, precio):
         "activas": bloqueantes[:10],
         "activas_todas": activas[:10],
         "antiguas_permitidas": antiguas_permitidas[:10],
+        "ultima_terminada_dias": ultima_terminada_dias,
         "mas_barata": mas_barata,
         "minimo_activo": minimo_activo,
         "minimo_historico": minimo_historico,

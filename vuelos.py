@@ -25,6 +25,7 @@ import yaml
 from bs4 import BeautifulSoup
 
 import sky
+import hoteles
 
 BASE = Path(__file__).resolve().parent
 ESTADO = BASE / "data" / "vuelos_estado.json"
@@ -200,6 +201,10 @@ def mensaje(origen_nombre, lista):
                 extra.append("directo")
             if o.get("aerolinea"):
                 extra.append(o["aerolinea"])
+            if o.get("hotel_noche"):
+                extra.append(f"hotel desde {o['hotel_noche']:.0f} €/noche")
+                if o.get("hotel_total"):
+                    extra.append(f"vuelo+hotel est. {o['precio'] + o['hotel_total']:.0f} €")
             lineas.append(f"• {o['ciudad']} ({o['destino']}): {o['precio']:.0f} € · "
                           + " · ".join(extra))
             lineas.append("  " + o["url"])
@@ -307,6 +312,16 @@ def una_pasada(seco=False):
                 elegidos.extend(grupo)
             if not elegidos:
                 continue
+            # hoteles en Skyscanner para las mismas fechas (estimación vuelo+hotel)
+            for o in elegidos:
+                try:
+                    h = hoteles.precio(o.get("ciudad", ""), o.get("destino", ""),
+                                       o["salida"], o["vuelta"])
+                except Exception:
+                    h = None
+                if h:
+                    o["hotel_noche"] = h["noche"]
+                    o["hotel_total"] = h["total"]
             texto = mensaje(origen_nombre, elegidos)
             if enviar(token, chat, texto):
                 # se marcan todas las vistas de ese origen: solo se avisa de
