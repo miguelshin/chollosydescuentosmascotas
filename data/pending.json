@@ -5629,7 +5629,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwe5298fcf/images/alimento_humedo_true_origins_wild_salmon_TRU40345.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "aprobada",
+  "estado": "pendiente",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5655,10 +5655,7 @@
     "precio": 132.04,
     "promo": "¡Pack ahorro!"
    }
-  ],
-  "publicada": true,
-  "mensaje_id": 43,
-  "fecha_publicada": "2026-12-16T08:17:48"
+  ]
  },
  {
   "id": "d8bf74c667e9",
@@ -7465,5 +7462,24 @@
   "estado": "rechazada",
   "propuesta": true,
   "chollometro": true
+ },
+ {
+  "id": "7ca227532063",
+  "tienda": "fnac",
+  "titulo": "Sony BRAVIA X75WL 50\" (Reacondicionado)",
+  "url": "https://www.fnac.es/TV-LED-50-Sony-KD-50X75WL-4K-UHD-HDR-Smart-Tv-TV-TV-LED/a10170466",
+  "precio": 179.8,
+  "precio_anterior": null,
+  "precio_habitual": 549.0,
+  "descuento": null,
+  "categoria": "gaming",
+  "descripcion": "¿Buscas una tele grande para el salón sin gastar mucho? Este Sony BRAVIA X75WL de 50 pulgadas (KD-50X75WL) tiene 4K UHD, HDR y Google TV por 179,80 €, un 67 % menos que su precio habitual de 549 €. Eso sí, es una unidad reacondicionada de Fnac 2ª Vida en estado «Perfecto estado», con garantía de un año y envío de 15,99 € (unos 196 € en total).",
+  "imagen": "https://static.fnac-static.com/multimedia/Images/ES/NR/a2/d8/7f/8378530/1505-1.jpg",
+  "envio_gratis": false,
+  "fecha": "2026-12-16T09:18:50",
+  "estado": "publicada",
+  "propuesta": true,
+  "chollometro": true,
+  "chollometro_url": "https://www.chollometro.com/ofertas/sony-bravia-x75wl-50-reacondicionado-2119028"
  }
 ]

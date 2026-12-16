@@ -22,6 +22,7 @@ Uso:
     python ofertas_tech.py --min 12 --paginas 3
 """
 import argparse
+import json
 import re
 import unicodedata
 from datetime import datetime
@@ -56,6 +57,51 @@ def _titulo_coincide(nombre, titulo_tienda):
         if any(len(w) >= 4 and w in ca for w in b):
             return True
     return False
+
+
+def _pulgadas(texto):
+    """Tamaño en pulgadas si aparece como 50'', 50\" o 'pulgadas' (no 6,73\")."""
+    m = re.search(r"""(?<![\d.,])(\d{2,3})\s*(?:''|"|”|″|pulgadas|pulg\.?)""",
+                  texto or "", re.I)
+    return int(m.group(1)) if m else None
+
+
+def _pulgadas_ficha(url):
+    """Pulgadas que indica la URL de la ficha de precioreal (variante o modelo)."""
+    s = (url or "").lower()
+    m = re.search(r"/(\d{2,3})-pulgadas(?:[/?#]|$)", s)
+    if m:
+        return int(m.group(1))
+    m = re.search(r"(?:kd|ke|xr|tx|un|qn|bravia)[-_]?(\d{2,3})[a-z]", s)
+    return int(m.group(1)) if m else None
+
+
+def _condicion_usada(html):
+    """Devuelve UsedCondition/RefurbishedCondition si la ficha de la tienda es
+    de segunda mano o reacondicionada (p. ej. Fnac 2ª Vida)."""
+    try:
+        soup = BeautifulSoup(html or "", "html.parser")
+        for b in soup.find_all("script", type="application/ld+json"):
+            try:
+                d = json.loads(b.string or "")
+            except Exception:
+                continue
+            for it in (d if isinstance(d, list) else [d]):
+                if not isinstance(it, dict) or it.get("@type") != "Product":
+                    continue
+                offs = it.get("offers") or []
+                if isinstance(offs, dict):
+                    offs = [offs]
+                for of in offs:
+                    c = str(of.get("itemCondition") or "")
+                    for malo in ("UsedCondition", "RefurbishedCondition",
+                                 "DamagedCondition"):
+                        if malo in c:
+                            return malo
+    except Exception:
+        pass
+    return None
+
 
 CATEGORIAS = [
     # gaming
@@ -184,11 +230,23 @@ def _validar_oferta(cand, of):
     precio = tiendas.precio_html(final, html)
     anterior = tiendas.precio_anterior(final, html)
 
+    # la ficha debe ser un producto NUEVO: si la tienda lo vende reacondicionado
+    # o de segunda mano (Fnac 2ª Vida, etc.), no se propone como oferta normal
+    cond = _condicion_usada(html)
+    if cond:
+        return {"error": f"la tienda lo vende como {cond} "
+                         f"(reacondicionado/2ª Vida): no es nuevo", **cand}
+
     # el título de la ficha debe corresponder al producto (evita páginas raras)
     try:
         titulo_tienda = tiendas.titulo_producto(html) or ""
     except Exception:
         titulo_tienda = ""
+    pulg_tienda = _pulgadas(titulo_tienda)
+    pulg_ficha = _pulgadas_ficha(cand["url"])
+    if pulg_ficha and pulg_tienda and pulg_ficha != pulg_tienda:
+        return {"error": f"variante distinta: ficha {pulg_ficha}\" "
+                         f"vs tienda {pulg_tienda}\"", **cand}
     if titulo_tienda and not _titulo_coincide(cand["nombre"], titulo_tienda):
         return {"error": f"título de tienda no coincide: {titulo_tienda[:45]}",
                 **cand}
@@ -222,6 +280,10 @@ def _validar_oferta(cand, of):
             and nombre.lower() in titulo_tienda.lower()
             and len(titulo_tienda) <= len(nombre) + 45):
         nombre = titulo_tienda
+
+    # añadir las pulgadas al título si la tienda las da y el nombre no las trae
+    if pulg_tienda and _pulgadas(nombre) is None:
+        nombre = f'{nombre} {pulg_tienda}"'
 
     return {
         **cand,

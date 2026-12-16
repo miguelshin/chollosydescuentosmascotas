@@ -310,8 +310,8 @@ def verificar_y_publicar(token, chat, oferta_id):
         habitual = d.get("precio_habitual") or d.get("precio_anterior")
         cand = {
             "url": chollometro.url_limpia(d["url"]),
-            "titulo": f"{d['titulo'][:95]} por {chollometro.eur(d['precio'])} €"
-                      f" en {proponer.nombre_tienda(d['tienda'])}",
+            # solo el nombre del producto (sin precio ni tienda), como pide Chollometro
+            "titulo": d["titulo"][:125],
             "actual": chollometro.eur(d["precio"]),
             "habitual": chollometro.eur(habitual) if habitual else "",
             "descripcion": d.get("descripcion") or chollometro.descripcion(d),
