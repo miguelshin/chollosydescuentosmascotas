@@ -42,13 +42,35 @@ PALMA_PRECIO_MAX = 150.0
 CAT_VERANO = ("verano", "Palma en verano (ida y vuelta, jun-sep)")
 # Reglas de avisos:
 #   - paquete vuelo+hotel "económico": hasta 90 €/día por persona (160 €/día en destinos exóticos)
-#   - aviso de solo vuelo: únicamente si el vuelo ida y vuelta baja de 100 €
+#   - aviso de solo vuelo en destinos normales: únicamente si el ida y vuelta baja de 100 €
+#   - destinos exóticos/largo radio (Corea, Bangkok, Japón, Maldivas, Filipinas,
+#     Polinesia Francesa, Argentina...): se permiten vuelos baratos sin hotel
+#     (hasta VUELO_EXOTICO_MAX) y también paquetes con hotel barato
 VUELO_SOLO_MAX = 100.0
+VUELO_EXOTICO_MAX = 1200.0
 PAQUETE_MAX_DIA = 90.0
 PAQUETE_MAX_DIA_EXOTICO = 160.0
-EXOTICOS = {"ICN", "BKK", "NRT", "HND", "KIX", "DPS", "HKT", "SGN", "HAN", "KUL",
-            "SIN", "PEK", "PVG", "HKG", "DEL", "BOM", "CMB", "MLE", "CUN", "PUJ",
-            "MEX", "HAV", "MRU", "SEZ", "ZNZ", "CPT", "JNB", "SYD", "MEL", "AKL"}
+EXOTICOS = {
+    # Corea del Sur
+    "ICN", "GMP", "PUS",
+    # Tailandia (Bangkok y otras)
+    "BKK", "DMK", "HKT", "CNX",
+    # Japón
+    "NRT", "HND", "KIX", "ITM", "NGO", "FUK", "CTS", "OKA",
+    # Maldivas
+    "MLE",
+    # Islas Filipinas
+    "MNL", "CEB", "DVO", "ILO", "KLO",
+    # Polinesia Francesa
+    "PPT", "BOB", "RFP", "MOZ", "HUH",
+    # Argentina
+    "EZE", "AEP", "COR", "MDZ", "IGR", "BRC", "ROS", "SLA", "NQN", "USH",
+    # Otros destinos exóticos / largo radio
+    "DPS", "SGN", "HAN", "KUL", "SIN", "PEK", "PVG", "HKG", "TPE",
+    "DEL", "BOM", "CMB", "KTM", "CUN", "PUJ", "MEX", "HAV", "BOG",
+    "LIM", "SCL", "GRU", "GIG", "EZE", "MRU", "SEZ", "ZNZ", "CPT",
+    "JNB", "NBO", "SYD", "MEL", "AKL", "NAN", "PPT",
+}
 CABECERAS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"),
@@ -353,7 +375,8 @@ def una_pasada(seco=False):
                     pq = o.get("paquete")
                     pq_eco = bool(pq and pq["precio"] <= dias * (
                         PAQUETE_MAX_DIA_EXOTICO if exotico else PAQUETE_MAX_DIA))
-                    vuelo_eco = o["precio"] < VUELO_SOLO_MAX
+                    vuelo_eco = (o["precio"] <= VUELO_EXOTICO_MAX if exotico
+                                 else o["precio"] < VUELO_SOLO_MAX)
                     if not pq_eco:
                         o["paquete"] = None
                     if pq_eco or vuelo_eco:
