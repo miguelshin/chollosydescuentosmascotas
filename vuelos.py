@@ -40,6 +40,15 @@ PALMA = {"Madrid (MAD)": "MAD", "Málaga (AGP)": "AGP"}
 MESES_PALMA = {6, 7, 8, 9}
 PALMA_PRECIO_MAX = 150.0
 CAT_VERANO = ("verano", "Palma en verano (ida y vuelta, jun-sep)")
+# Reglas de avisos:
+#   - paquete vuelo+hotel "económico": hasta 90 €/día por persona (160 €/día en destinos exóticos)
+#   - aviso de solo vuelo: únicamente si el vuelo ida y vuelta baja de 100 €
+VUELO_SOLO_MAX = 100.0
+PAQUETE_MAX_DIA = 90.0
+PAQUETE_MAX_DIA_EXOTICO = 160.0
+EXOTICOS = {"ICN", "BKK", "NRT", "HND", "KIX", "DPS", "HKT", "SGN", "HAN", "KUL",
+            "SIN", "PEK", "PVG", "HKG", "DEL", "BOM", "CMB", "MLE", "CUN", "PUJ",
+            "MEX", "HAV", "MRU", "SEZ", "ZNZ", "CPT", "JNB", "SYD", "MEL", "AKL"}
 CABECERAS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"),
@@ -327,19 +336,31 @@ def una_pasada(seco=False):
             elegidos = []
             for cat_clave, _cat_nombre in _orden_categorias():
                 grupo = sorted(nuevos.get((origen_nombre, cat_clave), []),
-                               key=lambda x: x["precio"])[:MAX_POR_CATEGORIA]
-                elegidos.extend(grupo)
-            if not elegidos:
-                continue
-            # paquete real de Skyscanner: hotel concreto + precio total
-            for o in elegidos:
-                try:
+                               key=lambda x: x["precio"])
+                aceptados = 0
+                for o in grupo:
+                    if aceptados >= MAX_POR_CATEGORIA:
+                        break
                     d1 = datetime.strptime(o["salida"], "%Y-%m-%d").date()
                     d2 = datetime.strptime(o["vuelta"], "%Y-%m-%d").date()
-                    o["paquete"] = paquetes.mejor(
-                        paquetes.buscar(o["origen"], o["destino"], d1, d2))
-                except Exception:
-                    o["paquete"] = None
+                    try:
+                        o["paquete"] = paquetes.mejor(
+                            paquetes.buscar(o["origen"], o["destino"], d1, d2))
+                    except Exception:
+                        o["paquete"] = None
+                    dias = max(1, (d2 - d1).days)
+                    exotico = o["destino"] in EXOTICOS
+                    pq = o.get("paquete")
+                    pq_eco = bool(pq and pq["precio"] <= dias * (
+                        PAQUETE_MAX_DIA_EXOTICO if exotico else PAQUETE_MAX_DIA))
+                    vuelo_eco = o["precio"] < VUELO_SOLO_MAX
+                    if not pq_eco:
+                        o["paquete"] = None
+                    if pq_eco or vuelo_eco:
+                        elegidos.append(o)
+                        aceptados += 1
+            if not elegidos:
+                continue
             texto = mensaje(origen_nombre, elegidos)
             if enviar(token, chat, texto):
                 # se marcan todas las vistas de ese origen: solo se avisa de
