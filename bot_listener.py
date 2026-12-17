@@ -177,7 +177,7 @@ def quizas_vuelos():
     ahora = datetime.now()
     if not (HORA_INICIO <= ahora.hour < HORA_FIN):
         return
-    if time.time() - VUELOS.get("intento", 0.0) < 1800:
+    if time.time() - VUELOS.get("intento", 0.0) < 600:
         return
     ultimo = None
     if VUELOS_ESTADO.exists():

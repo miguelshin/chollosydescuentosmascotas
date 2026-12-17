@@ -260,6 +260,7 @@ def una_pasada(seco=False):
 
     por_origen = {}
     total = 0
+    fuentes_ok = 0
     for origen_nombre, url in FUENTES.items():
         try:
             r = requests.get(url, headers=CABECERAS, timeout=30)
@@ -272,7 +273,12 @@ def una_pasada(seco=False):
             continue
         por_origen[origen_nombre] = deals
         total += len(deals)
+        fuentes_ok += 1
         log(f"{origen_nombre}: {len(deals)} ofertas en la página")
+
+    if fuentes_ok == 0:
+        log("sin conexión con Skyscanner: no se marca como consultado, se reintentará")
+        return
 
     # Palma en verano: ida y vuelta real con la API de búsqueda de Skyscanner
     try:

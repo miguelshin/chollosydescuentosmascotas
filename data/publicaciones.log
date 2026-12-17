@@ -74,9 +74,3 @@ Traceback (most recent call last):
     with open(LOG, "a", encoding="utf-8") as f:
          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Miguel\\Documents\\chollosydescuentosmascotas\\chollos\\data\\publicaciones.log'
-OK kiwoko | 30% | True Origins Wild Adult Salmón con arándanos lata para perros
-OK kiwoko | 25% | Nath Veterinary Diets Adult Hypoallergenic Sobre para gatos
-OK kiwoko | 25% | Felix Party Mix Grill Bocaditos para gatos
-OK tiendanimal | 25% | Purina One Junior Salmón sobre en salsa para gatos
-OK kiwoko | 25% | Felix Party Mix Original Bocaditos para gatos
-OK kiwoko | 25% | Nova Clean Marsella Arena Aglomerante Perfumada para Gatos
