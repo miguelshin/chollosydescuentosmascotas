@@ -4735,7 +4735,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw49853475/images/higiene_gatos_nova_clean_lecho_arena_aglomerante_marsella_NCL70326_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -4771,7 +4771,10 @@
     "precio": 29.67,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 50,
+  "fecha_publicada": "2026-12-17T01:13:29"
  },
  {
   "id": "21d331d92d07",
