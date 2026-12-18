@@ -83,7 +83,7 @@ CATEGORIAS = [
     ("semana", "Una semana (5-9 días)", 5, 9, 110),
     ("larga", "10-16 días", 10, 16, 500),
 ]
-MAX_POR_CATEGORIA = 2     # cuántas ofertas nuevas mostrar por categoría y origen
+MAX_POR_CATEGORIA = 1     # la mejor oferta por categoría y origen en cada pasada
 MESES_CORTOS = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
                 "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12}
 
@@ -369,7 +369,7 @@ def una_pasada(seco=False):
                 grupo = sorted(nuevos.get((origen_nombre, cat_clave), []),
                                key=lambda x: x["precio"])
                 aceptados = 0
-                for o in grupo:
+                for o in grupo[:1]:
                     if aceptados >= MAX_POR_CATEGORIA:
                         break
                     d1 = datetime.strptime(o["salida"], "%Y-%m-%d").date()
@@ -379,6 +379,7 @@ def una_pasada(seco=False):
                             paquetes.buscar(o["origen"], o["destino"], d1, d2))
                     except Exception:
                         o["paquete"] = None
+                    time.sleep(5)   # no saturar la API de paquetes de Skyscanner
                     dias = max(1, (d2 - d1).days)
                     exotico = o["destino"] in EXOTICOS
                     pq = o.get("paquete")

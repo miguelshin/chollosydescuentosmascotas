@@ -32,13 +32,16 @@ PROPUESTA = BASE / "data" / "propuesta.json"
 OFFSET = BASE / "data" / "tg_offset.json"
 BUSQUEDA = BASE / "data" / "ultima_busqueda.json"
 VUELOS_ESTADO = BASE / "data" / "vuelos_estado.json"
+GRATIS_ESTADO = BASE / "data" / "gratis_estado.json"
 LOG = BASE / "data" / "listener.log"
 INTERVALO_BUSQUEDA = 20 * 60
 INTERVALO_VUELOS = 4 * 60 * 60
+INTERVALO_GRATIS = 2 * 60 * 60
 HORA_INICIO = 7
 HORA_FIN = 23
 PASADA = {"proc": None}
 VUELOS = {"proc": None, "intento": 0.0}
+GRATIS = {"proc": None, "intento": 0.0}
 _ENERGIA = {"ac": None, "ultimo": 0.0}
 
 
@@ -197,6 +200,36 @@ def quizas_vuelos():
     except Exception as e:
         VUELOS["proc"] = None
         _log(f"vuelos: no se pudo lanzar ({type(e).__name__})")
+
+
+def quizas_gratis():
+    """Cada 2 h (07:00-23:00) busca juegos gratis nuevos en Epic y Steam."""
+    p = GRATIS.get("proc")
+    if p is not None and p.poll() is None:
+        return
+    ahora = datetime.now()
+    if not (HORA_INICIO <= ahora.hour < HORA_FIN):
+        return
+    if time.time() - GRATIS.get("intento", 0.0) < 600:
+        return
+    ultimo = None
+    if GRATIS_ESTADO.exists():
+        try:
+            ultimo = datetime.fromisoformat(
+                json.loads(GRATIS_ESTADO.read_text(encoding="utf-8")).get("ultimo"))
+        except Exception:
+            ultimo = None
+    if ultimo and (ahora - ultimo).total_seconds() < INTERVALO_GRATIS:
+        return
+    GRATIS["intento"] = time.time()
+    try:
+        GRATIS["proc"] = subprocess.Popen(
+            [sys.executable, str(BASE / "gratis.py")], cwd=str(BASE),
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        _log("gratis: búsqueda de juegos gratis lanzada")
+    except Exception as e:
+        GRATIS["proc"] = None
+        _log(f"gratis: no se pudo lanzar ({type(e).__name__})")
 
 
 def cfg():
@@ -457,6 +490,7 @@ def main():
     while True:
         quizas_buscar()
         quizas_vuelos()
+        quizas_gratis()
         mantener_despierto()
         ahora = time.time()
         if ahora - t_ultimo > 90:
