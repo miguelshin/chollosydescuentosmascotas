@@ -3880,7 +3880,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwd12a52f4/images/higiene_gatos_cats_best_lecho_vegetal_JRS10205_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3916,7 +3916,10 @@
     "precio": 70.54,
     "promo": "-20% Dto."
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 59,
+  "fecha_publicada": "2026-12-18T17:26:50"
  },
  {
   "id": "8a9c9606018c",
