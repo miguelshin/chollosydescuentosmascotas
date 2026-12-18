@@ -174,3 +174,140 @@
 2026-12-17 11:32:10 getUpdates error: ConnectionError
 2026-12-17 12:04:00 getUpdates error: ConnectTimeout
 2026-12-17 12:08:21 getUpdates error: ConnectTimeout
+2026-12-17 12:11:28 getUpdates error: ConnectionError
+2026-12-17 12:11:47 getUpdates error: ConnectTimeout
+2026-12-17 12:24:03 getUpdates error: ConnectionError
+2026-12-17 12:36:58 getUpdates error: ConnectionError
+2026-12-17 13:01:14 getUpdates error: ConnectionError
+2026-12-17 13:04:01 getUpdates error: ConnectionError
+2026-12-17 13:07:34 getUpdates error: ConnectTimeout
+2026-12-17 13:07:49 vuelos: búsqueda en Skyscanner lanzada
+2026-12-17 13:14:49 getUpdates error: ConnectTimeout
+2026-12-17 13:15:21 getUpdates error: ConnectTimeout
+2026-12-17 13:15:46 getUpdates error: ConnectionError
+2026-12-17 13:16:04 getUpdates error: ConnectionError
+2026-12-17 13:16:52 getUpdates error: ConnectionError
+2026-12-17 13:17:03 getUpdates error: ConnectionError
+2026-12-17 13:18:50 getUpdates error: ConnectionError
+2026-12-17 13:37:02 getUpdates error: ConnectionError
+2026-12-17 13:38:15 getUpdates error: ConnectionError
+2026-12-17 13:42:17 getUpdates error: ConnectTimeout
+2026-12-17 13:51:01 getUpdates error: ConnectionError
+2026-12-17 13:59:11 getUpdates error: ConnectTimeout
+2026-12-17 14:00:15 getUpdates error: ConnectTimeout
+2026-12-17 14:03:38 getUpdates error: ConnectTimeout
+2026-12-17 14:03:57 getUpdates error: ConnectionError
+2026-12-17 14:05:33 getUpdates error: ConnectTimeout
+2026-12-17 14:07:22 getUpdates error: ConnectTimeout
+2026-12-17 14:10:33 getUpdates error: ConnectionError
+2026-12-17 14:11:33 getUpdates error: ConnectionError
+2026-12-17 14:12:10 getUpdates error: ConnectionError
+2026-12-17 14:12:41 getUpdates error: ConnectionError
+2026-12-17 14:15:24 getUpdates error: ConnectionError
+2026-12-17 14:16:30 getUpdates error: ConnectionError
+2026-12-17 14:17:59 getUpdates error: ConnectionError
+2026-12-17 14:27:52 getUpdates error: ConnectTimeout
+2026-12-17 14:29:14 getUpdates error: ConnectionError
+2026-12-17 14:30:21 getUpdates error: ConnectionError
+2026-12-17 14:30:36 getUpdates error: ConnectionError
+2026-12-17 14:35:01 getUpdates error: ConnectTimeout
+2026-12-17 14:43:42 getUpdates error: ConnectTimeout
+2026-12-17 14:45:36 getUpdates error: ConnectionError
+2026-12-17 14:48:29 getUpdates error: ConnectionError
+2026-12-17 14:53:10 getUpdates error: ConnectionError
+2026-12-17 14:53:41 getUpdates error: ConnectTimeout
+2026-12-17 14:57:53 getUpdates error: ConnectionError
+2026-12-17 15:02:22 getUpdates error: ConnectionError
+2026-12-17 15:03:44 getUpdates error: ConnectTimeout
+2026-12-17 15:04:34 getUpdates error: ConnectionError
+2026-12-17 15:06:09 getUpdates error: ConnectionError
+2026-12-17 15:06:40 getUpdates error: ConnectionError
+2026-12-17 15:07:57 getUpdates error: ConnectionError
+2026-12-17 15:08:27 getUpdates error: ConnectTimeout
+2026-12-17 15:10:34 getUpdates error: ConnectionError
+2026-12-17 15:14:30 getUpdates error: ConnectionError
+2026-12-17 15:15:00 getUpdates error: ConnectTimeout
+2026-12-17 15:18:24 getUpdates error: ConnectionError
+2026-12-17 15:19:00 getUpdates error: ConnectionError
+2026-12-17 15:20:52 getUpdates error: ConnectionError
+2026-12-17 15:22:58 getUpdates error: ConnectionError
+2026-12-17 15:24:36 getUpdates error: ConnectTimeout
+2026-12-17 15:26:14 getUpdates error: ConnectTimeout
+2026-12-17 15:27:07 getUpdates error: ConnectionError
+2026-12-17 15:28:15 getUpdates error: ConnectionError
+2026-12-17 15:28:32 getUpdates error: ConnectTimeout
+2026-12-17 15:32:44 getUpdates error: ConnectionError
+2026-12-17 15:35:33 getUpdates error: ConnectionError
+2026-12-17 15:36:49 getUpdates error: ConnectionError
+2026-12-17 15:38:29 getUpdates error: ConnectionError
+2026-12-17 15:44:22 getUpdates error: ConnectionError
+2026-12-17 15:47:22 getUpdates error: ConnectionError
+2026-12-17 15:55:01 getUpdates error: ConnectionError
+2026-12-17 16:03:35 getUpdates error: ConnectTimeout
+2026-12-17 16:05:28 getUpdates error: ConnectionError
+2026-12-17 16:06:00 getUpdates error: ConnectTimeout
+2026-12-17 16:06:17 getUpdates error: ConnectTimeout
+2026-12-17 16:06:25 getUpdates error: ConnectionError
+2026-12-17 16:06:53 getUpdates error: ConnectionError
+2026-12-17 16:07:53 getUpdates error: ConnectionError
+2026-12-17 16:10:26 getUpdates error: ConnectionError
+2026-12-17 16:10:32 getUpdates error: ConnectionError
+2026-12-17 16:10:45 getUpdates error: ConnectionError
+2026-12-17 16:12:06 getUpdates error: ConnectionError
+2026-12-17 16:12:35 getUpdates error: ConnectionError
+2026-12-17 16:14:01 getUpdates error: ConnectionError
+2026-12-17 16:14:17 getUpdates error: ConnectionError
+2026-12-17 16:14:46 getUpdates error: ConnectionError
+2026-12-17 16:15:58 getUpdates error: ConnectionError
+2026-12-17 16:16:23 getUpdates error: ConnectionError
+2026-12-17 16:18:02 getUpdates error: ConnectionError
+2026-12-17 19:10:03 vuelos: búsqueda en Skyscanner lanzada
+2026-12-17 19:10:03 mantener despierto: soltado (batería) -> -2147483645
+2026-12-17 19:10:03 reanudado tras pausa de 9856 s (posible suspensión)
+2026-12-17 19:11:47 reanudado tras pausa de 103 s (posible suspensión)
+2026-12-17 19:11:47 getUpdates error: ConnectionError
+2026-12-17 19:11:49 getUpdates error: ConnectionError
+2026-12-17 19:11:51 getUpdates error: ConnectionError
+2026-12-17 19:27:38 reanudado tras pausa de 947 s (posible suspensión)
+2026-12-17 19:27:38 getUpdates error: ConnectionError
+2026-12-18 12:06:19 getUpdates error: ConnectionError
+2026-12-18 12:06:21 vuelos: búsqueda en Skyscanner lanzada
+2026-12-18 12:06:21 mantener despierto: activado (enchufado) -> -2147483648
+2026-12-18 12:06:21 reanudado tras pausa de 59916 s (posible suspensión)
+2026-12-18 12:06:21 getUpdates error: ConnectionError
+2026-12-18 12:06:23 getUpdates error: ConnectionError
+2026-12-18 12:07:22 getUpdates error: ConnectionError
+2026-12-18 12:10:01 getUpdates error: ConnectionError
+2026-12-18 12:16:16 getUpdates error: ConnectionError
+2026-12-18 12:20:19 getUpdates error: ConnectionError
+2026-12-18 12:36:22 vuelos: búsqueda en Skyscanner lanzada
+2026-12-18 13:04:07 getUpdates error: ConnectionError
+2026-12-18 13:04:31 getUpdates error: ConnectTimeout
+2026-12-18 13:12:07 getUpdates error: ConnectTimeout
+2026-12-18 13:14:01 getUpdates error: ConnectionError
+2026-12-18 13:16:23 getUpdates error: ConnectionError
+2026-12-18 13:20:03 getUpdates error: ConnectionError
+2026-12-18 13:35:27 getUpdates error: ConnectionError
+2026-12-18 14:00:30 getUpdates error: ConnectionError
+2026-12-18 14:04:48 getUpdates error: ConnectionError
+2026-12-18 14:06:33 getUpdates error: ConnectionError
+2026-12-18 14:06:58 getUpdates error: ConnectTimeout
+2026-12-18 14:09:40 getUpdates error: ConnectionError
+2026-12-18 14:10:18 getUpdates error: ConnectionError
+2026-12-18 14:10:52 getUpdates error: ConnectionError
+2026-12-18 14:12:08 getUpdates error: ConnectionError
+2026-12-18 14:13:43 getUpdates error: ConnectTimeout
+2026-12-18 14:25:35 getUpdates error: ConnectionError
+2026-12-18 14:29:01 getUpdates error: ConnectionError
+2026-12-18 14:32:39 mantener despierto: soltado (batería) -> -2147483645
+2026-12-18 14:32:50 getUpdates error: ConnectionError
+2026-12-18 14:32:52 getUpdates error: ConnectionError
+2026-12-18 14:32:54 getUpdates error: ConnectionError
+2026-12-18 16:00:48 reanudado tras pausa de 5274 s (posible suspensión)
+2026-12-18 20:31:40 getUpdates error: ConnectionError
+2026-12-18 20:31:42 vuelos: búsqueda en Skyscanner lanzada
+2026-12-18 20:31:42 mantener despierto: activado (enchufado) -> -2147483648
+2026-12-18 20:31:42 reanudado tras pausa de 16251 s (posible suspensión)
+2026-12-18 20:34:56 getUpdates error: ConnectionError
+2026-12-18 20:44:16 getUpdates error: ConnectionError
+2026-12-18 20:46:11 getUpdates error: ConnectTimeout

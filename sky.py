@@ -167,16 +167,32 @@ class Cliente:
                     aerolinea = mc.get("name") or mc.get("displayCode")
             except Exception:
                 pass
+            durs = [_duracion_leg(l) for l in legs]
             out.append({"precio": precio, "directo": directo,
                         "aerolinea": aerolinea,
                         "escalas": sum((l.get("stopCount") or 0) for l in legs),
+                        "_durs": [d for d in durs if d > 0],
                         "legs": legs,
                         "url": (f"https://www.skyscanner.es/transport/flights/{origen}/"
                                 f"{destino}/{salida:%Y%m%d}/{vuelta:%Y%m%d}/"
                                 f"?adults=1&adultsv2=1&cabinclass=economy&children=0"
                                 f"&infants=0&rtn=1&preferdirects=false")})
-        out.sort(key=lambda x: x["precio"])
-        return out
+        # duración máxima por trayecto (con escalas): 7 h en cortos, hasta
+        # 21 h en largos; se calcula a partir del vuelo directo más corto
+        directas = [d for o in out if o["directo"] for d in o["_durs"]]
+        todas = [d for o in out for d in o["_durs"]]
+        base = min(directas) if directas else (min(todas) if todas else None)
+        tope = max_duracion_min(base)
+        filtrados = []
+        for o in out:
+            durs = o.pop("_durs")
+            if tope and durs and max(durs) > tope:
+                continue
+            if durs:
+                o["duracion_max"] = max(durs)
+            filtrados.append(o)
+        filtrados.sort(key=lambda x: x["precio"])
+        return filtrados
 
 
 def mejor(cliente, origen, destino, salida, vuelta):
@@ -187,6 +203,39 @@ def mejor(cliente, origen, destino, salida, vuelta):
     directos = [x for x in res if x["directo"]]
     return {"mejor": res[0], "mejor_directo": directos[0] if directos else None,
             "n": len(res)}
+
+
+def _duracion_leg(leg):
+    """Duración de un tramo en minutos (campo durationMinutes o por horas)."""
+    try:
+        d = int(leg.get("durationMinutes") or 0)
+        if d > 0:
+            return d
+    except (TypeError, ValueError):
+        pass
+    try:
+        dep, arr = leg.get("departure"), leg.get("arrival")
+        def conv(x):
+            if isinstance(x, str):
+                return datetime.fromisoformat(x)
+            return datetime(int(x["year"]), int(x["month"]), int(x["day"]),
+                            int(x.get("hour") or 0), int(x.get("minute") or 0))
+        return max(0, int((conv(arr) - conv(dep)).total_seconds() // 60))
+    except Exception:
+        return 0
+
+
+def max_duracion_min(base_min):
+    """Duración máxima por trayecto para un vuelo con escalas.
+    - Base corta (Madrid-Londres ~2,5 h): hasta 7 h (mínimo).
+    - Base larga (Tokio ~14 h): proporcional, con tope de 21 h.
+    - Si ni el mejor trayecto baja de 21 h (p. ej. Polinesia): permite hasta 1,15x.
+    """
+    if not base_min:
+        return None
+    if base_min > 1260:
+        return int(base_min * 1.15)
+    return max(420, min(1260, int(base_min * 1.5)))
 
 
 def rango_finde(mes, anio=2027):

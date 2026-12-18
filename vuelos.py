@@ -34,9 +34,10 @@ LOG = BASE / "data" / "vuelos.log"
 FUENTES = {
     "Madrid (MAD)": "https://www.skyscanner.es/vuelos-desde/mad/vuelos-baratos-de-madrid-barajas-aeropuerto.html",
     "Málaga (AGP)": "https://www.skyscanner.es/vuelos-desde/agp/vuelos-baratos-de-malaga-aeropuerto.html",
+    "Barcelona (BCN)": "https://www.skyscanner.es/vuelos-desde/bcn/vuelos-baratos-de-barcelona-aeropuerto.html",
 }
 # Palma (PMI) se mira aparte: solo verano (junio-septiembre) y siempre IDA Y VUELTA
-PALMA = {"Madrid (MAD)": "MAD", "Málaga (AGP)": "AGP"}
+PALMA = {"Madrid (MAD)": "MAD", "Málaga (AGP)": "AGP", "Barcelona (BCN)": "BCN"}
 MESES_PALMA = {6, 7, 8, 9}
 PALMA_PRECIO_MAX = 150.0
 CAT_VERANO = ("verano", "Palma en verano (ida y vuelta, jun-sep)")
@@ -333,8 +334,16 @@ def una_pasada(seco=False):
     for origen_nombre, deals in por_origen.items():
         for clave, o in deals.items():
             viejo = vistos.get(clave)
-            es_nuevo = (viejo is None
-                        or o["precio"] < float(viejo.get("precio", 0)) * 0.9)
+            if viejo is None:
+                es_nuevo = True
+            else:
+                try:
+                    edad_h = (ahora - datetime.fromisoformat(viejo["visto"])).total_seconds() / 3600
+                except Exception:
+                    edad_h = 999
+                # se vuelve a avisar al menos una vez al día aunque siga igual
+                es_nuevo = (edad_h >= 24
+                            or o["precio"] < float(viejo.get("precio", 0)) * 0.9)
             if not es_nuevo:
                 continue
             cat_clave, _ = categoria_de(o)

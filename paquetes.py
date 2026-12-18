@@ -43,6 +43,27 @@ def _leg(yo, yd, fecha):
                                        "day": fecha.day}}}
 
 
+def _duracion_leg(leg):
+    try:
+        d = int(leg.get("durationMinutes") or 0)
+        if d > 0:
+            return d
+    except (TypeError, ValueError):
+        pass
+    try:
+        dep, arr = leg.get("departure"), leg.get("arrival")
+        def conv(x):
+            if isinstance(x, str):
+                from datetime import datetime
+                return datetime.fromisoformat(x)
+            from datetime import datetime
+            return datetime(int(x["year"]), int(x["month"]), int(x["day"]),
+                            int(x.get("hour") or 0), int(x.get("minute") or 0))
+        return max(0, int((conv(arr) - conv(dep)).total_seconds() // 60))
+    except Exception:
+        return 0
+
+
 def _precio(be):
     total = ((be.get("price") or {}).get("total") or {})
     try:
@@ -129,9 +150,27 @@ def buscar(origen, destino, salida, vuelta, adultos=1):
         hoteles = (enr.get("hotel") or {}).get("hotels") or {}
         agentes = (enr.get("agent") or {}).get("agents") or {}
         filas = {}
+        # duración máxima por trayecto, calculada con el vuelo directo más
+        # corto de los paquetes (o el más corto disponible si no hay directo)
+        directas, todas_durs = [], []
+        for v in pool.values():
+            its0 = ((v or {}).get("packageBookableItinerary") or {}).get("itinerary") or {}
+            legs0 = ((its0.get("transportItinerary") or {}).get("legs") or [])
+            durs0 = [d for d in (_duracion_leg(l) for l in legs0) if d > 0]
+            if not durs0:
+                continue
+            todas_durs.extend(durs0)
+            if all(len(l.get("segments") or []) <= 1 for l in legs0):
+                directas.extend(durs0)
+        base = min(directas) if directas else (min(todas_durs) if todas_durs else None)
+        tope = sky.max_duracion_min(base)
         for clave, v in pool.items():
             it = (v or {}).get("packageBookableItinerary") or {}
             its = it.get("itinerary") or {}
+            legs = ((its.get("transportItinerary") or {}).get("legs") or [])
+            durs = [d for d in (_duracion_leg(l) for l in legs) if d > 0]
+            if tope and durs and max(durs) > tope:
+                continue
             hi = (its.get("hotelItineraries") or [{}])[0]
             h_id = ((hi.get("location") or {}).get("entityId"))
             if not h_id:
@@ -163,7 +202,6 @@ def buscar(origen, destino, salida, vuelta, adultos=1):
                         mejor = (pr, ag)
             if not mejor:
                 continue
-            legs = ((its.get("transportItinerary") or {}).get("legs") or [])
             escalas = sum(max(0, len(l.get("segments") or []) - 1) for l in legs)
             fila = {
                 "hotel": nombre, "hotel_id": h_id, "estrellas": estrellas,
@@ -186,21 +224,19 @@ def buscar(origen, destino, salida, vuelta, adultos=1):
 
 
 def mejor(lista):
-    """Elige un paquete con hotel concreto: prioriza hotel 3★+ bien valorado
-    (sin hostales); si no hay, 2★+; si no, el más barato."""
+    """Elige un paquete con HOTEL concreto: mínimo 3 estrellas, nunca albergues,
+    hostales ni apartamentos. Si no hay ninguno válido, devuelve None."""
     if not lista:
         return None
-    for cond in (
-        lambda x: x["estrellas"] >= 3 and (x["score"] or 0) >= 3.5 and not x["es_hostal"],
-        lambda x: x["estrellas"] >= 2 and (x["score"] or 0) >= 3.5 and not x["es_hostal"],
-        lambda x: x["estrellas"] >= 2 and not x["es_hostal"],
-        lambda x: not x["es_hostal"],
-        lambda x: True,
-    ):
-        cand = [x for x in lista if cond(x)]
-        if cand:
-            return min(cand, key=lambda x: x["precio"])
-    return lista[0]
+    validos = [x for x in lista
+               if x.get("estrellas", 0) >= 3
+               and not x.get("es_hostal")
+               and ("HOTEL" in (x.get("tipo") or "") or "RESORT" in (x.get("tipo") or ""))]
+    if not validos:
+        return None
+    # entre los hoteles 3★+ válidos, preferir los bien valorados (>=3.5)
+    buenos = [x for x in validos if (x.get("score") or 0) >= 3.5]
+    return min(buenos or validos, key=lambda x: x["precio"])
 
 
 def url(origen, destino, salida, vuelta):

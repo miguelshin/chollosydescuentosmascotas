@@ -163,9 +163,21 @@ CATEGORIAS = [
     "monitores",
     # telefonía y hogar
     "moviles-y-smartphones",
+    "smartwatches",
     "tv-y-televisores",
+    "proyectores",
     "aspiradoras",
     "audio-y-hi-fi",
+    "altavoces",
+    "routers",
+    # componentes y escritorio
+    "ssd",
+    "tarjetas-graficas",
+    "impresoras",
+    "sillas-gaming",
+    # hogar
+    "cafeteras",
+    "colchones",
     # ocio, bebidas y hogar
     "juegos-y-juegos-de-mesa",
     "juguetes",
