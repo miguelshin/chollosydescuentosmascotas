@@ -314,3 +314,5 @@
 2026-12-18 21:05:25 getUpdates error: ConnectionError
 2026-12-18 21:11:45 getUpdates error: ConnectionError
 2026-12-18 21:16:35 getUpdates error: ConnectionError
+2026-12-18 21:26:02 listener iniciado (PID 23572)
+2026-12-18 21:26:02 mantener despierto: activado (enchufado) -> -2147483648

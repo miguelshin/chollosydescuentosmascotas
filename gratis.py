@@ -22,6 +22,9 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
+import duplicados
+import puente
+
 BASE = Path(__file__).resolve().parent
 ESTADO = BASE / "data" / "gratis_estado.json"
 LOG = BASE / "data" / "gratis.log"
@@ -170,14 +173,83 @@ def enviar(token, chat, texto):
         return False
 
 
+def titulos_chollometro_gratis():
+    """Títulos de la categoría 'gratis' de Chollometro (para no repetir
+    juegos que ya están publicados allí). Devuelve None si falla."""
+    try:
+        r = puente.enviar("html_url", url="https://www.chollometro.com/categorias/gratis",
+                          espera_ms=4000, scroll=True, espera=120)
+        if not r.get("ok"):
+            log(f"Chollometro gratis falló: {r.get('error')}")
+            return None
+        html = ((r.get("data") or {}).get("html") or "")
+        soup = BeautifulSoup(html, "html.parser")
+        out = []
+        for c in soup.select(".threadListCard"):
+            a = c.select_one("a.thread-title")
+            if a:
+                t = a.get_text(" ", strip=True)
+                if t and t not in out:
+                    out.append(t)
+        return out
+    except Exception as ex:
+        log(f"Chollometro gratis error: {type(ex).__name__}")
+        return None
+
+
+def ya_en_chollometro(titulo):
+    """Devuelve la oferta de Chollometro si este juego ya está publicado ahí."""
+    norm = duplicados.normaliza(titulo)
+    utiles = [w for w in norm.split()
+              if len(w) >= 3 and w not in duplicados.GENERICAS]
+    q = " ".join(utiles[:3]) or titulo
+    try:
+        ofertas = duplicados.buscar(q)
+    except Exception as ex:
+        log(f"Chollometro falló para '{titulo[:40]}': {type(ex).__name__}")
+        raise
+    for o in ofertas:
+        if duplicados.parecido(titulo, o.get("titulo") or ""):
+            return o
+    if len(utiles) > 1:
+        try:
+            extra = duplicados.buscar(utiles[0])
+        except Exception:
+            extra = []
+        for o in extra:
+            if duplicados.parecido(titulo, o.get("titulo") or ""):
+                return o
+    return None
+
+
 def una_pasada(seco=False):
     estado = cargar_estado()
     vistos = estado.setdefault("vistos", {})
     ahora = datetime.now()
     todos = epic_gratis() + steam_gratis()
+    titulos_gratis = titulos_chollometro_gratis()
     nuevos = []
     for it in todos:
         if it["clave"] in vistos:
+            continue
+        # no enviar si ya está en Chollometro (categoría gratis o búsqueda)
+        ya = None
+        for tc in (titulos_gratis or []):
+            if duplicados.parecido(it["titulo"], tc):
+                ya = {"titulo": tc, "precio": "gratis", "tienda": "Chollometro gratis", "estado": ""}
+                break
+        if not ya:
+            try:
+                ya = ya_en_chollometro(it["titulo"])
+            except Exception:
+                log(f"descartado sin comprobar Chollometro: {it['titulo'][:45]}")
+                continue
+        if ya:
+            log(f"ya está en Chollometro: {it['titulo'][:45]} | "
+                f"{ya.get('precio')} {ya.get('tienda') or ''} {ya.get('estado') or ''}")
+            vistos[it["clave"]] = {"titulo": it["titulo"],
+                                   "visto": ahora.isoformat(timespec="seconds"),
+                                   "en_chollometro": True}
             continue
         nuevos.append(it)
     log(f"encontrados {len(todos)} gratis, nuevos {len(nuevos)}")
