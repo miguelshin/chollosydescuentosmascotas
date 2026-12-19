@@ -5043,7 +5043,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw481c63ec/images/comida_gatos_royal_canin_regular_sterilised_52722_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5079,7 +5079,10 @@
     "precio": 146.98,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 67,
+  "fecha_publicada": "2026-12-19T20:45:57"
  },
  {
   "id": "5a1af953df03",
