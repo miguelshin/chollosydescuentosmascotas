@@ -5341,7 +5341,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw9b7d1071/images/snack_gatos_felix_party_mix_original_mix_FLX12208989_M_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5387,7 +5387,10 @@
     "precio": 25.32,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 65,
+  "fecha_publicada": "2026-12-19T16:36:25"
  },
  {
   "id": "89cfd3bd69f2",
