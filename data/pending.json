@@ -5519,7 +5519,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw1da4b191/images/higiene_gatos_sanicat_arena_clumping_SAN80193_M_ind_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5545,7 +5545,10 @@
     "precio": 23.98,
     "promo": "-20% Dto."
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 68,
+  "fecha_publicada": "2026-12-19T22:39:09"
  },
  {
   "id": "e7bd7dbd7a83",
