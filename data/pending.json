@@ -3844,7 +3844,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw9ddd138a/images/new_pienso_perros_true_origins_wild_pacific_adult_TRU70953_M_2.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3870,7 +3870,10 @@
     "precio": 129.18,
     "promo": "¡Pack Ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 73,
+  "fecha_publicada": "2026-12-20T20:57:43"
  },
  {
   "id": "64da9c7fcc57",
