@@ -4166,7 +4166,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw8204b831/images/pienso_gastroinestinal_perros_criadores_arroz_CRD2317_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -4192,7 +4192,10 @@
     "precio": 110.18,
     "promo": "-20% Dto."
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 72,
+  "fecha_publicada": "2026-12-20T18:58:35"
  },
  {
   "id": "d1f765d897ef",
