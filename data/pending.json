@@ -3616,7 +3616,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw7c57eb17/images/Criadores_Dietetic_Hipoalergénico_Adulto_pienso_perros _CRD4207_M.png?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3642,7 +3642,10 @@
     "precio": 123.48,
     "promo": "-20% Dto."
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 71,
+  "fecha_publicada": "2026-12-20T16:55:11"
  },
  {
   "id": "f7100e57ec2d",
