@@ -3442,7 +3442,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw6b97470c/images/arena_gatos_tkpet_natural_aglomerante_TKP12803_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3473,7 +3473,10 @@
     "precio": 34.18,
     "promo": "¡Envío gratis!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 79,
+  "fecha_publicada": "2026-12-21T23:56:59"
  },
  {
   "id": "4e0ac3c316bd",
