@@ -3582,7 +3582,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw98f58684/images/dentalife_snacks_gato_salmon_DLI12384414_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3603,7 +3603,10 @@
     "precio": 11.22,
     "promo": "¡Envío gratis!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 76,
+  "fecha_publicada": "2026-12-21T19:40:16"
  },
  {
   "id": "033666f62f5d",
