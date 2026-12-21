@@ -3319,7 +3319,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwb163b600/images/comida_gatos_purina_cat_purina_pro_plan_adult_sterilised_pavo_PRO12171894_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": null,
   "canal": "nicho",
   "avisada": true,
@@ -3355,7 +3355,10 @@
     "precio": 127.38,
     "promo": "¡Envío gratis!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 77,
+  "fecha_publicada": "2026-12-21T20:50:51"
  },
  {
   "id": "f09dda06e029",
