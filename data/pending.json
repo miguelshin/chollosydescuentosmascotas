@@ -7042,7 +7042,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw9df39039/images/snack_gatos_felix_party_mix_ocean_mix_FLX12208989_M_OCT23_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-13T21:35:22",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "anterior_estimado": true,
   "canal": "nicho",
   "formato": null,
@@ -7088,7 +7088,10 @@
     "precio": 25.32,
     "promo": "¡Envío gratis!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 75,
+  "fecha_publicada": "2026-12-21T17:33:06"
  },
  {
   "id": "f4f616d26ce9",
