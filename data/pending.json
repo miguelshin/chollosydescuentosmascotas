@@ -5007,7 +5007,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwc6dd4635/images/pienso_perros_nath_adult_med_max_weight_control_3kg_NTH88584_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5033,7 +5033,10 @@
     "precio": 98.78,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 85,
+  "fecha_publicada": "2026-12-22T22:40:12"
  },
  {
   "id": "2902899fbc1d",
