@@ -3761,7 +3761,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw21dfe8da/images/pienso_perros_taste_of_the_wild_pacific_stream_salmon_TAS74198609581_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3802,7 +3802,10 @@
     "precio": 176.38,
     "promo": "-15% Dto."
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 83,
+  "fecha_publicada": "2026-12-22T18:49:27"
  },
  {
   "id": "a20f71fbc3ce",
