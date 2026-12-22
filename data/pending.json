@@ -5516,7 +5516,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwd2603a57/images/pienso_perros_nath_adult_medium_3kg_NTH88575_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5542,7 +5542,10 @@
     "precio": 81.68,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 82,
+  "fecha_publicada": "2026-12-22T17:23:25"
  },
  {
   "id": "e10dbde6f45d",
