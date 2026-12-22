@@ -4390,10 +4390,13 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwdda8e87c/images/nuevo_Nature-s-Variety-No-grain-Adult-Sterilised-Pollo-para-gatos_NTV927182_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
-  "formato": "1.25 kg"
+  "formato": "1.25 kg",
+  "publicada": true,
+  "mensaje_id": 81,
+  "fecha_publicada": "2026-12-22T15:32:26"
  },
  {
   "id": "13ac63267d45",
