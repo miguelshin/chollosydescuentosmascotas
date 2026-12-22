@@ -4343,7 +4343,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw6aa6e9ff/images/arena_gatos_tkpet_aglomerante_talco_TKP12804_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -4374,7 +4374,10 @@
     "precio": 34.18,
     "promo": "¡Envío gratis!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 80,
+  "fecha_publicada": "2026-12-22T01:55:40"
  },
  {
   "id": "23cde3381698",
