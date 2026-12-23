@@ -3953,7 +3953,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw0d297795/images/new_hills_biome_gastroinstestinal_pienso_para_perros_HIL604457_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3989,7 +3989,10 @@
     "precio": 152.86,
     "promo": "¡Pack Ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 87,
+  "fecha_publicada": "2026-12-23T15:28:47"
  },
  {
   "id": "0ff1e383889a",
