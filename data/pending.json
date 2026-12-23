@@ -5049,7 +5049,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw5866d780/images/pienso_perros_nath_adult_med_max_senstitive_3kg_NTH88582_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -5075,7 +5075,10 @@
     "precio": 104.48,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 86,
+  "fecha_publicada": "2026-12-23T00:03:30"
  },
  {
   "id": "838d28c5380a",
