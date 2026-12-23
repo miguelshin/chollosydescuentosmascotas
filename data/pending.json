@@ -5523,11 +5523,14 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw431e1568/images/comida_humeda_gatos_purina_one_indoor_atun_ternera_ONE12368845_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "10% o 15%",
   "canal": "nicho",
   "avisada": true,
-  "formato": "85 g"
+  "formato": "85 g",
+  "publicada": true,
+  "mensaje_id": 91,
+  "fecha_publicada": "2026-12-23T22:27:51"
  },
  {
   "id": "2b4dfdbd53e9",
