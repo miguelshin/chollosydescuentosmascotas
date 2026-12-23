@@ -3549,7 +3549,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwfc060dd2/images/new_pienso_perros_hills_prescription_diet_metabolic_mobility_HIL10038R_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3575,7 +3575,10 @@
     "precio": 178.34,
     "promo": "¡Pack Ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 90,
+  "fecha_publicada": "2026-12-23T20:21:22"
  },
  {
   "id": "d35c8cb7e77e",
