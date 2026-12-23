@@ -7190,10 +7190,13 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw132b9c4d/images/new_comida_humeda_gatos_gourmet_gold_doble_placer_8x85_GOU12093368_M_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-13T21:36:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "30% en la 2ª unidad",
   "formato": "85 g",
-  "canal": "nicho"
+  "canal": "nicho",
+  "publicada": true,
+  "mensaje_id": 92,
+  "fecha_publicada": "2026-12-23T23:55:23"
  },
  {
   "id": "e435bb132c5a",
