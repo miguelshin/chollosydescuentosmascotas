@@ -4149,7 +4149,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwe22529a6/images/pienso_perros_orijen_original_back_ORJOA13_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -4180,7 +4180,10 @@
     "precio": 179.12,
     "promo": "¡Pack Ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 88,
+  "fecha_publicada": "2026-12-23T17:00:28"
  },
  {
   "id": "2130df65c48e",
