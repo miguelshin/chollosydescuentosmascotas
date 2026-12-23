@@ -3722,7 +3722,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw07d5db24/images/pienso_perros_hills_prescritpion_diet_food_sensitivities_zd_HIL8887M_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "canal": "nicho",
   "avisada": true,
   "formato": null,
@@ -3748,7 +3748,10 @@
     "precio": 179.32,
     "promo": "¡Pack Ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 89,
+  "fecha_publicada": "2026-12-23T18:43:26"
  },
  {
   "id": "795f932d7da1",
