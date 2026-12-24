@@ -5377,7 +5377,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw958028f3/images/comida_humeda_gatos_gourmet_gold_fondant_multi_sabor_GOU12362265_M_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -5403,7 +5403,10 @@
     "precio": 68.37,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 96,
+  "fecha_publicada": "2026-12-24T20:24:26"
  },
  {
   "id": "6c75aac1d298",
