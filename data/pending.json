@@ -3673,12 +3673,15 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw239d7f24/images/comida_gatos_purina_one_adult_sterilised_salmon_ONE12298018_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
   "formato": "1.5 kg",
-  "propuesta": true
+  "propuesta": true,
+  "publicada": true,
+  "mensaje_id": 97,
+  "fecha_publicada": "2026-12-24T22:23:59"
  },
  {
   "id": "3448fbc168ea",
