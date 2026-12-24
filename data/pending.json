@@ -3827,7 +3827,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwc496f935/images/pienso_perros_salvaje_adulto_pollo_SAB0991.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -3855,7 +3855,10 @@
     "precio": 37.98,
     "promo": "¡Pack Ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 94,
+  "fecha_publicada": "2026-12-24T17:00:46"
  },
  {
   "id": "6bf1a0d37e9e",
