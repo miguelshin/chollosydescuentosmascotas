@@ -3415,7 +3415,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwc4edba51/images/comida_gatos_purina_sterilizado_ONE12505644.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -3432,7 +3432,10 @@
     "precio": 17.79,
     "promo": "-15%>79€"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 98,
+  "fecha_publicada": "2026-12-24T23:50:44"
  },
  {
   "id": "375da1f8e611",
