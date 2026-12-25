@@ -5698,7 +5698,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw80836cd3/images/Perros-pienso-Nath-Veterinary-diets-gastrointestinal-NTH40429_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
@@ -5724,7 +5724,10 @@
     "precio": 112.08,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 102,
+  "fecha_publicada": "2026-12-25T20:21:16"
  },
  {
   "id": "323c537a919d",
