@@ -4774,7 +4774,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwf09194c1/images/Perros-pienso-Nath-Veterinary-diets-hypoallergenic-NTH40425_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
@@ -4800,7 +4800,10 @@
     "precio": 123.48,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 104,
+  "fecha_publicada": "2026-12-25T23:37:32"
  },
  {
   "id": "d77ff260f2e2",
