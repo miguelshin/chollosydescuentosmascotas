@@ -4298,7 +4298,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwa3e64233/images/TK-Pet-Arena-Aglomerante-Grey-de-Bentonita-para-gatos_TKP46053_M_1.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:16",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": null,
   "canal": "nicho",
   "avisada": true,
@@ -4319,7 +4319,10 @@
     "precio": 37.77,
     "promo": "¡Envío gratis!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 100,
+  "fecha_publicada": "2026-12-25T17:03:13"
  },
  {
   "id": "380082bd8d4f",
