@@ -236820,101 +236820,43 @@
   }
  },
  "ef4bda037fb7f670": {
-  "fecha": "2026-12-24T13:31:58",
-  "resultado": {
-   "ok": false,
-   "motivos": [
-    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-   ],
-   "notas": [],
-   "chollometro": {},
-   "precioreal": {},
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-  }
- },
- "5c9d5cc89840955f": {
-  "fecha": "2026-12-24T13:33:31",
-  "resultado": {
-   "ok": false,
-   "motivos": [
-    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-   ],
-   "notas": [],
-   "chollometro": {},
-   "precioreal": {},
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-  }
- },
- "f21549b6f5e9b75e": {
-  "fecha": "2026-12-24T13:35:04",
-  "resultado": {
-   "ok": false,
-   "motivos": [
-    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-   ],
-   "notas": [],
-   "chollometro": {},
-   "precioreal": {},
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-  }
- },
- "dac908ca5e478246": {
-  "fecha": "2026-12-24T13:36:36",
-  "resultado": {
-   "ok": false,
-   "motivos": [
-    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-   ],
-   "notas": [],
-   "chollometro": {},
-   "precioreal": {},
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
-  }
- },
- "bff78b58737926d3": {
-  "fecha": "2026-12-24T13:38:10",
+  "fecha": "2026-12-25T13:06:49",
   "resultado": {
    "ok": false,
    "motivos": [
     "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
     "solo baja un 2% respecto al habitual (88.73 €)"
    ],
-   "notas": [],
+   "notas": [
+    "está entre los precios más bajos de los últimos 90 días"
+   ],
    "chollometro": {},
    "precioreal": {
     "buena": false,
     "motivos": [
      "solo baja un 2% respecto al habitual (88.73 €)"
     ],
-    "notas": [],
+    "notas": [
+     "está entre los precios más bajos de los últimos 90 días"
+    ],
     "habitual_90d": 88.73,
     "minimo_2a": 77.03,
     "fecha_minimo": "24 de abril de 2025",
     "maximo_2a": 99.99,
     "pct_bajo_habitual": 2,
-    "dias_mas_barato": null,
+    "dias_mas_barato": 3,
     "mejor_nueva": {
-     "tienda": "amazon",
+     "tienda": "goldpet",
      "condicion": "new",
-     "precio": 84.3,
+     "precio": 86.7,
      "envio_gratis": false,
      "stock": "in",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.wKt-VLe-YBDtEByDrtTXlSHyEhv0ZIM-ZdXwKtrTjs2YYUtPcBzk6r74FdTTcMmyHx8z9_WAjrqKidXDEgHt2T9Ef9g4RVeabbJ9hG49n64ZD4YYf11Wfx1tgDQdDVW2vqN9Rot84oJT0e2v67p7VezNU74K9h5B2KdSxxdan_LEqa3a3Si1OjihChDXlaomOPA9l1StK5rz50cNH0Ot7RatqrNejt9M3DsrVkHigdVUzg64mAVG7FiByj9B2x15RwDcoTqTD5Ud80trH7dIM575-XwYB0MRGg"
+     "salida": "/comparador/salir/v1.WWtuIQ3xrRI6QHacNozPJBuoiz7vfD0sMOI4KjaQP_TVM6MDKTR4Eg-fUrPQRjwlwklg-f3aZJqbgSFCHNj7na4AWnTucI5PEgvV46XZSGrRmbX4D6DK40EFGitFbEMPpYyFUkLT81rcrmv-F7wCIS4jaExt5hYlQIgQ4uwaIRRXt5gaIyN5GEDDmibVwHTCcSCmyAj4sFGKKyH64TydgbVMmJBWnvcQ1PLRWN-w-PHgWsRPBdLt0k57dWPhWd6O24KVlprvr2iack4Twjr9YXZ_-FYBpZ157bD58ELUvZfSalUUQJAnG8z_voo"
     },
     "en_chollometro": false,
     "ofertas": [
-     {
-      "tienda": "amazon",
-      "condicion": "new",
-      "precio": 84.3,
-      "envio_gratis": false,
-      "stock": "in",
-      "marketplace": false,
-      "en_chollometro": false,
-      "salida": "/comparador/salir/v1.wKt-VLe-YBDtEByDrtTXlSHyEhv0ZIM-ZdXwKtrTjs2YYUtPcBzk6r74FdTTcMmyHx8z9_WAjrqKidXDEgHt2T9Ef9g4RVeabbJ9hG49n64ZD4YYf11Wfx1tgDQdDVW2vqN9Rot84oJT0e2v67p7VezNU74K9h5B2KdSxxdan_LEqa3a3Si1OjihChDXlaomOPA9l1StK5rz50cNH0Ot7RatqrNejt9M3DsrVkHigdVUzg64mAVG7FiByj9B2x15RwDcoTqTD5Ud80trH7dIM575-XwYB0MRGg"
-     },
      {
       "tienda": "goldpet",
       "condicion": "new",
@@ -236923,7 +236865,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.BnMj6C6IsyVY-fI9ZfpWgkcSpf_gDLVdvLBakZEHHKHP-flXkBJjgaHl-lrrTGvT5TsATgtKYNZTfaUgjmcmyM5gq2frHUKBkoJPt7mpndARxPpmFXQJdm5efm_SI3WB2vhXZLCDxJf4JFehV53mtOykI5-1-sAfD7STXGpkT288chvXLi3sujnhjnl_FMwWU5ouUwniL_WvtNNmdAIVzdl82sPT1SY8-SCW0121xqSFkwwF3aqKF3iUzbhjd8kd3GSRzoQkwWBnGQ6SpFv5H1v_7uVwRNa9kvvlmLmhtOo5neMHCAochIE0cZo"
+      "salida": "/comparador/salir/v1.WWtuIQ3xrRI6QHacNozPJBuoiz7vfD0sMOI4KjaQP_TVM6MDKTR4Eg-fUrPQRjwlwklg-f3aZJqbgSFCHNj7na4AWnTucI5PEgvV46XZSGrRmbX4D6DK40EFGitFbEMPpYyFUkLT81rcrmv-F7wCIS4jaExt5hYlQIgQ4uwaIRRXt5gaIyN5GEDDmibVwHTCcSCmyAj4sFGKKyH64TydgbVMmJBWnvcQ1PLRWN-w-PHgWsRPBdLt0k57dWPhWd6O24KVlprvr2iack4Twjr9YXZ_-FYBpZ157bD58ELUvZfSalUUQJAnG8z_voo"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 93.05,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.1N_gGTTR7VtNaoSN4iJpaYeriLi0_vLvaejyNkMPCMecvjF8Po39AW0ixYbHQA1ikdyOdFjIqtOAH9iQhuUjbzP3d00M7gTPMGB42sJhVinXaLn-buZLUzLXiCS-YxtUQrmfs21q1MBQd46Wo5FAhz7nksYArSf_kS7vL0uVkXVldMO7ePUnuz_s2Tvpha8xAHCyxlwaICKIiBqg9NaTH7NkbSMb0Etn86gJisLGb2zlslVRwHZvvjWA8j_rnyukbO-Y1BAlDqhrrC5GzZlyWu2vLPdFv2pCzg"
      },
      {
       "tienda": "tiendanimal",
@@ -236933,7 +236885,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.6WHjLmDHM_tRCNLZi80tvT-q8RL03S8X0bwaKh8f47OGYzXTxJcJFxEuNjUfIS-AcZ1huM9LOtbH0j_9V9RAdWa8MEq3e6W_oENrr5rkurQWpVjX0anLEBztcxNFAtJEFGcGXIlWAYC4RFYikmzZjeLUWwX7JGmJhqMxRGrxzB1EHphtv4C9HRm1R7u762RVG6BECmyXAF9DWrOskOYx59PgL-W_79cKN_9o6CR8B5HKP-RBIdoC2GAlqaolSeZuPENZW0X4xGGFapkz0AdclQ"
+      "salida": "/comparador/salir/v1.mSc6Hpa03IwhaHfNZ5ZxPK3ZPIbtk-S9OVvT_Uz-mxaebPFVMZ86b46UW1jQGwIKTGnbatt2-81lq-03O0KcvHz49Flga4gEj81Yf09bQaPqOBiqym8kZ6kqt0oR-8aMFgX08F1VFOkvRJJiV_Xfj-PEnobrMfT9W1Xfm87uESVvksm0aZllEhmaHUV9ik6oKZvxd8HY_sZfcQHZoxssD-zOeKThLzM0_ZJiboGHYe1lTV7WXzvIcdDDlBxabIul6XhN1H3GnLNqI6fmH5v4lA"
      },
      {
       "tienda": "elcorteingles",
@@ -236943,7 +236895,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.mgYB9q2DkoGoIM7xOc3arSa-sotrmeX6Gd1PTraBSfkaapAWGlieOgtcUdcQQskpx2iGZcPrWhYskjU8IJ9U1-R-NRbM5CYUeUY4Cbr_aRbSeAV6BGxZ1bLAi4HILY_GQQOvIj07zP3Sfyy1dV8RM7-wHz1bPZkdZQK7d_2INCuBzDyO0uKcq0pdie0g2hCofMkdnwtsaVrJfTBvJngpd3LJ6UMSsxHOt0f0FAc6uSVhbTaiLSqD0vs6tOKRtrBNraCjEOiJXCsSrqFgZo5X7SkZ3cDN4WQ-_WHDVRCdObAH6pkx9EeKUw"
+      "salida": "/comparador/salir/v1.hlZqnucDx9LAzK4jPUBdsk3luxf2NYnjaMcnrs35MiyiOZa1kmy8DhxbyN6mUX3cuTC_i-ltycFsl67qi4DJuVZKU4PBMk0FgNaNAk9ltQel5PKq9hq_zek8X1xFmS_t53Ci4at3bWPhDthmwY-jtC9PqMg-mZ0oayy8OR2SKMi4QTTumq_hzFOAYWZgtGZZZkeoT9IjXIpVo79W2mlP1Uzz9hspC4a0wv2xcVC0cMRVgxI5FB8hIZcVxXtu8DZE0oIkLJ3QKqzWvjCeirXN0TIyGOi35DcTmaYEjo-JKceqj0LtoMJT4g"
      },
      {
       "tienda": "barakaldo",
@@ -236953,7 +236905,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.qbLeP6wpDQyDbvsuH1958WhrGFToU_Tfq08mZOO-Pu34vGxuywN44QcVL05xIRRGu55qZifc15rwOV57jjrM-2Rm0faKBfaLjsRK1HZ2nPdNuAsmi60IQsnmwW9gzntQEmnSV8jSWT20BHM9AlNUGwiQQWhDZj5KTALBhXTn4Zf2SQL_Th7zEY0ODe8lSiQjDB8XzeWo21cXsP6l8O7DRV6r2EdYFzjut0yHUpBPE1w4dVFtHcfHiDstxEjbgrOvSZGIgerEfKWwnnovObAt6S--"
+      "salida": "/comparador/salir/v1.6ocvMcB01CtytRVtj2b_c587riGUwnx-0vz3BRP3g2uDAZTUFgsIAd5WAIefDsqDnyNC6UfYDZ5XJBSac6AqDD3SYtOUnIWbxCwoRpGiRjQNaDPFmeMsUHq6uWKlliFQSlnwLtNHftJlFwfqAXp7pAVm8Di2eyvobzt_pK9jnFof5Mml0-h32JRNixF2MVzeo4rY2At0W0VNNfMNs9A3XmkFlI2N4ngxW2ekboG8y46OPSOB5v8j9zPRHaEVI80pL4cuYlPJEx2bWTWnABfFCVR5"
      },
      {
       "tienda": "miravia",
@@ -236963,7 +236915,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.tcKfhafYhxj1I_-R2AQXTcMT9oy_Sh-TVUpo7vah8nEefpoAP5s-IOZ8oRudnhxuSZ2ZRCU278x51OqlF2vzhz7UFXFTC40NswiCONjkyBZF3Bv8v1GIk1VelgiH-bPVYMn9mTVgsVRjfoVBO8b8cY8bAVRwY4MAoMsvbC9t-nm_BW1kwFuJiqaTI8hviBUlWrgGkENaQ-6gVti5luKDLUUTbRmeY1nWDvIKRgsblEYDMVxmLzjCQikBFg4hyxRjB3odt5hp"
+      "salida": "/comparador/salir/v1.g4f5X-GeRELAsNskDJUHeuMwF8dBVL0fcxzslENQRamiX-9-H3RGw4bcrikwZaaGs3e2H04csWmnxYe6LalQ_Mz2Jd-sulW6ot3F3E4_HGUfyaCK5gzeiCW7PL-0vzUyrXqKm24GI8qh8ILPmX3mHBl0cYiDe4zAUA5hWGL5qLQn22d4e9FqD1X07WUP_xFlehuAmZF2wV-rwKWF_cDkpZTMMLNkZcb6kdGH1foKen_H-f5oiCh7chVCAniD6FcSfH4wARWC"
      },
      {
       "tienda": "zooplus",
@@ -236973,7 +236925,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.yQU7jApO-4Tp788fRnmXOxCDM_VkXE-McttK45xuYKbtHjUOjWxyp9ZmLb42iT_e6L1vpB6-5ACMi1goM5DeCGtGpe6pGgm9O-oGGhTmXQ90NUpBGydCpRuWMYXfN3-Hoc8-ax876BYG9jA0OzvZFK3WaJ8KJcfVgyhPWSCoqwNVC1zRyatHxb2OvmLLzVIIIFf51VE6-FP84T1brz9oEG84Z7gOtb2SLSI5e-9jsc_QhBrju1HRQXCXVptUZatminbbtGwttC904nqt8Y69USBIJvkgs69Q8KMd5Z7WgfD6Sy_ZVOnI_Q"
+      "salida": "/comparador/salir/v1.sP5iAyd3VSB0oXWnUnROskrVy-vatGtqyUj2kgRlm25ujSry2J5nukvRlOsWzGeAivNatE8PbH_tp_4Vea5q-nD-M5wkqilbI5RiX_BkWwgv27U271DMUgW7udtqU3RnOAKkJwKvJplGsQWPEOkF28Rs73mQY-l5cRAiQkrNOLcq1uaoIQtbkaOssmaDSKJQcUKnQi4bSSCuGJmnRYEvdhfvsiOPr3p8a1iHFH_mvq5NMJFFXfMCTcAJQuxQk9A73zBBML_4EdldQw-mVh28sIIL2CTvK8ThuJ5GOZ-OBkatbFgRCwdEPQ"
      },
      {
       "tienda": "miravia",
@@ -236983,7 +236935,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.zP1ct_dkw-Sd92DL_vIrEapEW7Q012Fpiyfb2TYf3ynQpAPgJHB0ymIkmIgIzUHv98FvsMEPdd92P_2BUzDpaeSiNxD7G1wZq2oBUqOADqdnGe_1219Tcz--Obk3Y6wAGC097TLYvqcDgQwF7rb6elrePkPlHPrkbv3-OAMKN6g980xGSY7YAkWPP-eYIQi9EJfq1D8oRUT0ShOY0Xsrne6fS0Zfjz9zroM0ql5PDMFDpVZCYbabCR69_woom1jYryZ22Vc6"
+      "salida": "/comparador/salir/v1.AHOMnQDR43duq58aO6hr_oqzn4BQRzadD0AmusmpzR58Fx72LDmdG9ZtHvmZOn5C8DYQDQDhZH9leRQqEcQF9TJxIvLkOaOPijNiG9mTo9m-2Pa48ntrnbMUc667vtWwQCFHNCK9qnn6lV6wGZnGe8bm1Dlas4FuAMdoOtw8TmDWZeP0jCtPEdmdb_GWMPe_tGQgFlIIm2Dc3hA6twm_OyLKHEW7ME3EI115Lm8lVfmUwulHjBwGibS2jm0eWpsPfgS2gtwy"
      },
      {
       "tienda": "carrefour",
@@ -236993,7 +236945,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.cVM0jPDPYkv_0zB3tc6ZJCBHeYhrip2pesOZESqGC9NdQgIWD3bw0bh0LfNRfpRsJpDSS_Sn8zhJRu75PznAsn5cjXnVZCfu59jlUgwI3PPWhQlQcEUGJBsu765PHzts8xwbO3O93alBI0AFH3slQ7sItpyqY2TxCE7NDGgtxVxHA_dgCF0VVHNtu518DqlZNe79QRTt4czmsUQwF4r2XitTgR5q6d0-_aeZTb2mpHBrgkFXf5cFy2mvJfEe9WGD68c6bQPfEIluJSy1f9BA_BKEwNjVfQUmrvf0xrpC_07-5att261BqiEcViUVAzM"
+      "salida": "/comparador/salir/v1.kVPy8QVdiWgW8PxFP7GVwKHKTCZ5PPT2iPkWXbRx60pysVcKr-p9sFsiGOHS3IYvojkhQeE3Vaou68YyEpzJ-baMdmnjV1vxz1GtZUBHd9B6ZMes8YKZ7MkvKUFg-cTtphPrE4xisQxkaQ9acd-9lk-e6I2K8s9FqJK5ANb_4MyzmdnMAbffjodIxJSRDoWpG0QI4-gVKqpjhnP8e36mGS8zMPo4B6mK-KvucR-TBvdtSIBhRW4k63Vhx3IazGZxAYoqBLU4Cjji4-YaZ4PyytilGjTZVwyTNCwqwyl6AphGLlu33ObI4oaCTytDQnI"
      },
      {
       "tienda": "manomano",
@@ -237003,7 +236955,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.kmenVfGCXQ2ElnUA7J2-5jVCkYSan67PLQqdX4Gh-q50Et2XYHc-7C6P-nmXeyn1xZmkG9a-Xm5Uob_1j0L3G5IcmEBJexLq3H-LvmXAB7OnYNNWoHD9fbkhXzNoDoKWbMJ-KihWIxQp0EMjfviWtCUf7qOPiI273hYWkgYfuHPzTdtb2L55o9pQ-jaJc0xuUsj028U_eCe2XbxNAN2G0AW0B-y1JPhdex_55aeZPlWe4RfbmbEg91glfaIxu9dvS1Thx6Gr2JowgJrToSgZObS05zDREKRBONtHBy7-D2zw"
+      "salida": "/comparador/salir/v1.adbB5wy2C9kiG8jRvKgMhxPRMOTOtxN_NVORFh--b9GI54F-h8I9s3nYeozfYcc-UBQGS5B3YJYbc_r1qjFIxc9caaLSQvzoW0zZgAlDWZ_wMsrUI0uSzeOnrqkkCwBdmDkDlZqX7-9GijlsKjV1HIq3xZP9Xar_ZpLTr_52Jbs5lTpnCCCjorTTddDVpLbm76QxTsJoiRGjAfA3dn7e2asg9Gx1FaCtRgWNbkVpKuJHnl64W8qawlDpSD7fLAsZNThLUvGVES7ArqV2Mx6cBHewjdopY1MVOgungRDnWulm"
      },
      {
       "tienda": "miravia",
@@ -237013,48 +236965,1379 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.-Qbyo1PZoJAmheEy3t3ATL6mF80vhMuMFEqQhCRqPzCfa-i7fRf6fS4B8WK5QDg6VCVuC3jFQaxHmG2baYKgnEdhpzQF0Ojl6wneOgR_9VwDaODY-f3W7kz3vkfPVT7qWqANh38KYjCHLggSfsLl2Mx1CKVqkPq0Hc9yf_RWdtMJtBrH-fqZ4DQ_CyfTsbDAoRwgUL_-ZmRfKrgX_rN7uBEwkFVZKFi71exRuYnNjlWlldtSNc_-00QSZbHjHTHiPC7bAw7d"
+      "salida": "/comparador/salir/v1.25ZVnS4wroWhrhj1_BL61R9sfzjjn8XJl0GUNsDXw7jHTw5N287o1Up_FNcw-xiJtpF-WN8us9hcNl7ham4FqpknyKqGThjxILXPq229TpniXBQZJLFjAocwDL05uaSVa-4vclWbOHHL90F_STB82h8HRFMCtFKegY9vVncN875OVDtZNSKK5bFmK_Z7aB81_JKDk_bkvy0Xa2L2lniEdSCoxNWd-aKv0zVAwrakLZC9kbkVILMEEEcgX2G5KcrTI4T98h21"
      },
      {
       "tienda": "mediamarkt",
       "condicion": "new",
-      "precio": 154.34,
+      "precio": 154.55,
       "envio_gratis": true,
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.AWYY4ahzzVstQphCPJ3IrIYPpTF3qQSpLkjipWxiGDk7ewsiX0Gcywol_wwsSONnl8Kdw50bai73n1c0Z-ybE3SfCC26o0T0gh94ep4GYOAlgDJuMCvQArqOfXrbaoGjSoIDRWEbnkTjghxlDm3YK6uJ32zIgDbXX3okQLCrXqDvrwxHy3mpohdEGPQprxLUssYKkjeJqg4YCqaKYXGhPAxOAjvYIhvLEgPEWZu_4I-frItgoIvr1wjaaRmnMpWjTPVNgx5OeEx1UznxUOOT8NQoYt-kfR8AKg5Y0vOnaV-FQivGHtyJZmJuMkXBWqBDhKAUPceENEywBC8kfOFOIdXg68f342qARQ"
+      "salida": "/comparador/salir/v1.E68z4u85ctUU61JozHdFzz171_AvpBGZuPIZKZzhnXAqmLwBN8vamLR9oK4HOagekMreP3SmsQwI9t3kFVwV8g-KSrj0R9d6k5JluHulu1kH8NXSndwfkVpQZGPKix9wdgiXJfpVpPaSQVg1uel79eSff5qAwoJvwOv_8zAl6P2lq0t4esR__h2jRJIvjRPyxi_oHwQZbwfuu-JJwrzgwVsrCgFfxNQSadeZ7nXePLCtwCLoWMPVMdL9QYYwOx3ikE34y63dQ34G58wNG3aCkaMhbjqHkDnw68gdvgpT8rGzfAxNS2iT6qy6BIxVWMIIABJbCQDYWQRDy6oTmCoSKC_h3eNxR1byCw"
      }
     ]
    },
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ solo baja un 2% respecto al habitual (88.73 €)",
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ solo baja un 2% respecto al habitual (88.73 €)\n• está entre los precios más bajos de los últimos 90 días",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/acana-adult-dog-pienso-para-perros-adultos-e857f1fd"
+  }
+ },
+ "5c9d5cc89840955f": {
+  "fecha": "2026-12-25T13:08:22",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "está a precio habitual (21.99 € frente a un habitual de 21.89 €): no hay oferta real",
+    "hace 0 días costó 19.79 € (25 de diciembre de 2026)",
+    "ya costó 19.79 € ayer según el histórico reciente: no es una bajada nueva"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (21.99 € frente a un habitual de 21.89 €): no hay oferta real",
+     "hace 0 días costó 19.79 € (25 de diciembre de 2026)",
+     "ya costó 19.79 € ayer según el histórico reciente: no es una bajada nueva"
+    ],
+    "notas": [],
+    "habitual_90d": 21.89,
+    "minimo_2a": 19.79,
+    "fecha_minimo": "25 de diciembre de 2026",
+    "maximo_2a": 25.99,
+    "pct_bajo_habitual": 9,
+    "dias_mas_barato": null,
+    "mejor_nueva": {
+     "tienda": "zooplus",
+     "condicion": "new",
+     "precio": 19.79,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.JrOn-vWQ5NHilWntzga0kNc2CFhMgkOSwEMEIn73OQk6AjPNymMzxYnt9_sAYR7CXGn2ctGBpvgGLFWYLaltj1AEL-cv9M36rMYYjr0Y9crS5xR5wLAk3h5UDUGst5stzq1WjJJgMGHnLG-jCNZ3eeFYNA60gV-oWJzuh_8ASvxDEQhN5nBrqcVUm0XZzdVHyDTDJDQrLpPI8eachw0lJZkyTXRCknJGFhAzq0kuTV7qXzoFqJD8Phwx5yu5Xo3Qgf4u4cPX_mbk4Reyej98Tr2fUmFgx0VU99J7r22rv9RhV2PsQeoUy0IHleQOA1FIVRDpYzMakqn1UmVovSwPJDfcPSTRN8oBIgXjb0_V"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 19.79,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.JrOn-vWQ5NHilWntzga0kNc2CFhMgkOSwEMEIn73OQk6AjPNymMzxYnt9_sAYR7CXGn2ctGBpvgGLFWYLaltj1AEL-cv9M36rMYYjr0Y9crS5xR5wLAk3h5UDUGst5stzq1WjJJgMGHnLG-jCNZ3eeFYNA60gV-oWJzuh_8ASvxDEQhN5nBrqcVUm0XZzdVHyDTDJDQrLpPI8eachw0lJZkyTXRCknJGFhAzq0kuTV7qXzoFqJD8Phwx5yu5Xo3Qgf4u4cPX_mbk4Reyej98Tr2fUmFgx0VU99J7r22rv9RhV2PsQeoUy0IHleQOA1FIVRDpYzMakqn1UmVovSwPJDfcPSTRN8oBIgXjb0_V"
+     },
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 22.49,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Zjzjw3G8peVg8wEISnDSg5Ew4G_5LcdSwmKo6WisFFXIRYQgNej4WKv0b7AfbEvBUdYVzcxxqCjxGIhYz6d71639wHnav-rCk7aHr-SM0YJdyXGK1W93iJj8Iubohb14C0uR_pauv8JZcvYrwF_hLICZ4PeicysOsG1dQ-nTtwZR4A5U1wpbwu8TeXQ7-C0u9BkA2FxlMchY8HsWkKd4_bEMIfWFiBr_JJeQVw4q13SKsJuZnEHThJmWEVqHNf-loiP4yVaNpsFHiCe0u8yq04jPIoWbUk9fvyrJjylcv60E4WLr8aBe9JZe_4sMWIDsX4LVRx6icjnAPcF3SpKz0NTAEn_MWr7Rk8AjRNKIRA3MmRftiTybmAYrSSGthkr5"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 25.5,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.y6PI2x9bB-YzK5GIQUP6s0BaceFB-sLIDGobQJCIKclEoHBWycYRbTesSTbwdwQsVr3pZkxGPrnbM3XrQ1rWotFpjGAMyKcuxUqf6fuHQqSpN2KfHbT718olHQDOowJ432HxWkPptP4z5DETmvwx9y7PUP35Gt4tRhT72fBybJvYe2iPBMmmjMc4GtLoAmyL0XwFwjZPfg9gKQppB1lwVexdGVIMNV5xRQ27BBlFYUcnov95oGuyVj5lrT2ZYZn9or1zI1xF1mm4rutzmHt2UMSlJvRgOHH8yERb"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 25.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.7_BwQa6i1VYmr4zEsu0qGQxrKvT8CDZJOWowQslTcuo19xXhqztH5YnEmZm9CiIp_AZbYef9dWNmT3c23qKb2-m81Scopax115OIOKxcIXBjihRA4jAO3W6xyeoceJpWqqMuHld0sm4AwpTgBtP2-AC33ubXEppoVSMPEPF0bqdo05beqeQV0CI_SsrzeBDkZPdMbd4Z8dHcxlVQQe4TN-3ZjAsuRZ5WxdkKTh-8fg81Bb6YWhdcKmfmF4g9fr9mjYeuWZdkASCp7yVLxWQAqA8Cah_nfQjk3yBbNoFcI-y4ELLALpGSaLFu5UdBQd0g"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 25.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.MWXGeVYxLvgQMoEcUivYuO6RzTYfseX_vQBi2SDeaUO9CdbO3Q1xC3l0Ufxq1hIzTaA6nKjuNc1u6WUcCGC6acqNM5oAOU_oGHnSTtz3QHWMgyyqQvlAWBnx0x43j7BKD-2oIHM4aP0-GEgtHfjOWF3t-nwpINvnXM92DhSy7IjD8sA2-M_rGxexQwBaTIhIZtKRzlyE4o-uvsZdicgzWiEisNpxymRRPKSZqUtKafguWLIN49dZY2pSdiPIvCXCSZDXCPmG1KSlBqxX_0o2Aee_e5CScJGeDpEQCcFq_fX6Gyd7aR28Yk9RiIK5BwxL9QLX0dFAY0id87zNyGf_7H43Uv_z7y4Y8sOQKRShKg"
+     },
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 25.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.aO3_ZbD16YO47MbgKLdkzU96PKKQ-lGk_frfmrG9V-gOP_K8JTDcZyShg8pyxQNt6kpE-l06RMYTSNhJclaRKV3usZbZfZjgQ-h2ijduacR54_Z16M3KDm9685_1qjSWUDd9r3bJGoGJ6ZfQXCDR_SDo4uHFgFq2WFnQxmr1whyXSx_DH2ujRHsWC7OEmJzyC3yuLGXxoSXJOX2WO8CtERb7kdir0lJ1FxrrLdWwBVetg8bq209uxWMw_bjYfg0nIO2npmHavkxpTlX2enHYu9rHqiD5W9mj1lVRGRylU0jF_1JFv0YEV4KvLqMt-N2sI8EEl9FTnrbLPDBiA5qAwTsWT3lk"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 31.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.fl0IUExIqBfVoPUCU0fzl6tbreyO95VP7K9UwJfxJgWjpEC-yMeuO3k3qGgi-pGtoJh0tH8WOdb6ZKCWFouLNpBgME5acFM52rdgPY7Vu8mlmFRSyJDJEjgqMU8MZE7lXP-UGsyewAHL-lticJ7IwHRClfiF6e2Q6XKMotB-g2Iuvk34TjYysWQBrQz6TESqgek_JMIRWIO6OQHxsbGZQdgGI6c8K7hMYPsfp6hWv57IErymmSa87DMhCRRCVi9pVJcX4Dfpm08"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 37.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.5Fonaz-9yh1hwyoBqPr6PnfkO5-ZygcqPFXjglWISBM1bQnf9xAqcI1tJiUMZONIjXiYgSVUPuD2tRXB8IDTl_2zRZBdklMw0_yKJehYOMAbXp-XuGCldCCzfOtPxY967m9KXwMIwCM8kO3pVDshypgytYQS6mn1AZ10P9ilmLGmsgjt4zCz_QxOuDq1VYXW7Vl6AFuC9PTwwpKpZCaQQWMv5QF-EANqL7N1ZukZAekJYiYfl3w2x8U08ZvWOWgt2B2JDwvEaUJuZUbS78wqXkk_qZGpml9yK3Kj2SAr2Lxy5o0weQPU9GQDZbcytHuRKkLZuEzoY2ZoKeT-Y8uDcvq-YnpOM14QJcXVIUBJ"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está a precio habitual (21.99 € frente a un habitual de 21.89 €): no hay oferta real\n❌ hace 0 días costó 19.79 € (25 de diciembre de 2026)\n❌ ya costó 19.79 € ayer según el histórico reciente: no es una bajada nueva",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/advance-veterinary-diets-hypoallergenic-mini-07a43787"
+  }
+ },
+ "f21549b6f5e9b75e": {
+  "fecha": "2026-12-25T13:09:55",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real",
+    "hace 0 días costó 20.61 € (25 de diciembre de 2026)",
+    "ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real",
+     "hace 0 días costó 20.61 € (25 de diciembre de 2026)",
+     "ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva"
+    ],
+    "notas": [],
+    "habitual_90d": 23.56,
+    "minimo_2a": 20.61,
+    "fecha_minimo": "25 de diciembre de 2026",
+    "maximo_2a": 30.49,
+    "pct_bajo_habitual": 12,
+    "dias_mas_barato": null,
+    "mejor_nueva": {
+     "tienda": "goldpet",
+     "condicion": "new",
+     "precio": 20.61,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.6s-rU4C0KaZQpraIF2BT4K1F2ER2B0FvPbCDkIauJgzBpzHPKbU7XwlI3_oZinF913zLjqU2Ac5ibrQkAbTVi5pBHrSiidoVZtUDCRUAPNvhT-u3VXRkBUDeGDYDqFjYS0uxtDYFFCHlU7MVcwmpWMGx1lPLsY8uAYxzxdoHI5doxL-9Japxm1Sfq29bqSzObfmKboiN2QrsLxYvMZ2eEFWk07p6meFX5uorrbSMzikSucOtOkOG98KyVlK0TXeodr_VKx8lPv_MtK1CqpvJfMox4icrRezJvdLqoJUVe0aL8pksoKZnMVcdhFFY3DvFPEGBD8_mKbzbqO6ZRExAjBPLpd6yJEf90m6HgzZq05hvB07i-nVYSsr7cw5S1a5yt-DRETTMrw"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 20.61,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.6s-rU4C0KaZQpraIF2BT4K1F2ER2B0FvPbCDkIauJgzBpzHPKbU7XwlI3_oZinF913zLjqU2Ac5ibrQkAbTVi5pBHrSiidoVZtUDCRUAPNvhT-u3VXRkBUDeGDYDqFjYS0uxtDYFFCHlU7MVcwmpWMGx1lPLsY8uAYxzxdoHI5doxL-9Japxm1Sfq29bqSzObfmKboiN2QrsLxYvMZ2eEFWk07p6meFX5uorrbSMzikSucOtOkOG98KyVlK0TXeodr_VKx8lPv_MtK1CqpvJfMox4icrRezJvdLqoJUVe0aL8pksoKZnMVcdhFFY3DvFPEGBD8_mKbzbqO6ZRExAjBPLpd6yJEf90m6HgzZq05hvB07i-nVYSsr7cw5S1a5yt-DRETTMrw"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 28.16,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.bhOYVTcNpisLhvX9i_HNB8ZImEYPWVohzBFW89_imU2xjHKQzhbrdjfMMExVAm1_rRH4ZRmC4wmTLvTPXooTxZo2nOW9gp_P25RTLkAHy9Fv8QTQQDKU5TOaw9zm-T2b7juuZbWkFXiUY5is2m7YoNzMBGUILw_kFOEdIhOfmFTduUAdZYLr9tQmS4sPAoEJvaER4SdSErrMQf2t-4F563aP9UlPdSAfYf3Vj15dTJfwIPEUFjqj0vlfQqYPKz8N58V9g-3oGmxwF33t27epdGlY-Y7JAHkL2Hc_5K8"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 28.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.dctsQLTLSX1avzbfXDWBV0ocQ50_a9-IQxXiGTaaG7lHbtVcc2jOTWxc8T0jUAfr8B6pE2Tu-KFr83V2hkfINu5lkUBcgEaXUmWu_ppwH0om5a5OQCKky_ff6o0lhXGYWB2Ydb0FwK7CmrUQ-CtYm3VcV3vegBP2q74DLpC6S8pUcIilJ6p1yRYPjDFLQBzoe0CT8N7Jc81AgewMryt8_2YvLobwmWlN7Ghq-mRYNL9boc3xUiVUjrpXqyHhGa4NGRClEjgE-2BjYHfJhnnfzEMxkn9vRRKhUP3ACHM"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.0DVMrvRxQPqtYw_mhMAcJbr-PoSidYwYKIyQ4S-GRWWbmicipfSrAizZH78VLzPxo_kUmiTPzP2KwAiVTYOZmqam0-HqwiqxZp4g-RmfdBKo0gPXFSGJBJNY3X66JKAF1tUBnzPfuMUViKAGkE9TDRXWbcOEUWdyDaxSIwovc1YewJ2MC9ulIYKjNIxFO0dkk6i69Aq3PQosy0Iscdw8bdJYVlhATjHZ02QHzWLneRlmguvWTLn5qecqPf2IJi5Y-J8_1R97PmwMv0OVsdplQ6r4Zw9Ihd5uvrCYL1S3AdzoYr-QRCUC_VskEXEsrB31BbmPTWeAgGXiwFBDrwqidhejm8mZ3s5LcjVvGmiOhhB6UwZFpvyvlrVLgY0p5Fe0KQ"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.S5Bp4EqyZbNsyYgEXvICQxh0S_IVRgJhKwzbpg548zZwI_iFz7XDzLvG2jCXBSVMHTkvExZji-Ad7CY11m47l6q81StSzu1_GdIj09cT3cD5jhPEwITlov_uzjMOu-7jCu92mHpzLO8LWJlVC3N6EPUKjKjtSw4t8fLRZv_QWdNf_HIhRWmWx31fnCbW_ZSYLjQrcoR-TZwFEALwX11QcAtYkAZvQcsnvoIBk9uCxp0zZniRQ0nhKLb545D_CaTv8okDSaRThZryTdoBbCAXP7R7gE1RcHHSYk0dOpbksGfFlufPIQBk8Odp-aKYNQIjTEyAgR5EmiFs3Ww6EbLXak0QO10gRt-BsmRflacnvhAOHwqUgkUwdsDQRJn-"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 30.49,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.PagHgPsPOPeWE8VDH5Q3KGd8Qpi1_jL6sELcIcMrnJ9XiMqnRk3voZ9NNliszessgOXqrXifunYK1JSuK7WVMP2J7lw7RbaVwUYfRb4jgQPJKDCc4_Sy0PjNsYkw1zAHzcGVCng4qBCe4P0nuKutym1EWQnAH9rdH0-4yXW53bufqDUnGVuZY9p7AVOqCNEe7NsFN4F7c-h42DWSVuQNRckl23sq1wYsO83qX3BfNEOfs4F2t6bxONN3kz426zQ3OgBt8UgFguptUORamvCQz6yH1RdQVNHPfhoyI61rsXRSemACsefDF3e_ZF1oYDJjjnsFHuxNoMBxfdbOR5yXgz3mpxNWLU31"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 31.69,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.madvYcUbDd0i2-Z6S56sQAoXMn6y5-8blc8S_q3_qHelQebNHphoJF3Nme2cTaa1ViX5Eg4A98Ngz4aMRFmrWiZiOVTU_9BueN7z4h0133WvB4Ynxk8aumaI46YL1M7nSSf9EjH-q3bg5ww3sYUEugpSHpM_cQVYF1zTEp1JbrRwbyrRGXUJrb5NhFN6x9UzAgko6tp9LjzvAy76Hic94NsMbYQ89sxxZWf2zTU0CDt8VkGzkfbNANYlWMgAhY8S5pkBsNjhM13fE0SdRWqZV3DwZGlUg90pfzY4Ns-1pjeiUWuu9bNfQxp5BKYkT7tj5YoGMulB-74KsKqYWP1ytCktv48YXGtMKA_RRTraFUpEYQ"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 35.94,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.BYxygEGxpuCDBbVJ8o20wblLctCFKwWSnr6S2OWm9hnqo9AAmFPg5ldlUeHBIwFWXLiytplIo9N84QYfxlq83iImBidpMYhVe471rNXPMloCqLM9qMKtgFVOxeFEWfgvjl5Uh1zhnXovQFEyU3HwiVqQZCdnyZbb77czDp_O1T5oNJiNgqmqZRdtqNNm4Upy8tIL_tGSb2J2G7egBVPAWmiKy6dz4x0Q3l5Sr3cKNS778jEmkGg7ElaC4bxxQLsLYhSqljrcMupSy-mqhYRCL1PLynf3fjhg_NPEB7YkSYeC0BT_cfeMGi9E_Zqv7XBfy1LfJfYs6TlMwCq6t2lj_A-s4Bo"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 36.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.m1mXQMTwW4PLWDTew_Iwt4cyLnM-gH6Rm2VGOzLsdVWMwdp4F0ckmc7v_gqhuhxmSMzC5AFrnI5FUsfs5jMsrn4SHEIsUA6c4w5CJaxwXSxM8E97aIoS_PmDg2l6Mzb1rQynR_Gcds2eUUIAueFesqErJBHJjP6K2WnlGCuf1t6mO_pY-_mB1PDQRQp4xKPhzqb2HzCbb9X3KTorwlBR2Msk5L4Il9rKZQnLFkP9LIWWfEmP2EGY8G3kDihtaP_dnk_JrLpHOZqt-911VXFBxF3HUGaF3JP2e-9GojE"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 40.03,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.e_5occTr5cxqFToiH2vA18sg-dTNYkvjsEoWeq4M9XLgfL25TU509bhTtAePibddj8aZBySDCEiazOGFEZ4GaZCg2-4fgAj2f9MT8ItlZTOTpySmj8WWhubBtZhh5ohOOIY7Rm75OXaDpVCI5CYg0Mx0SRNB2-tLaZMlOS2fhcXDI-dGqXdHU4_fq-3qv1tY-wezgCVA0U9wvzeZNmm2pTDxfB0pTNQiLRijHoHNmnGjsZQ8C-a6MJFDMvMrxV7llL-hDz9oYE0V15v5q9QzO7aL0OWK4lMcKo3Z_8o"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 48.72,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.-jtH7qqD4TOw49-OCpYLDsgJRvV26qadJnJGu1kXw3ZGsXInaDDkYZVlgq9qgmHr8m8j7VtIPTHLdNuHmM6hwF4uhbmXciNZIKK8b4s4T5MoZH0hsV_112Is8ti_wRlPFFTE8Qxn591E5fsobXipYUSLWaExURsd3JCXt31juZ5xu13lBCyy2sPXN0GRtPShDiGMkpBNtKDqyZex-sTfhgmgno81GfAFtGSDlez2ueW_c2O3ldQz2q5I1wQvo-OfHh7gFdEbPkiLIFg9vh0yW0Lu8-FESFbM68WohoM"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real\n❌ hace 0 días costó 20.61 € (25 de diciembre de 2026)\n❌ ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/nature-s-variety-healthy-grain-sterilized-salmon-adult-gatos-3-kg-35635341"
+  }
+ },
+ "dac908ca5e478246": {
+  "fecha": "2026-12-25T13:11:28",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "está a precio habitual (12.99 € frente a un habitual de 6.99 €): no hay oferta real",
+    "está un 334% por encima de su mínimo de 2 años (2.99 €, 28 de octubre de 2026)",
+    "ya costó 6.99 € ayer según el histórico reciente: no es una bajada nueva"
+   ],
+   "notas": [
+    "está entre los precios más bajos de los últimos 90 días"
+   ],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (12.99 € frente a un habitual de 6.99 €): no hay oferta real",
+     "está un 334% por encima de su mínimo de 2 años (2.99 €, 28 de octubre de 2026)",
+     "ya costó 6.99 € ayer según el histórico reciente: no es una bajada nueva"
+    ],
+    "notas": [
+     "está entre los precios más bajos de los últimos 90 días"
+    ],
+    "habitual_90d": 6.99,
+    "minimo_2a": 2.99,
+    "fecha_minimo": "28 de octubre de 2026",
+    "maximo_2a": 33.76,
+    "pct_bajo_habitual": -86,
+    "dias_mas_barato": 1,
+    "mejor_nueva": {
+     "tienda": "outletpc",
+     "condicion": "new",
+     "precio": 2.99,
+     "envio_gratis": false,
+     "stock": "out",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.ZcKRuVY2RNUBJ99oPTlgNqooQ5AS9MXGEIpyG1jjT_tbbiac4fa4YCtNVcWi5RbrdvdN80FHorc5rqp5ygPvyUtC4xoG4j9edKAgyC8RkRkRNZ48mc665Anpz4s3rNkBLzk2VpehWsm1edAvYhTQ6eeGhq37Vo86AUSUERvynthaAFYi17akodTIfbk3qJ4NGTJIjfge5pOEw8WOu3cJjKUyx-05xV2pTHALcedP1-h0fzU84O5lpZYqiE3ZrZNEXbAIyQQmOvDkNV0CjNC5bf-JQNx8pb-tc7B2JrzkVtPi9IGMTnZWyVrN_Fqz7EsxkTqiEWvSAMvC85fLUCkYH_IYwoBe8IhScwIIKAbdL9pFfYU"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "outletpc",
+      "condicion": "new",
+      "precio": 2.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.ZcKRuVY2RNUBJ99oPTlgNqooQ5AS9MXGEIpyG1jjT_tbbiac4fa4YCtNVcWi5RbrdvdN80FHorc5rqp5ygPvyUtC4xoG4j9edKAgyC8RkRkRNZ48mc665Anpz4s3rNkBLzk2VpehWsm1edAvYhTQ6eeGhq37Vo86AUSUERvynthaAFYi17akodTIfbk3qJ4NGTJIjfge5pOEw8WOu3cJjKUyx-05xV2pTHALcedP1-h0fzU84O5lpZYqiE3ZrZNEXbAIyQQmOvDkNV0CjNC5bf-JQNx8pb-tc7B2JrzkVtPi9IGMTnZWyVrN_Fqz7EsxkTqiEWvSAMvC85fLUCkYH_IYwoBe8IhScwIIKAbdL9pFfYU"
+     },
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 6.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.lHMsd5rkhrdfteRKi5dZItR9dlkoHt33Fah87zB9WQGksp4lys1WDveOvIaAd3xoGklAD08GiIgBSFKGPD3JrRroE7QMetGFc_XYdQAClXix2fY_cT5TPKq7Iv8j3eBYHCyeUuCQgVeS5UjsHKGYNQqC8u8qFBpuFp8IU8vSVm018Ia6oN15ykskJyjl9NDNgZcAm4Oh1JRKxz7mRipDIFmrX3-mR3wvQTapW930f4q0ISZaBVyx3e2iFb62b1BhMouJgZQGrQrgyxLCp4BuHisX-xNV8ox039qBUfq9_YFaHVOf3mLRQbjsFm4hGPitJa_hxoJ_dggkNkxd3F6CUqHzMFb0dYcZgwrjgJW9UARtJcueFjXuBVq_pXM"
+     },
+     {
+      "tienda": "kaufland",
+      "condicion": "new",
+      "precio": 12.1,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.p1X5ZUKrB01Sa4Pu_fKw1r9WpNOhnhXc8G20U84DpQ7rbg9lUwVjEdwukACm3XeJN45pULbr8ZROJgE7W0HxhD3Ey9S681Ji9dHPu3aa8LC7ezTMY6VcUNgUZiCxRUB9U-LkpvU96Yk0AgEouLLz2RiEgB-8vLdBGBSO_hTqa2kx5h8eVAmV32c4dDFzk0QPwFe1yS9ZncbU82Wnc73R52uk3STNDmZwuCA88XgG2rV3mQWlMVBSUhhsB06qvHxbuQ"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 12.1,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.PsL7rokX_zeVDiWHFSNq1S_45B0lXUAt3QjWsBgpbycmLzbuBOQMSbYDiwzYF0DS3yYp92Xv6D_StmKfVS__BD25nM6FbCvl21I8GgYwiAVh2ox8Pj4A6JFLzaQlXS_SskQ5Ogf7nq1EcF_BC-zkRfH4Yh7GNLAVn24HO1Dex5hxJWxA03vjW6YNJJ3sTfDAi4jrebEZNxy5O0dSbu_42iUhJ1_Qy5stJM7w-CvBpkW8NpSk2aWck5zMGqixwR3ZCrKcYX6oYyGZdNEu_iHK4iAa4f3x7hIj7vf2AD2Jnnoj3pmAIfwfFmZ1vwsjFezJ2ag"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está a precio habitual (12.99 € frente a un habitual de 6.99 €): no hay oferta real\n❌ está un 334% por encima de su mínimo de 2 años (2.99 €, 28 de octubre de 2026)\n❌ ya costó 6.99 € ayer según el histórico reciente: no es una bajada nueva\n• está entre los precios más bajos de los últimos 90 días",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/desodorizante-simple-n-clean-spring-air-para-lecho-de-gatos-8145393d"
+  }
+ },
+ "bff78b58737926d3": {
+  "fecha": "2026-12-25T13:13:00",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "solo baja un 2% respecto al habitual (88.73 €)"
+   ],
+   "notas": [
+    "está entre los precios más bajos de los últimos 90 días"
+   ],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "solo baja un 2% respecto al habitual (88.73 €)"
+    ],
+    "notas": [
+     "está entre los precios más bajos de los últimos 90 días"
+    ],
+    "habitual_90d": 88.73,
+    "minimo_2a": 77.03,
+    "fecha_minimo": "24 de abril de 2025",
+    "maximo_2a": 99.99,
+    "pct_bajo_habitual": 2,
+    "dias_mas_barato": 3,
+    "mejor_nueva": {
+     "tienda": "goldpet",
+     "condicion": "new",
+     "precio": 86.7,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.WWtuIQ3xrRI6QHacNozPJBuoiz7vfD0sMOI4KjaQP_TVM6MDKTR4Eg-fUrPQRjwlwklg-f3aZJqbgSFCHNj7na4AWnTucI5PEgvV46XZSGrRmbX4D6DK40EFGitFbEMPpYyFUkLT81rcrmv-F7wCIS4jaExt5hYlQIgQ4uwaIRRXt5gaIyN5GEDDmibVwHTCcSCmyAj4sFGKKyH64TydgbVMmJBWnvcQ1PLRWN-w-PHgWsRPBdLt0k57dWPhWd6O24KVlprvr2iack4Twjr9YXZ_-FYBpZ157bD58ELUvZfSalUUQJAnG8z_voo"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 86.7,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.WWtuIQ3xrRI6QHacNozPJBuoiz7vfD0sMOI4KjaQP_TVM6MDKTR4Eg-fUrPQRjwlwklg-f3aZJqbgSFCHNj7na4AWnTucI5PEgvV46XZSGrRmbX4D6DK40EFGitFbEMPpYyFUkLT81rcrmv-F7wCIS4jaExt5hYlQIgQ4uwaIRRXt5gaIyN5GEDDmibVwHTCcSCmyAj4sFGKKyH64TydgbVMmJBWnvcQ1PLRWN-w-PHgWsRPBdLt0k57dWPhWd6O24KVlprvr2iack4Twjr9YXZ_-FYBpZ157bD58ELUvZfSalUUQJAnG8z_voo"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 93.05,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.1N_gGTTR7VtNaoSN4iJpaYeriLi0_vLvaejyNkMPCMecvjF8Po39AW0ixYbHQA1ikdyOdFjIqtOAH9iQhuUjbzP3d00M7gTPMGB42sJhVinXaLn-buZLUzLXiCS-YxtUQrmfs21q1MBQd46Wo5FAhz7nksYArSf_kS7vL0uVkXVldMO7ePUnuz_s2Tvpha8xAHCyxlwaICKIiBqg9NaTH7NkbSMb0Etn86gJisLGb2zlslVRwHZvvjWA8j_rnyukbO-Y1BAlDqhrrC5GzZlyWu2vLPdFv2pCzg"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 99.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.mSc6Hpa03IwhaHfNZ5ZxPK3ZPIbtk-S9OVvT_Uz-mxaebPFVMZ86b46UW1jQGwIKTGnbatt2-81lq-03O0KcvHz49Flga4gEj81Yf09bQaPqOBiqym8kZ6kqt0oR-8aMFgX08F1VFOkvRJJiV_Xfj-PEnobrMfT9W1Xfm87uESVvksm0aZllEhmaHUV9ik6oKZvxd8HY_sZfcQHZoxssD-zOeKThLzM0_ZJiboGHYe1lTV7WXzvIcdDDlBxabIul6XhN1H3GnLNqI6fmH5v4lA"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 99.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.hlZqnucDx9LAzK4jPUBdsk3luxf2NYnjaMcnrs35MiyiOZa1kmy8DhxbyN6mUX3cuTC_i-ltycFsl67qi4DJuVZKU4PBMk0FgNaNAk9ltQel5PKq9hq_zek8X1xFmS_t53Ci4at3bWPhDthmwY-jtC9PqMg-mZ0oayy8OR2SKMi4QTTumq_hzFOAYWZgtGZZZkeoT9IjXIpVo79W2mlP1Uzz9hspC4a0wv2xcVC0cMRVgxI5FB8hIZcVxXtu8DZE0oIkLJ3QKqzWvjCeirXN0TIyGOi35DcTmaYEjo-JKceqj0LtoMJT4g"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 100.82,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.6ocvMcB01CtytRVtj2b_c587riGUwnx-0vz3BRP3g2uDAZTUFgsIAd5WAIefDsqDnyNC6UfYDZ5XJBSac6AqDD3SYtOUnIWbxCwoRpGiRjQNaDPFmeMsUHq6uWKlliFQSlnwLtNHftJlFwfqAXp7pAVm8Di2eyvobzt_pK9jnFof5Mml0-h32JRNixF2MVzeo4rY2At0W0VNNfMNs9A3XmkFlI2N4ngxW2ekboG8y46OPSOB5v8j9zPRHaEVI80pL4cuYlPJEx2bWTWnABfFCVR5"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 100.82,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.g4f5X-GeRELAsNskDJUHeuMwF8dBVL0fcxzslENQRamiX-9-H3RGw4bcrikwZaaGs3e2H04csWmnxYe6LalQ_Mz2Jd-sulW6ot3F3E4_HGUfyaCK5gzeiCW7PL-0vzUyrXqKm24GI8qh8ILPmX3mHBl0cYiDe4zAUA5hWGL5qLQn22d4e9FqD1X07WUP_xFlehuAmZF2wV-rwKWF_cDkpZTMMLNkZcb6kdGH1foKen_H-f5oiCh7chVCAniD6FcSfH4wARWC"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 115.13,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.sP5iAyd3VSB0oXWnUnROskrVy-vatGtqyUj2kgRlm25ujSry2J5nukvRlOsWzGeAivNatE8PbH_tp_4Vea5q-nD-M5wkqilbI5RiX_BkWwgv27U271DMUgW7udtqU3RnOAKkJwKvJplGsQWPEOkF28Rs73mQY-l5cRAiQkrNOLcq1uaoIQtbkaOssmaDSKJQcUKnQi4bSSCuGJmnRYEvdhfvsiOPr3p8a1iHFH_mvq5NMJFFXfMCTcAJQuxQk9A73zBBML_4EdldQw-mVh28sIIL2CTvK8ThuJ5GOZ-OBkatbFgRCwdEPQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 123.75,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.AHOMnQDR43duq58aO6hr_oqzn4BQRzadD0AmusmpzR58Fx72LDmdG9ZtHvmZOn5C8DYQDQDhZH9leRQqEcQF9TJxIvLkOaOPijNiG9mTo9m-2Pa48ntrnbMUc667vtWwQCFHNCK9qnn6lV6wGZnGe8bm1Dlas4FuAMdoOtw8TmDWZeP0jCtPEdmdb_GWMPe_tGQgFlIIm2Dc3hA6twm_OyLKHEW7ME3EI115Lm8lVfmUwulHjBwGibS2jm0eWpsPfgS2gtwy"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 125.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.kVPy8QVdiWgW8PxFP7GVwKHKTCZ5PPT2iPkWXbRx60pysVcKr-p9sFsiGOHS3IYvojkhQeE3Vaou68YyEpzJ-baMdmnjV1vxz1GtZUBHd9B6ZMes8YKZ7MkvKUFg-cTtphPrE4xisQxkaQ9acd-9lk-e6I2K8s9FqJK5ANb_4MyzmdnMAbffjodIxJSRDoWpG0QI4-gVKqpjhnP8e36mGS8zMPo4B6mK-KvucR-TBvdtSIBhRW4k63Vhx3IazGZxAYoqBLU4Cjji4-YaZ4PyytilGjTZVwyTNCwqwyl6AphGLlu33ObI4oaCTytDQnI"
+     },
+     {
+      "tienda": "manomano",
+      "condicion": "new",
+      "precio": 128.65,
+      "envio_gratis": true,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.adbB5wy2C9kiG8jRvKgMhxPRMOTOtxN_NVORFh--b9GI54F-h8I9s3nYeozfYcc-UBQGS5B3YJYbc_r1qjFIxc9caaLSQvzoW0zZgAlDWZ_wMsrUI0uSzeOnrqkkCwBdmDkDlZqX7-9GijlsKjV1HIq3xZP9Xar_ZpLTr_52Jbs5lTpnCCCjorTTddDVpLbm76QxTsJoiRGjAfA3dn7e2asg9Gx1FaCtRgWNbkVpKuJHnl64W8qawlDpSD7fLAsZNThLUvGVES7ArqV2Mx6cBHewjdopY1MVOgungRDnWulm"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 135.16,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.25ZVnS4wroWhrhj1_BL61R9sfzjjn8XJl0GUNsDXw7jHTw5N287o1Up_FNcw-xiJtpF-WN8us9hcNl7ham4FqpknyKqGThjxILXPq229TpniXBQZJLFjAocwDL05uaSVa-4vclWbOHHL90F_STB82h8HRFMCtFKegY9vVncN875OVDtZNSKK5bFmK_Z7aB81_JKDk_bkvy0Xa2L2lniEdSCoxNWd-aKv0zVAwrakLZC9kbkVILMEEEcgX2G5KcrTI4T98h21"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 154.55,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.E68z4u85ctUU61JozHdFzz171_AvpBGZuPIZKZzhnXAqmLwBN8vamLR9oK4HOagekMreP3SmsQwI9t3kFVwV8g-KSrj0R9d6k5JluHulu1kH8NXSndwfkVpQZGPKix9wdgiXJfpVpPaSQVg1uel79eSff5qAwoJvwOv_8zAl6P2lq0t4esR__h2jRJIvjRPyxi_oHwQZbwfuu-JJwrzgwVsrCgFfxNQSadeZ7nXePLCtwCLoWMPVMdL9QYYwOx3ikE34y63dQ34G58wNG3aCkaMhbjqHkDnw68gdvgpT8rGzfAxNS2iT6qy6BIxVWMIIABJbCQDYWQRDy6oTmCoSKC_h3eNxR1byCw"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ solo baja un 2% respecto al habitual (88.73 €)\n• está entre los precios más bajos de los últimos 90 días",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/acana-adult-dog-pienso-para-perros-adultos-e857f1fd"
   }
  },
  "e8a43c1215ba233d": {
-  "fecha": "2026-12-24T13:39:41",
+  "fecha": "2026-12-25T13:14:33",
   "resultado": {
    "ok": false,
    "motivos": [
     "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
    ],
-   "notas": [],
+   "notas": [
+    "solo 8 de los últimos 90 días estuvo más barato"
+   ],
    "chollometro": {},
-   "precioreal": {},
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   "precioreal": {
+    "buena": true,
+    "motivos": [],
+    "notas": [
+     "solo 8 de los últimos 90 días estuvo más barato"
+    ],
+    "habitual_90d": 52.4,
+    "minimo_2a": 48.23,
+    "fecha_minimo": "24 de abril de 2025",
+    "maximo_2a": 62.19,
+    "pct_bajo_habitual": 48,
+    "dias_mas_barato": 8,
+    "mejor_nueva": {
+     "tienda": "manomano",
+     "condicion": "new",
+     "precio": 52.4,
+     "envio_gratis": false,
+     "stock": "unknown",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.mu3PqYMlP9RR6RI5R3VVx_0C3C1cCmOC29CIg81n1Rw6isQ6ZNcW3lq07keXBDyxY6Al710CzrZIshCrP8mR-zIpasdg1Msmxxdp-JtMvXF0KXOjV9Cqy0Ue4F5i8Z022aLWCYp9HEjgrGmypZPl0l9iHQ6WMZ9RXCuZLvzGwWBYCIQUg9zCEmE6XO9lefUviFdGZLiZzAcoQ2FBjJ9JKNyGGPMmsDwznYH9AtFU16gG1YQ"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "manomano",
+      "condicion": "new",
+      "precio": 52.4,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.mu3PqYMlP9RR6RI5R3VVx_0C3C1cCmOC29CIg81n1Rw6isQ6ZNcW3lq07keXBDyxY6Al710CzrZIshCrP8mR-zIpasdg1Msmxxdp-JtMvXF0KXOjV9Cqy0Ue4F5i8Z022aLWCYp9HEjgrGmypZPl0l9iHQ6WMZ9RXCuZLvzGwWBYCIQUg9zCEmE6XO9lefUviFdGZLiZzAcoQ2FBjJ9JKNyGGPMmsDwznYH9AtFU16gG1YQ"
+     },
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 54.39,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.9DMTNqa6tx6j4Zas0o21AJhkNTziFiJwHnvnVw3X9CSA8Bw9DTamzsdmwPQOrGFi116J1yPwhs4orWR7YN6VSAH_IYkVJGYupgvdxMxcVkw4b6RiPKj8GSton4Vz96M2I55ZNCjXefKCHtGAuKXzBs5cV9ef_o6ymI0ieX8-32JEtacaZt-8r_VilQ5KF1bBAwFX0cW0TDZa8JAA1UlW0gCALDXxi-NKpKyBRR0UMkE-gYI2sacH80qNaWyhsyjJssyo1TzsSt_0n4pA-2wrww"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 59.12,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.lqgKlwhmPpkBlpSALmkHJiIxkxsc39fp1nXyqPoj8MTmuExqEexn_UXMSa6F-VGmlB8xrD1fWacI3-Unnw6vOPZ6By4YfAhnB1Hx3gr_qJ1gepyQzqtqSy6HjOamkkfRq7YNzr5jtg1nOyoskelf7VZUL6EjHsOgfdvbkWqHm-o3SEM3R3j1UFS1KNDbCztP4wlvIcQU2dwI_dOFX_xj7nBn3QC0HTAngWLZKzRyJHayZRrr_e6YD_bVZLE"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 59.12,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.OVMhe3_5j8ajHJrEGCfmR7f-wWuaC-PSSFaYlhFfpgMgFrIPf657P3BpRCoLmFn-6nQuNXXJ3Pj-f7SVdU5Jv-jdUG1E-2ddscEKDiMV9qxPDlBM3cvBSd705HBi0cxmEsBjAcsz0QM5BP37954mImRbPzHIWr7VSfPoT-NUTEt0Eb_Hl-CY-q3_wsn3xm05MqaOCYICN6JKCVp3pdi2sN776ODfSGwQm5lF"
+     },
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 59.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.sJdy-hGkrjT43v7OCFkcVFhFBtuyiOYFMvVYuLJyzYoolCO76poI7Et8ZDdk-zi3Of1y_FKzfhuwZHUPieeBVk361oogU1JTxBUEEMPyYjQ6WmrV66gTuTE9edrEWw0Fwv2iSoFzNFLHBA7oCyH91gnqkzlNnvxB4GfGMWDZzrnoILm7eFQtq6HaTgjfNRbw0iT95njEQKI1DC-koPhAbHgoQRkh65I-mB77ivvFDdrY5hM9btK9KgHT4G--JY3vgfXoFZDyHrHYbQ-hJgKolCx0GmUnTOqGpQ"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 61.79,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.HW_IrbOXCsHIlUuKDkb6BIGBpY5fgCOP0pcdUFVKxP8ksv34DcZvikkW3uSw-e0M-JsiAbboGyqSFOIriFXxFkIb9UwdTWit8L37iBXYAtZKGCMLcG6N_C3EhZDeRLstOqhC434nn6pyVXkqcZIEhZ8NO71Uqsy6Dh10euBy1IyrBMnVevSgov2-vFZl8g2PwyHTM7bdpTjIv2YuFD6MG7R_XxEf6moCn85MzZ5ZDSbH3Xc1DEiXDA"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 62.19,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Vk9HmFcqsM96UMUfVXhWiSYsHdB1NqdYNku0ZKUIbqVZpoDLpD0XFPRP0qR25aHFelBdpjJCq8WN8pXWslzUulT6urqSh6rSxcb02vcTwkMWmvaPv0Ok9hjfhhPso9IyH8BxEDQ8QFcPJTMLfggFu4n1Qf6VE5OcWIsSMvwPRVCC2lEyZYWDj4sbbysp1xn4WthejrwU0UgF-EJtkEt38GfCkAeShmVT-yV54xsrU2vu-GSvRYeu7FUD5i74Ml5BSnQo_vmPGL7lJrGCNAuRnXdbF4210u6oANbZ7buO"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 64.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.mrwKvPlfdzjhytZAttONmT5i2AAJBtZAm__stpvxbmQuyilpkb4oFEmeLI2mWyziZZG2VHncJ3bGEjTXDFVvt2pEij_88ueSnBcPiXjnlgdSe5YzZZi0zZZdm48lMAcNTNntKNdeBdGgzewWrfDdvZR5ZFA0C35zOj8wre3zBoGvisUjzMgoXcGr5_Wr7J2BMp_pyo04bfTS7_cc6Z6omIqYl0TFRCtbruIZ"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 65.55,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.AOX5NqlctcEnunySrs0pv1z4cS3xZV3QQl0YIWljrdcl9vnJxiqcEp-pt5rBlQFSIW81Ee_rZtbe0o5e_9bHiTO7vYJGhgeT6rsEaIqslAo-Ncjc2iNElOMiPV7IU3FQ4FHJLk-FORVAgeo4IBPWTqBOYw4Kzaxv0g2pe68RwaUS7jsgQSyXzuVapnv69xHhEl9Fq5DGpCZKAaniVSj-vmY8u3lRiNcuOeqZmJhwfeaUwBz3Zty5cK5EhHc0NbEupF9m17dKPqEURVLBoA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 65.72,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.KrL5vnPgqnRNKP-UCjHSyseUhmCUEoHyEtE8s6CE99wZSuTZjBXH5QdWWhEr06ELt4wq1LxeP12QhXi6r_Uq0RcY8fHoBNEFgNrOTY_-8zI4Cnx9CrgCcjN0Uk3b1r7Rewxce_fkb233OdEiuGCmBvKH5avduS1kvMiVyg5znRtL-NG8btar_H_dwlSW1Bb684RN25-amLqLgMMt-_wBOGa2gg0ppYt8x_7T"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 77.14,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.OfdDABfQ8_SllMTqo1w1kEVt3dQUaBr2FwMPbNg8E1Xj3M2vleW7Ryu_ffGCpo-5pjG6bvRQiw31QuH3F8d0ayBBiCG8vkmgCbnKgfCnyTbthSO9IM8LeCn6xvvWDq7a7auSWSsluWMExRYfmOofZxKGjCmrmENHm_qymxYC4wDIwW8QYQOOJLXHUk4XF4-wva523lO8iqENZc7h3PBd3cCJtV7FwllNd6sc"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 82.09,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.5PE804n5RDdwB9Kp8CAn1PZ_CkGu-xbhjs46ao1AaFO6Nkfxtkzg99haDJ_l0z6msXdM_Ofpis5OR0tU2bx-tT0Idc65972M70r9xjBvLBDvyRQLW9KKvL3yuSAYBrTxifTPLhkth53nvZqFhKPqpzi_coPkqlRQJhZIFKfumR1fon8Og31m6pLOH-RqwkiDe1xlGoF6pZqCtB118WvWWgvlxxl0G6VexnXf"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 83.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Nfr9HUzRf8u1XUOzTDVrSlX08us0TceOexlNueMIr0_tueMiXZ5mhShPsVH8vAcVaF9HbCZDegLbiViQfKa1CgwSdUpktMNy1i5mahMG3vZy7PHclKcvjZxVZCfyvHypiaVJ7coXEMA8oREpxCRgA2VQTR-h2RaaBVHpDZPSv6MPiCwXbZ9240KbWwZlkvqf8aIMbk2wCyVWhSKWUml4drZw3LDez8BhFxuo"
+     },
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 86.43,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.-El6KR-o0aNlga7-EDUG-dF_yODAf_gElNclPMkbpcI-D78hELbftq4_s2IpAcSon24aKMlSfnjIpnmhJGgqQFUkIBu1GsTkOZ3KbOH5yHTI-M2271eEl2z_CPPzKKzLwiAY628ohcEBMoMTxV1omHjZCCeBetXju6iDnpO20VhNUax-qmDZExd4CT_wVLhLyxiQNCxAhTZipi0lvlbvbi-IfQVmaicU9x7OHaIZZ8fCDuiyE7Ecd5lf0D4wZNZHe35mIZeqHUJZ1qkTd32510MM"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 89.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Gsx-ke2wD1zqs8p2i_8-kJf_zPj9wNNojvB4RiidybZ-hrbUqXnlpZVrB546mDGaCOPRNsDo174tL7gU6ULX2eHpT6OQKtBNYSY2m99OFYK4eKoAHMBqQXfHOmMfogtsE-r9vfMD27Hx6AJ338zexMsDipYoHLBSXWBGMLReOgbT1qkiuGGS94VGsV3NIjvjyDQK3dEUXS-NLqgfbnbIfdJe1DxgglsqIT608c-YLxnwZsE_bsaSaw"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 93.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.nELOvxM80B1e-g7ZkjQ_LnTbpn-e-h7g0EZNN7cmuDvCXEKVUzohooxYBX1rT-UuEgjnxv4iZSv5SB1V9YmkyfXZVQQ5WtoPJGClqPZ30QPRWQSHK1M4LrDUrI5DhmZ-6xqGuGz3SsVFVAm8SC6815xA1_DI-FxlMPyW_0x3UoOf5Ie6A3IKtxkIj9dPs1KVwzEaI5yLqrC82vlWTY54T_rJ4GI1MloHCpeaS3hFqbCiWuCxm6fRV04S1HfrCuH--tMX"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 93.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.0qM299ykXS7PcwjUQer7-Op2XXdLmOc0DNosI3GECsZwp5akSfvGdlWEaCmeSYs2cORR5uKnuFZpUX1qV_WpUCuT1XVtGsVnXCCaM65k9DUF8aQVBtshvVR0bdYYX5LbBp6TOvRHYBl2p9QBF6xlVvs2f9sNpUttBscyUImMsRgWX1n_5mbBI8Pa477Qdt7ghCdVXua-IIPHkcysExQndqpMCX7C3_NQYrvN"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 93.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.f38WJzt948G1120CwlzUViPUgItGeMFXr93Pj6qAGN9yGnB4zF3M0W1OPMcsdijQ4uf8QXF_ElXzeqApYKVcN0IwTqAHzDspI-izrFoEA2ZQgHUI0ufzh5S4bFF0O5AmeMj79DLPc27vjGXab3GNTb3LHG7vFesWeoVWWk0-gLDHp6OoIR61Odj9v_1-MMLBsGZsEL0tOUqjm9peoKP-jmr-JDg4AI-w42hjp6Q2WX-G2P5rzLi9xdKYSEhLTA2qHI8HJgP3iKswJw-X6NguRpyQ5HvQ1SNErBBcgFTf"
+     },
+     {
+      "tienda": "elcorteinglessupermercado",
+      "condicion": "new",
+      "precio": 93.99,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.9-OZaIANkiPGCVR1LmlLY2mjzr-kDyT_HcnTkhHvaq9knQ7RgWSjTRy7XOdwWrlJHi_YaXDuEdlGMPnGtd3cUR5YItFmyl5Gvxrw4u7AuKUZhGsHuOykDB8YCW5o9rmMMHzXPjbCzb_zzT5Pz3cERIIfI61oVn38Lus_3Z4cPkc3PP843WKKJFwYoZHog7cOjpkMy3ID1mwgcRkRpty5zUAeDbj83GR5zv84O4GQ2-7MFNSHrrRPn7MF7hmuP8CdbN3F_RLkLA1Kw0zf9kzDBnZzQ_jfutZe_7_L5_mhCml8LKnrooqVHRgyM9WGMESUTErowZae3dhduzUR7F3yI1zIIA"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 107.29,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.ERiLKU5Lr9L1_TAsPmuVFUrlzPXyYOs3y5tuR1uUOoxiY5-L5QPwfxneacx-7Om2HrjcqWquc1NKKLcVC8B1S2zqvBzPAy9Aoz41d6AnZBsfJEwJWeri3j5jAyUGQh5bKiCyWaP0KfD8bMM7LpTjFO7nBqdyM3WR9iaWF2CZErD3Bf1rLAZ2HMj8Ie-p4d2ECBhReb7PjRe-mzD1pSMMn6_K3-DxZLhEYnTWwowzvuM1pdjhbE8-JA4zxFJFQX_jrniA3cjFI2ErmXwQ2A"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 108.64,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.2Gv9lIkjAWtb5GuxWjGt9_dQiOie88Ai813ffkv6rx8bO_pbqMJT_hQjqlMu8PzIMOeMoQewl_hQMqCfTorwwTVHTqhDRygg8ICB-bS2OgSie313nxfPB_jYhzfo7Z-dUCwCyiU-RtQVLGUAXdGdogINJiervT1r13Q4aFGkXe95G_EFA4WDZranUgb49touDnaq7Q_OwPOctRYBAWnoXCP0PomNJvicBVwO"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 110.0,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.kj4wY5mECDckPd63FOGplEBGXcxSZHP4Bp28XRZbd1VwECvJIyKIqSp5eDvYy287O6BNjxBbzuGFfiLOkPwMECehyK87Co8AqkV8auUIQLt3PwWRmbCDcok7hoBGh1eijJ6Urj-Bw8tvIWmE6xgPUG9We9OWiQIXIAzPKSZUkE6La8jSDNhMplGMUBbb8212kxhNkr58hhSrc0AZel93zvirA5nVfQQyUPeElxZ3"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 116.55,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.IQutzoqkcnb-XWVKLXqant16WFKjEqg0j5hjOU3Bzw-d594ql3DwlkbGsDUvQM0MJi12HJzrLQM_M0HEFaYglsxhZfflph17n-0D39BnLaEqmz1wqfwR2H7Vu6iFaELyh_QKSjKf6r-ja8RlMOxb2AKaWsnUWhYWj8Q0n_ymvMcxwcceZiwHz4VfNAxh0-hVw0o2a2BBqBUlBvOSy7JVaTGhGmpO3YFoHU_Gwybb04quSic-VrKEEpjT5GEh0OQ5irkuxG1JBAnZ14k-X2K1Auk7Ep3rfsq-"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 123.73,
+      "envio_gratis": true,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.RLnRlAjGIG-V5h-epsh0FJm-nWz9nHFH4QNMAjVrghYE99eaAi9RN14peuwyr4FjDHnbwJLUcMDRnfbzqrFQHHQ19W5VZVqCoHc59xNuHZAVvYu7AO5C86VOKVWmR4g6AxyWfyramCB8y4Nl5fQbdWgSo9t8VkCvDuEwc4LoZ74F1AOQOfqFK1lasVKWzKeUEgYoC7dUI4psYiLv1KPy9RAO7ebzqJvnUXMs"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 125.34,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.JVYIZdXawSHUmUOXDnbOCWbntzLJDliKnDIGYEdLW4LwqAeKKYHXSEuX8Qr-Mu3MJ8Qf7c7dsBOu98FZzrVKp_bWFuNN9s-5HCtr5smq2r5Nuih5iQ9Hk9PfXgHyTTboxtf5DlSiePc_06l5ntHRzjQqAp5WJX6SStmmrDM6QgPaCu8Gm-J2qXhb8Jpozgv-vQoi_q3ueTICiAkOv3wME9WAic0wRObYiweSzA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 135.77,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Z5D0-HTC6HLNdXu848jNJ5iafApLtspcI20RKPSO2qbPzZ3NwmpGqawCbgAKtMhYSFprpfa7IoxC0W2E2CP_Lz5KmXfhh6ncohv9WlHzae8Mx6NefuEq_OxhDW4WJI-pThU5aCySegQzS1yYdG8NGcny56_aEx02utzmp0-LKnpdS__3vWjee4OJMVYxE1Q4_2R8RgGzeP3M7JcImethuk3G9sMnGayQIWJN"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 135.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.1ZP6HDj0fGhSOPiuIWr9kE-ZwtsHFvnYgCro84YQ0oGN5QB2Gw5U3EWpbEYdYyAVOST1VMWaLDJFpih1_DHZWQ2pu09_dkTQ15EtX1VdOKUzBd7SYhzT-lEMugs5LkwsMmDf55Sih7EEVRs42iFh8tLMp0xuf2rHrrBCxZg8ekKCrCWbniHYdn3bFgY_jFUvW2zXuFMAlenrvXzf1FMb3cW1HKahhjAi8ePM"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 169.98,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.C-O-S3_EMwyuY2pGV7NEye7_AZUnlVGl7WmWBQozxEI_l61-pYy4zXvxbptX63nmUO2il8aL8iSTrNbt_mb52B0hVYtM9zqOJTe6I_Z6Aeyub9d4qGGBUTmunPzZxfKCxsVrI86t4SPWAdSTuvD__COLyXpbpHv7yGUDOwlO_cViQwk-7aggF8sJL1uvKwvVvGRE4lqalcjk1r5E3siBcI1DF1h9Dp2Q1M9_IFRMDi5EKgujj8wE0R0Rm56DwEiGL_Hnk1BOH8jyHxWzaWFXXdMUhRs0qEkzaXlD1sWVuZU"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 176.38,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.JoXI50AVvYMOptL1ry27ksfpYgvheNpfnM3fKH5xFxFNCJfSm6Axq0ncr2RgqVs5FKyK_IxgA30_urYrshbKBWclHciGLGR73KcKEqM88b7APlZqkh8_pWr5C828D4RLG3gnA5vm1TaT7W2kl3YgYGASj9ng0wy05C2mSSOR3q3-fMLIpI5A4_M_yoIj7nXzEVzj5MR_OHZKlQSlJodFy7RPMcY4Qv0vz3JLhqDpA2XWGUBYPU-yFMwfgQ"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n• solo 8 de los últimos 90 días estuvo más barato",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/orijen-original-0a986053"
   }
  },
  "96ecf0be609d2e37": {
-  "fecha": "2026-12-24T13:41:14",
+  "fecha": "2026-12-25T13:16:05",
   "resultado": {
    "ok": false,
    "motivos": [
-    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "está un 10% por encima de su mínimo de 2 años (19.99 €, 28 de octubre de 2026)",
+    "ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva"
    ],
-   "notas": [],
+   "notas": [
+    "está entre los precios más bajos de los últimos 90 días"
+   ],
    "chollometro": {},
-   "precioreal": {},
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está un 10% por encima de su mínimo de 2 años (19.99 €, 28 de octubre de 2026)",
+     "ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva"
+    ],
+    "notas": [
+     "está entre los precios más bajos de los últimos 90 días"
+    ],
+    "habitual_90d": 22.97,
+    "minimo_2a": 19.99,
+    "fecha_minimo": "28 de octubre de 2026",
+    "maximo_2a": 28.9,
+    "pct_bajo_habitual": 10,
+    "dias_mas_barato": 1,
+    "mejor_nueva": {
+     "tienda": "outletpc",
+     "condicion": "new",
+     "precio": 19.99,
+     "envio_gratis": false,
+     "stock": "out",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.PMqSnd2y8OTfM-xwTDNouAqA1xwNjdn1w9bUgrsigOgCiQWXLXAXkNoSrROgquqbs8rMKRbu55WvDARnGajxonNSkQB9yebpQ4i8g-ikVbrXB4pVIO8b7kumLHNFRePd51qC4jE_Km1ossTpmiza37Hz2qlVbD5UoypFoJqqp_Vtt_JS7Q8DJpq6Jqh36kV9CZW12uXnxMO_Dcps4z7mArE9XFJ7FLUXbObebxH__uHtwq0bHVXpdZjEAI8RGsV6atJEfzGlgfs---XAi9uP9i8AnszBfGVkoMxkZKWPDH7Ge9_ndCNeETy0ptHHMk33j451hrtMd0G7jEsXw7MWcrJXl4LnZUt72bDZeLqN1UMTXvkvF9P32-dqK7PfQhFeQBY2SM6b3aoGViZQkNHiCYzyf7z6s2lg7Yd5OXi75wt2lUO6piR3ADUw"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "outletpc",
+      "condicion": "new",
+      "precio": 19.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.PMqSnd2y8OTfM-xwTDNouAqA1xwNjdn1w9bUgrsigOgCiQWXLXAXkNoSrROgquqbs8rMKRbu55WvDARnGajxonNSkQB9yebpQ4i8g-ikVbrXB4pVIO8b7kumLHNFRePd51qC4jE_Km1ossTpmiza37Hz2qlVbD5UoypFoJqqp_Vtt_JS7Q8DJpq6Jqh36kV9CZW12uXnxMO_Dcps4z7mArE9XFJ7FLUXbObebxH__uHtwq0bHVXpdZjEAI8RGsV6atJEfzGlgfs---XAi9uP9i8AnszBfGVkoMxkZKWPDH7Ge9_ndCNeETy0ptHHMk33j451hrtMd0G7jEsXw7MWcrJXl4LnZUt72bDZeLqN1UMTXvkvF9P32-dqK7PfQhFeQBY2SM6b3aoGViZQkNHiCYzyf7z6s2lg7Yd5OXi75wt2lUO6piR3ADUw"
+     },
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 20.61,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.PE8I_HJfE88IH0LOFo1cSBwK9khbqUF-C6TfdqmwU1pyeWkRk3Y-qTLNMEypnZhgiOlDuQi1cgzT3r3KUI5ehcNBdzCD8BzHMBs4Lw-T7Azep4AKBXNTgCwste_aL0YrAzWRhP9vTuD8_AiSeILJDif3urfbDHzjFyVITyrUzANZ6H2GUuCpXRDFxm56_mSSSGbkfyBDf1wwgBS5-jQaPPl-fRVc1e-pJePPi3zH3qSLG4AX4m5aXQhJ7wh6VxH3-8hc-_l_98GxAmhnM3l7bxUOA3DwsTziqV7Q0DxqsIbhIfT2LgFwyD1t-uZrKRLJETkAPcNkxpJmDYzMbKloeQOrmei3rKAWTZsRMRcDAi_7jFwyjxiG3aSU"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 28.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.MuGL6HR3yJxT4dmNYU3ErIH_JVkRI_RApe_SWYbRKIM4cvFGveX0JKy-L4rhaXGmB4yGBVcvXY0sk9by_HeVXir7yVs9SALwXMbQdqO8cr3OzUCCah_l-grH3JXJQ6mmy472QJN0VQc-T7UgnUjV5PtIxnnYPHdPF4i7JuQLlnljkvcDZz3qMK4JxiV6aLQ6MggAJqMPSRXvS_DE4-O9NFd1OMMQ-JDmjdy1TPJkq761uvYonMy01w9StGo1LyagatGbwkuUdQwJZLObBoXyeDiqorqgIN_0bPUTnXszxCBmZVpFEEsecLIRSqtxfqxByBVhNY79IrsHxqVqmK_WkmsndRDFvQHV1wWhlCA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 28.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.S5osHaxAYiOZE1mMIWx52t4EOJufhRqQWtg4ztaqP1VZQcCs7A-mCVM4V--zIcwONloxivvn0fsO6ntCDja4sYxmp8E-n_P7RwuRSXnRUchb5vjZbwWDPd6d3wR443SN-kNrAkuS9Wvuvqg6et5W3R2_XRbrqj25UmVHM6mRSrb8Isb-ZdhR_jHNWae3TzFqf8f4MlyfFHJIfJCX_vnWXW3fVuwjvl2j-m5QnbfpL5-Jav5kI-ioRC2I_T0GSkB_X82YPJWBJN-pqgwgu0F5VCXR1orQkocEij951Y8"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 28.95,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.xgW6azROSqS5mRLew9CLL4o0I3GzjisBgLN55q_zCNDDPjjKPIHcN7dleckzSa_n4YAXprL3N7joWDe0RsN_dcfRAar0idhfTnkTO8-Y2Y_o-ulvD_Wb25pUdivJkgLHfh8oCGiCJb0S_irW-ARf2LlWr5SAFCmBMISwQrjXgdBOPGdDkB_yibYuDLJgnHNfXmM34IJpape4Qe-EpHZYZEcN39myRm0IVwtUotD2-JtEUlQTet4XWztvw8OvfUgG0Z2BVtymbSMgft_w7_fmV_YePyXjH2P9GY_0glg"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 29.89,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.HkuHiM66_4hZ3flmIM3trrALJkSWNrWXsx_AU3Fr4vH-wrc3lq0PEoowYd9HlMYr91mUrolHqaTmpPVw-DX8WrpNlBM0FlOtxT4RL-vKVcKsPMRtWxS5bJm8N6AgtYo3CStlAi8uLuSQY4tZy_f5iXPPBRvPkaSoFwfKytS7DBigUBWWTuBWeQOIaRR8RhLPRqIzlZ5TEeaeK7asijtMAzITpxsjZwAkmOk10dyZZdnqnv2d5ZIrixEGGH6qKcg4u0UwHP2Q9EkEjT6dEgubI5uQ3s--77z53SBBsVP0rc_9OsOatHIZib4ZJR4ndWm6ICLfQbF2SeZF_QX3ybZBIg5Co-0"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 29.93,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": true,
+      "salida": "/comparador/salir/v1.CaxsIICxo5BSWsjlX3CBpWs7HMv3ujcHgKTUJbLD_uLtbus1H5qCosnqiJhbwhV1g-GhpTTSr1rSBoLbNfsVnsUupSPzDG6GOaJOMAx-qVah4vmIGMkmuOgWihrJVkvYwbNwiH7wxED0hiHfIkGOYlWB3AUQ1DEVk9idgVrPNEX9iA-ZoK1Kp5Ry-nxEUxBcoCivz8ICsycTcmpUWWrCpgCAZ9o_ZI50eAj-SgJkUzYZa8Zlbn28bMNFXKDKy3tF0m0SzXXo-9sTIYx5HQBpqjGGu10poPesYoWZtekGnU1K2ujhrigHRP1TzvHMdjCx"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.ataX1S0Ec9Uxk42DHrQ77IxCivRZcqBxrV-fd5HlLF-2zYxbBMjk_cqxMOTnd_U4aAvTORcdd_V8Pzcwy1J9LmXLezJcEJ1smbB4DYbi7lZbqT5kbbXOl9JZSWSF1OEGf65S9tao6xQx3jAfTPWfoqwWiXDYV5d0fxHGxFMPVJdx96RoRHeF-Q-ifEpYgXJFMPTZF8hDU9qwa-rZMVm6xIxm7JOLndhhGcbRw0VWcRUg-xPck4dt0ne-yTveTIoR_RqqDfJTYWP8qwVSPhwus4tRtO1zb3R51h5EMTfO4tnnO2j4-GoEUVQWUTWtjI3r5AmglluHDc5a8_5sy21tCRDB5-FcUaxmW9moMYFp"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.FAzIyEspHAvy980Z62N2aO6ulhHTvczmyj0IZLIGc7lROUuEoyLgK2fLFhOWHT11R7XqoWF_sKHzXfMfxTJOxY4gN-kDi3rQTWLTIjma6fEFG6tabHpOBWW1kkqsNC94E6xudMj0cdxX58TKtYxwL1HMMpaUCs9bKhjKELyhbbw23VfHwEVRCq0oMcyhp5fx1NO1iedKosMpcOw9cbQwSKnKmFYxRdAf0-SY11tqqZnpF1qv8oTexGJ88v_7c1-l_7Rirkrd2z9TisNzV0sd4KQ7NoTUYu9Cl1Tu1jj0etr-jlOLJcVE6Qfv1yrl4Dkxq-_3pmBW8wqRn2tclzkzQ5N17z7jF5vVgIp_KD13QtWOsds5mYMp9rM"
+     },
+     {
+      "tienda": "elcorteinglessupermercado",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.z7_p-wdsyyAFTQRQHatKgLxj8ouikFcQlrtuzb6IcZBd1rn8JHt1NgdaPQBKMkxrP1xsVqE0eo8PQkf-0GmbsV6Is_TXjmNaRYZJBXLFB__5gMesUrXt_XeT-5qm8DB11fICR4r2b2NNKk0c9jswHtVdHnQQ-FJhe99rr7eXkM5p1bzZlol6FaB6mE9hhBVe0OgS8iPxQoMRg0WqU9OJdP4nbBXCvg6gux9iN8vvMVvqigD5rTrrtSuFW8Ob2Egrrzh1XIGCNubvyuDGuiCg0b1SaG-6iQh06fYMd7XCckkWnJZ4857Ckweb72fVvoZ_vWq5YkXbo1Pe0YfwgLGhsvep60IILft288T94Z60E-YwwDUYEM4RisMAwiz6_8wRGyEgppqILirC-DYd0B5qO8Z2DL53EB3FUBAIcJe7JIusiNaT1i5unA"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.KoS_pq3SlTs5L-Z0VF2b1oSxxV7vXnnFZ-d7TVHMHvFgfhsrYeNfrAKdm9KjZM3muaezObUtwwkv2bdHw0hBgjLsh7vJ_SYH8I7XRnbi_AnAMwzhD2GHmnK6LSoqjoHSMUlkNEU7QlEU-a_-tGCXC1dEF1Eif8QFxVtXFxysLOG4f_Dsdw2qFLc-kKz7BB2MTPqIpLCULiv_afubFbiTrxVt9JSquL1vuubE5y2LeVeRScBMG1Uhtxzzs2B1HxpDilFl9DVFpA6jwpMc1pCxCMR5Xhnr9l1w3c1_Zb8"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 29.95,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.-CEzdzUU7pN54py9-5suU0oFSokM2xpqMSZsobGvBBEXItba9txyT9D8-1OKugfdkREloYH0KLPtmPkZXyM3zHKDzobPBXY-W26ynZUC2UY506M_bXE7O1NjM7IG3HNipKydR6DBSbywEYUTP0SyTYNGEwA2sohuyGBPb8cqr-61oq8ldn5MGb47b1hHiw6JZ6dh5uN8vbo9hDZYVlh_Hbwc-8yGHGMTomtyhnAuIA7eUDXC3oxqVKYzMVdUx_uwvPqBAnbDpE1tlXB9zTCQHWfE1t2UhVhGpGSkWoc"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 29.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.c4AwjaE9e6dRPYMtrn3toojHgH61qvGdhHBHbBmYtglaThp4m8kbD_jCH6fkYkvphdGsvaTJ-sJxdv1vwu_KbnYOipYLWjibsrkEV5BV5YsNI-wbKbgS9YJHQaZFeczz8NcwcAnIW75mOjVeUZyXHBiQCkONk2uLSdj3c2mnfcZziJ2h1pMhFyJFsyDwd-rUEBGniJsXX5uM5lhjCSDHojUkJQTXugZzH3p_B1njZJSVNFM75zPJBG_kdvR3yulU3YvLVFuZhMq8H82TTiU98_MBO7Wk5ki8VOyExKcT2h-Hzg7wBVZCbXHtmI9scimz6OaAHCoFB1hYoW0OLGFINvzmFy6-VAzC"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 34.23,
+      "envio_gratis": true,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.NhSDpGc_XumfF4T9D0CyE7vj7wFoeNntk1B5YwtqlF5gYs5MD7I6nFS1IpQKa_XAdV5mbEq0K970uNyYa9ZKizUMhLvl0zTPR9ADMDE1eoVS_QvchSUX69vvp7oBMjdscaQD9-MtQUzr9G3UKdarAZt-rjgE9vFiJhWHmHiCJ3mP7wdxfebU8nPOSYul87QNUdiThnYap3sKbPjb0_0tjSh8al8W3hsT4btuSv5ec4wdU77Zlunj9JJ-A7nQKC5KNKeaoztEGFSaMnOreBzIsRJBHAG6T7S6QRMCesk"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 34.86,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.pKCYDrUWrs8As8X7XCRurcRToCRdz4oOV7VOqumWvQFrwd3MSEkHJmchFmWUsigfn_HDHw3dI4q0Y82GNPer_72RnCqEOdncYS3qCxJanJqClWxgtx6dhrwRO1-XGw6tdnSUerxntzZBwgtFMcbYQ4YidGG5MGlGV1AoxZs6y8m4RcKQsmN8wWD-iQ-LHege7nHQUiwLcV5-J_P8mkdpF2IrBYvJ6nFyhOxkqiessnGQk8l2nQlZMo7nak9EN4kx3CmqGMpdx5uiguqbPNz_6zf3A_2OOQCAYWppHcY"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 35.27,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.pfsWGFJ7MuLf5ovktZasV6is8WGlpLN_xld6WC9w2qO9BgyD58W5w-RvgZn8w0XJ5OSanL9QiBi949gtUUTelwm2cuLT1_VBHf5Pj5LL2YrB39FEGMPgCDut-eCcnHf0oEYjh8WFdReAp0dujpJfD7YVmTMkKkSUKE3vPIhXQMlJz6QvsM8TzR69TXhbaO4OakbAg988CWM2uqiNA4EmHsSq9hWZBAK1WvVrVaDNcCojet0h_jnBHDqWREFF0rxCW-fHBsT1fbInV3Bdw5JHhHrB93Cj81lKRcZLOS4"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 35.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.h4RBuYijLLVk30d8EmGsFP3PTepIOF6eecKy3QeZtAVoUTEJUBI72ZCkbF_dTNKZ1awj72o-YgBkx0Jxb0wlMUkPnmITjsm7ESVvvvurR7E0gUI-1hkEAQu70RqV1vA0XStSdJzJAiaK8gpYATcBxnCpuRcd5RXoeCTdQ-XZfAhh3ysVw29ZtuOsp-4KHceB0cVq68JtokgZYK5uClFFRzSbVkrvkTpMNwEb2uNEphip22hOKIoA1YcJWejA3FvWpZaPC6SY9za4KdAxtIzj63qfMNd8W281qoQ0uxA"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 36.44,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.NOqIIKXjfaqM5leLXUaV8xQ6813TyoQkMEm6IMXHq0sUsdacTBl2bnG1TB74iC-e9uD28PVzYEtxM739MskqNEK5GHaJUhaSXJ6W99Ht8PYPBxw87SB-sF3i3rFziyWiiY7MF3UDPY3y9wxLUcR2h8Wz5uCBx0LSQ61TMneVVMIftuSapfHnklk717W5OAXGJhQ6saCyOLnEyF2vkSvec-YIF5hFGtoIHaOU-X2wLoWSQmpz5oQs0dEIZ6eAsk3AgCIt4xiTStfPy0K0GQAYOieZfohiTUOURdvimd_WJtjMlXgREeruMg5sJRnIRVx0Sm2R9-QjiXXG9tyvOobTsD01U08MdC8-Q1eOI5FMfc-YtPJOvLLhtWtD8HEBJqdsYjcgMBp7-g"
+     },
+     {
+      "tienda": "outletpc",
+      "condicion": "new",
+      "precio": 36.99,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.lIduqH0sBN4TU43wp5fNT781rWS4fTA1teB_-BXyunNPt99bkTl3kRxJTNVoMVk7FqV22xUj_9YkMK-eT4Zgo3e9cJw-B6xwGd2FRP3vZHh4wTJMFBqsgsxAB84LI3fa6N1YL16bHlRguYTzQU08OMiMiCBbmAaL-qWSTXe6vHQ-Ag5CjnA3N5KGYLf2R5iIKzK85at06tnRmC7O2DFPQ0ZOn52kJifNRBVcLoFeUJKY-fMewbl-Kxu48oP0VUz5LhJusmVl9PXdrLYoHyXZmtJfBIUnPJNiqdtMVIxPSyDZx7tuGyR258yDTT9pzY3-Z-HWRAaw0hwq2VYnpso9U9HPuDGGurJxWeypUarqBVVkeOij7sifFXyf_YIeI8Byc_ucbSaXOCSz0WVy36E5AgQTTcQCd6RCQoZr6GrmCcRke6l_fhSxJrahbrAj1WF-Rl1LSx0"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 39.02,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.yqNqwQC880RRbearsTXSPOqx8z2ShX6X-wiI4XFCG8EzSuNy7qKc8mhkYEGU91-pRY8yctCea5uGwEGKu5A3iHzYH0Cm-3VK1pwIkPh_rkfUDHmCVAq30TVVzjf5dt1xJ4-4acu7q_ioE_Dmm8a_qPI-0d9pUaHXqtrbOxIe__kjG-mYbTLv_cT1TjP8rhtAHSx2DknusoB7gVsYQdg1qyu9TqEE7f10DrNYkDTQnSyM2p9EvGCjoY-1w2IZ8Xvqybfc7DCX-ssvqou-TzFQcaA0wxYwnD9opRapumM"
+     },
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 40.57,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.GhGBaxgbkOohA-1W6PdpC5LtoDNZrrcMR19-m-bSFdUPARErv3QbwgvXrDvIsSdepwpVF6OIDBYlwI7VW2akKQBdGmmMAfydgmg9xUOPAg5gHGE_X9osg0Bnnw5drNNJ62x981pT9DAstdD_a2L5WyR4-dX2hgApLR617Vm7vm79mwaHptHgmgy8Zq8scoo2yatCYDrIuDmaYrKPGxu2SvlA_5-g14sa8qz9ASW8oNeeglN9E9zyyHqDvZuMzMw9XgrRz6qgrOKI3w_oFQfVWTI4DRq4l-TJ1z39ybIavTtcky-v-AlJ6q4KXztIyPWwK0BQIlMw3DdwCVHzGj9Fkrfz31F1hrCEN96LmghMtVqxiuUEbQ6EWtSi"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 40.63,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.CSbzmwTC4JXeI2ZOTf83fJjh8hsi6n72Bdy8LhMrqUuIe5R1jzRrRRnWGnSKWlA3Y4iO167-nkrzRYztZvHyJVICyHqoqwCPbKvtBDwku8bYhuguyZqSTxZJrecNwR6Qyj1PgSQF9qOYVnO_88N26degbculA3CgzQA2RbEnP8G542gTkG-PqknawGX_V3DJhm6iNDdA0xNFb4Nr1gC3EarrTH_I8VkRv94GXJ96Y3kLm_5X-Lw9p99MsTTV_SDt2lq7r-sShOFvxL3p6VLNdBTG3qscCFan5gECI_g"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 45.45,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.5p9UVYrcd83x3NCinRubKCkDPBYntCj13BFIuUTBVsXnMpUpJdrFiH-O6BDZWpA9NVUa0m1zb1RTyuxG2j1RWt5dbmr0g0QDxDbSber_6BLJqJi4LxcyTcLfJvJZmjQAjXIIVvyX9EytWI63NgigmMLvQ-ckCqJZhyw8D8cyxRjaLAuPPoY7vELsD85FTnWyIYgZ_ydRWXSKKbmonHoXnV2CRR87HOWvuUKgFKR7pNBo9ZVkalvxzvb7GEF4aXwFxkT8W-TwjCjkSXWjPM_WRjjP3YlulnmGsvRdizM"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 46.7,
+      "envio_gratis": true,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.EUPfpr001IolGV9N3s3XjPNB6WOqrrYPZByrNJt3ot8O1qEbL199nTzej8rhrx5cH0lo4xOph2WY_T1bFg-t8fivCQFK8vmzMoBXykC8k2GVkaPY5VhFNrf0FbyzNPB1EtyAeZpUm9qRODO8luW4qCrLGGWz12pI9r0PSymoaW6PCiObgqExg03A0FKrEVACtbANRH9sN-X9NDF-plbAPxwhOOo0qRYoaVUFCSG-JBncjbR9sgq67TiB8rsY4fgGCjx2OEUD9d4UeZ4H_r6ciCCXo021-51G73W6Gbg"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 51.5,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.nRJTmmA1wHbiGp4-T_-_D_56l697kXsvvV4gT9V-pfO79s1yWAaHBt_X330kztP6qFeImbEmqsCdHQ2neS_jG0gYxQBq_E2KfJ7U3YIBRXJIw4Bznekitwb9oxg7DiX2UEOQRr8SJx-EHcp0fNZwagDvW3Xhx8MELMrGfnCYmOxt8LAjDFtZQQk_p-_Hoj_HLMZnc-JaaY1EoOagRsD1_Q0qLSJEd-rWQSawlevDLjd7MaygEvnazO3hy9DbkWITAvXjMl6ljj067tTsXQGWqvehJErDtXfvSu3X9NwGpZB6lgBMjvRTPlWZ7OrAlIN_"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 51.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.UCnb1jNv58hEQ4Wa4jfi61vtKvGoR0q3f0NPeBRTIHKgKYqnepZrfLG9sgoiP3ttg2MMK4t8Fm5pzRcBngSVGKfIY5lE2NYsQvNgXwppHxX2Bp0Alq58Ip6yBEhIJs9DjmhfJzftKYwz736H2UFmOD8K_Ao-4yofe4aCXpOFAuGx9Qh92GyEbSX7Hq-PIRe-DSirDn1OEMA7-tM_trejxN-9eiJJlQCOUxOtE3fPq2IF86lRjbjfpPcx_YwCP2X49eIQ-z7ZgMVKjiuIV8XQRBTeE0ii6FITxO8b3hs"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 54.89,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.oS46cpXFUmgbTYHhc0F-n2bC_MaSTfScXOI8SBfwWBYvcjCXxk7MUaRT6X4cLKRIDZF0j9moORfryU0FKgEgVqiAh-9P6be6NuXfVrb4ydiNfSdB7msVnsqS_X48GY_yTxHRlQoqFzO2njMOqAxt3BxhJuLRzcs8I5OKXsKDqOewH2o9krVa4_0y_8dlNcy7UwvSxTJTEXI22vKVGieqNlmZc0b4Amlp5QbI-6jvX0QRr4bKpLMOqCDghtlF4Gmuem5l9tPrYXRxHBGXz7QEAwYSULblTkaJjeazTRPe3XesJECwuBTBuArR0YgkWH5W5mlVrKlI70pQU8va3BuC_pDLbHs"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 54.9,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.KpcZK59tNANfdFNe9GeQF0Uw-zuJ25a_q_yjJG_NwdzS0O4TxvMqhBX_mA9YBMGvzQoWRA6p4MkjS8V4iDDIDXWjABLS5xr66t01cDo_91iEed7YMo1JznMAdLALMZj73TjanKNa2PzEnrtFhCC3NT3d3M2Y2-WxpVu2hcSV8-7s5OKh1QdgDI4fPOI1vgntCtpmlombwPa_VcLOduRqgbl46Frtv4LcQWq59Bleref-AE1gKts3KvhHsUg9ZlGTkzaL_-0pn1XieUrFncekKkwNO1MGaP61ysadcU7Lu3QYOqg9wsnllqacfIomWqfV3oOjXO3KMEWxQvdTqcMxvaUKn4G8sbs6WBwrbgQ"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 54.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.1okQt_K6k5FszxHxwLtz2OhxA5bUxvJv_WgqG_VezmwpBsF5r_csMHB7ykS_aaRMTsGEQeXoseylC-5U0GtReQTPJrA4Fu0NVfJ3jqN4wWnIbl3f-7mrRTLY_ft9HOUfihInOKkwMyg2UFwnNxpRn55qsbNuoR0rAGaqr7hc9O7rFhNHCzAl9ANVlokKUmyNN9A1RuRZ1TCD2en5BRoA6Kmku1KmS5Z8iTiUubRfdcQD0s6ZZFDXuuICKC_NGSSmjGxSeByZMzxH_yAtnXBnfU9tYHYv630dyNPQzNOhSJr29JXDbRzsdFTsMqVCrES8OGJzLtH6bjgSZU_877GUYZyM5DsCfI8CaLbwxjV4"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 54.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.2WATBz5Ol16-flL4pnjraX4XXE1kx_kO5JCrbaJTf4QaRHvytdheS1XKxcoDFTKDVoC3f9yIo_WgNOMm8qoSUV7y-uxMDSucJ9zWJohVCrjhRaXidrDD40DfhZ-NJXXFFMyJ8pU_cegSKFxZClez41qSyJULC7sYwgPKTLOYJ0XPyVtpMsN0QlkpFQ84B4jkUw-VqJp-ANHnN_pqo-HQRvnrU4qMJQXN4TGpqz_byiBhu3HfsxUwAn5Vq3yQYCry4eKVS819ERwAA_BG--8EwimsEc23bIetjB6vO4nk-TgUMesZotxFt0rAnQf16-NDd90QDfCagZe5iGBvy8UPEhRv9RsEay5MZj1sNdojUTZ7KIUXdoJpmAg"
+     },
+     {
+      "tienda": "elcorteinglessupermercado",
+      "condicion": "new",
+      "precio": 54.95,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.2FX0meNP_It-CAxw6OvXNiPQ3k242xn662HTbKAsbDZ0bW3f9YTmXnenom4zZBa6a-Xi-p0GrRxFYKwPC5z8OysIuaPrQXwKXhnW6ApbOzPlkYxJ3fLqqP1gAq821HbQyR8TEcYK6kXevh-F3pLVBd2SyaGt4lVUGx-fPMwbX9XEKCvuihdVOjXXNw44ivKxKkzBGtxjcapYcJkNw659i3ERk8AR9Cp1moF8QwrEGXG681vR_9TaWWCMPsr3nzK-tpzaPrI-338A6xl08hRxxNmIpV6n63CNOtMYhasSjrOXqQeC02XRGazL05Ty-S0L55sm5NRVWewg2rXDALv0sisaorkm-A6OB074apps8CvkNUXeU2K-rfdinLX2FSRTzkv2knt9okQpicdwa2dbCxJgXaNG3AfQZxjxYqXzrgYWE95ffcJ3hQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 54.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1._BvTY9Zxix0H_a71Bw3-TL6M0hatdSiMsL2aC-UCvvQTKTpWr8OnFzFjyFM8Dfvn4PO6lOtLXL0Vy11NNmKn477eUd2Uc__FJxZX1GuB05RrKIKMzoLYMYJBXcqcsZKdGdlUyP0ix4TNhEzYx27YWBKKV4dk-nBVk9IvotfUug9qxTSvZF1W6d9sZII_oEiE_amsFIsQWdKu5iGGHhonMxDhxiK-iCNUd1GFxCz-e7QUSIRQyTYS6k9CBRLvyESST0wjkHuhoioWVCD-hjhAOsxnZuMWgLaZNRbnvQw"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 54.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.ZOpuYb8N4aMaxKFClp9gkPAR9jq865mdLy6xCwERERYT_SLMVvu7xNy45bBO6UelyqR4SIvBepiWnA5K_wZdA8jZqWDN75jVFPoIT1cJYIQKyjx9IH07tGSK66xlSsKvRUqASOaBjCV97YY2LauaEetjQ279xwRkkf6kKRRhfomFwRzGaqoBSBDI-W4IRFNngaV1Ef87z2ZGoY0NAMarQXiMveXiBhZjvo8-ejl2uaalplG7cMuWeD2TJ4rulYfbbdFeL27DE10jv7kh3nW1q_NBUQ6BoXePge2cAyo"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 54.95,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.4f6p5cvcXEfU2exaj0y-9d61vJceVr3V5eWPQjHO2Q4FLy41FgUFrZRA2PqqwT-61caOiwMMq_Pjh3jCJJuXZAWdsEErg7xQWqqnibzwWO5vTV8yXq8DID66xkLq7FW7z-_Hx9rXE3O4b39tyk0IW7G6bt6Z4o_x2MIbxs0as0zNFm3ggTSaeRzXWglphHzfqFInV3jMNw_yK4QQQzpirQxvb_SRDfO4IELjHtBBzr1icu1al0ucZ2ygyY5E_oRtYWKMDC8ON4iBLp96xGf9KdMdVmov8UgNMl3u-3s"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 54.99,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.7-5-3fy-DAnE2mpZfRaY7nIhDnqulQGvoOT1TAxZhl8g01oak7FdVTZArX2-6GkrIV12STMPYV1mykv3JtLUWDD32QIX8wjFgaXvLVt_8wh4mCwHIy8sRd8saA3K-2wSbBvlUns1DQaDmE1ZFmN9Iio2AsjMn6dmtD84ZHbKaRj9XsudLxRRMMGwVphioQiFRoAt9Hz0HCqr5QkWmXWXFC3PFZQcDhfA4cfP1xWa3yWCtF7IQsYX-saFoYgvlu7avBWJjZoEVvmHdsY6r1Mw3GiTwmc_rqu9kbK_vugeR3shAr0c74xI3B709CcbimTDFLhgMvZlsNIfFKPC0Dx7vjPWI04CYnmQ"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 57.57,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.drzma0JQnqErCRNsxgKZf4QS0EeNWSovW6vPBCoa9qmWmxxojaPePT2EYrQ-s0lKoJnIVd7H5Qrd4sGsO-3KU4EqrOgk5q4AuMP9PT8oCaLqGIIhenCQpaq3p59OfiEYdtrPL2_gx9wII4-QUzRLTrJdvbDYeC47NXmvgssrmDo3amhbPxVjGWNtQaVRz_ZB5scpzkbL7jjn9GydMJOy5CUBH_Wcu1PvSBbalO7Cvn2Twtfdn4dRupff-5XNWkGWfRaBpHSxe7MLQt8wREu_y_tbnpVcX51COOVuddc"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 62.72,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.aIHDeUYg6Vw-uKfa2ISCMKQq21PnCYRSJvyITK9A9i6WYnbW-ewAtelRykzPgH3Ynz8FQn0Tintg5pYMqdSJq7rnC3-fD9kBR-dcpGX-EPHMbJfUd_2NocsNbGte0kE0fEv3MRLN6aIBIsLgWFYRwwL3A1X_ZiVV7J3n9FzMs_0CGQH9oXPUeumski6B1iO8yCTjsTYHEXb_jltOdOsEyYTjeGkO113FXpMR3bomP0K-AKDLzY0b3aZ0dSt8Ngu5P4z6MCQ-DkYWUQDI21rx4rvrxvyBq4WUs-7Tik0"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 63.96,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Qse8iNS47URSAOq034Edv25Ud8Fv5lCjrErhbJmLa2t7JyCAK8jXzPyOe_yok1n4z07qiPnZ0f_UD4_N7rnzGMMeGATN7P-wGoomv0Ms0w9WkIO4fMglSFXvC49RZ1bLA5LKfcL6Jo8wunslQXFVq_LOT73th9yqrupK_QPnXxybLxGxW58s0EeOvKq9yGInpua6tXfeYSYRWC67gFkhEFM8nkXeCuWqNmKidh55Er0tjC8LOUz7EeckxESDlARjTIn_VdaOHyoLNPOyGHdVO4qCgxeFPxlARemmlho"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 64.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.tc9I1q_HU1gxq8XG5dbY9YshS3QhlcuyZ9n3sOiGxyskluNvV6rdnlSR_zMHrZuL7BcEXmCGUWK92Jw1MB5qVcyUpm-WVgtSFktE_5v5LY2uNOgeJTJWM6rLsH9ggBb3M5z9aPqXQ62cn2h6-20QwlXRn7-a7QJogzv2toDxmf25lxTkXfVT8gqXdxNEobI-jUPA0RwhkIk5vGwugVsRBcKoyQcnBKFcR33YqpeYJP_FJNqvZxtNWTl-u-zo1Ci3Yvd8HLmoaUOcYcEjC2k1S5I837efaZCENCT8JtE"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 71.82,
+      "envio_gratis": true,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.0YqqiT9YyCFmh-oqV9tMNpS33hRZEAob-hBObNlyeAbaLFJ6iwmTvoL3j4UcdtfUlmkwNJhUdcN6nBvJXcOKT_s0RTTk06Wzr8HZl2-HZ2smrsg9NKtqCN1N4nKSkN5CwcXePMxfOWfUk9JsG_hHt7UOv6a-TSvWNsc7O3w0O1GKfo05xaTcNje1F8FI4Fuz7Och3-L4c92PD0zGvUDNaIe2Px4KFHB1wMFvkBZw31aiOjsFXxPz0HjijdgVXT-Ke4nuzceA8CnzFvlvldbZTCKIkYn-LBITTTsph0o"
+     },
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 71.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.HCNkFv8gLL57mhZHShec6kAkSaIOCnu9yFInq6hd-IULT7ekAvEOGg11HKWUfijyWO_dCF1gKsitXFBUZIHYMi2-cYR1tj6UnSi4Hkt13pGGoeOQ0CcPMczrmWiAOOD1s2dDFvtYlIrYJZi_kH952V9rLCSHQymUuVudVSfP2st_amTdy2vsJbqSJ9YfPHLpigjVtLhxn3vkebXBe1RIolDbm6hWrWCu-kYUG2NxeXhqynuL6755JXepjzlSQYS27hd6usTdiLM4vXeFIwjKq4Yiim6PBRx-e4AOZ9tge3Vxlk4xuq20Gtg2RQgW6Pfdmh7kXPrwe7oVO0ntMovjcEsuC54P5oNkcNUz1tQX7RD_a_PyAGl4TrAaKJ84wg"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 76.08,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.0j1L8AO8aJFvPrwv2oNXU_IGNT95QVXtifSVeEKgcByyo6GGQkkHWYP1RhkpYS2ig18Gjq_0ToVaedgdyG55W1syMhXjoAYXarQK3qRbWxs56C433KJbB_X8gflukarOKGA-rMR8wJoiuu6eNwNfCD2hWl2UhQdIyr3Kc9-WXZmeN-tlI9Mduuo1SiRp5Fvr_21jOLYmIo2LxgRCRVXxW7CtBxNn4eFJF3XVWBqHdb6uQeU_JfG2Yi_pBl4IkYFPp7HKjUZoePbFpvm_-Ye11SHg0EPfOhdyH93EZvl_FWy8HvVpxgsFG_0fQEIZ39UJVqXcSyG6hHg_DQpL7xnZZZencWqizHEOn1r39u4nf0wTY3xsRYwl9ybGzeXWB5w9ZR6I39991A"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 89.01,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.TA6-0y8XGUbKz7tmArYig0-mXQhEOiHNVCorpvKvlTSfAoOROpvvTKb3XrslXE79KWXZPSBTxMAdmPjVroy_eeUJ3ui4CNlrvbo_CjJt2XjhOPJqSA2B5qellIf0nJFJy8citFAr_dijd0A6DA8enkaaA8y6mdg15cvsdbF4oKiY2xP58PTp9YMz_DXuLpKUfc7ju6SmRgxlCF5hWzJY62lO0Ba_hXs_MbH7_h1oVxfY5aYf_at7acIQ_Lm_h8QrAHxmErm6fUs4zyskAiU_8NM7JX1hT8noV5PIRUg"
+     },
+     {
+      "tienda": "miravia",
+      "condicion": "new",
+      "precio": 90.33,
+      "envio_gratis": false,
+      "stock": "out",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.JGAwnASPzccQbY0hKmpd8DmBE1ix8i3j4sxDMrWqNieuJhKCoVAN6PjkvHWC2RAfnP1DdjeOAkQR3uNSMKFHZ44VBEm-Tp7Pzh8HcM8oBsIC-1bC3Ei8oSKE_8Aw-BR0B8uladrzGbqIFsQTXWggZBy2QUe9Ulv2--vTKA-fJEQP4F-Ktjux_fj0E0q3gGxQEDSIeFwi8SJVelpF44sVOePW-eHr7p1S28bE0zYyKliDSa2NxAGxnZMFifSb47bht814wO2X5Du13e5klokfo5XP7yASVmGBcjr7qdQ"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 107.99,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.saV-Zghd89TvX6UIFP3spak1NiDvUQavnyecYqcboG02ontZWNq7eOZO-elrpkCrISnjObCJWMeraycA1L2QOSnsQpWnB__re9rw5Wp8lyy25E8ttxnu4bh_ECZr1VV2y5okALZ5oUi97OfccUlgp-_r0VuAAcMQv1rByUnCR4avm0CQYXARyAxdjnhP1b7X2roeswmX0LNPL7X9f0sBB6qclnlhkZ7dVrRDMF1MrnI_oi5330rGHS-9cpARtt6BfVIpN2vWKx6Nl2KwY0XgPbXVUJBCfdDNX1iCSxREehOUJFMd0gE5w621CGJqPxdillS5Es8wOUwwet8fhWBhzF0yG5PaGZhS"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está un 10% por encima de su mínimo de 2 años (19.99 €, 28 de octubre de 2026)\n❌ ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva\n• está entre los precios más bajos de los últimos 90 días",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/nature-s-variety-selected-no-grain-sterilized-adult-pollo-campero-b453b01c"
   }
  },
  "5cb52df7af574482": {
@@ -237068,6 +238351,190 @@
    "chollometro": {},
    "precioreal": {},
    "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas"
+  }
+ },
+ "b703e4fd8287d149": {
+  "fecha": "2026-12-25T13:17:38",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "solo baja un 3% respecto al habitual (65.58 €)"
+   ],
+   "notas": [
+    "solo 15 de los últimos 90 días estuvo más barato"
+   ],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "solo baja un 3% respecto al habitual (65.58 €)"
+    ],
+    "notas": [
+     "solo 15 de los últimos 90 días estuvo más barato"
+    ],
+    "habitual_90d": 65.58,
+    "minimo_2a": 53.62,
+    "fecha_minimo": "11 de noviembre de 2025",
+    "maximo_2a": 81.99,
+    "pct_bajo_habitual": 3,
+    "dias_mas_barato": 15,
+    "mejor_nueva": {
+     "tienda": "goldpet",
+     "condicion": "new",
+     "precio": 63.4,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.AIY9rRWRI0eMX0GrdhT1HSd4B2aI84GFYoGMlNzFQwmrK3ydfFikrFcmg-Fl2EM8fTjBIIRRhEiZWxyhiaEF9IshVj9ki-auocps6tVf4UyQa0gljCFS_TgSTSdREzkU_fS-3hxFgSmbqSPsbLbfCm5DpiMaRZ6vqi26OFnlDl7Vi2iGJPkEjH1CECjghwBFlImdTtCISWexw1eX40g5s67hIxAjj93SRm7X4cfD-3jwgP5yAmyOjvttQWvPkF_0YU95X86tuGs-j5B62nTLvUnCKEchjt3ChNeNqbssq5k864MTN82jfYD-Fw1iimgKaCybkBFfKBDmJ6rbLNHN4oeVJUzMC3vdI6cqiBIAR1wpITKa6tDZXa_ZquG1jo6BsbSwhJppZ0255ymkuE884QnWCTeAV6tSCukdex7M23Qn"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "goldpet",
+      "condicion": "new",
+      "precio": 63.4,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.AIY9rRWRI0eMX0GrdhT1HSd4B2aI84GFYoGMlNzFQwmrK3ydfFikrFcmg-Fl2EM8fTjBIIRRhEiZWxyhiaEF9IshVj9ki-auocps6tVf4UyQa0gljCFS_TgSTSdREzkU_fS-3hxFgSmbqSPsbLbfCm5DpiMaRZ6vqi26OFnlDl7Vi2iGJPkEjH1CECjghwBFlImdTtCISWexw1eX40g5s67hIxAjj93SRm7X4cfD-3jwgP5yAmyOjvttQWvPkF_0YU95X86tuGs-j5B62nTLvUnCKEchjt3ChNeNqbssq5k864MTN82jfYD-Fw1iimgKaCybkBFfKBDmJ6rbLNHN4oeVJUzMC3vdI6cqiBIAR1wpITKa6tDZXa_ZquG1jo6BsbSwhJppZ0255ymkuE884QnWCTeAV6tSCukdex7M23Qn"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 74.49,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.kQZn075g92CYJQptuQ6iDnsfqBjf8rzflSlBEKAM-MWCrprThOOAJ6HifuuFWI10pxXbDnMFU9KyappB8TGySdhm_IOOE4S3WsiQ_rXIwtvW5pVCQaPbYzuN8e2oKPkQnOTzS1qIHwRJhWibBkM6vTieappVZChOIgOGVGoE7rw9WTmuqU_LIxymb5BE0W0WzcFh24e9qLcntTll5giYI-EyvzNYWnjuAGNLnhwfsqG-ROPqB7SrHtM_dilsETJ2vOOiERwvsMgzDyeslcn7Tcpvsfsl2jW27rAnhK4JY0G5LgIpLur7dtcI-5JvwtMxqdeawJKuPsrAbKsn9zlJzuLLICZoZBX2Ucz4mWFXMJiJ9aI6Wj4"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 74.49,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.SEHCoTDIVNICsRel72gT3TG_NV65N0QASAR_ymREYLRnrGwVTgO6_aYRsFHuNcKp2HgFh1EnhQj02utUqPvzI_335bA_uO5u6uVsm-dn2iV0bRBYYYxf9IC9IKQarxkvxECQIoxdHUhVNpb1iheqqDlk4-7s0xGzTguNJd6OrEEvzJb0AcquJ99lArU_dthf0bdts_nNH0rMwB4Or9JNhgleo2iiC-G4q0ORUCLWr0ZyM3afiRAmiRFD9BqVbrUfgHcX-N7cJ4WFK4CVBZXOLdfYNGBIQJ2wSuYJHVcJ4atjOZpuaQPglx65xVDUYLmBzpXMOU3QU_PDBJjErH9IJ_02"
+     },
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 74.95,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.YySpaQyfjzwFDSyeCBOcNunNDPpZgEybpReCMwHuTv-Z3YtH2se7x1EV8kM39APasL19OL7zMT2SUnVdCNPBELA6w7cPGv4S49akXQv58JlW0OoEQnSSDOHTaBEhUUMVub3id3IW24kthrNHfL7fRW8rLFD6y8JEDUAtHoXL4Y77uIyJMWIIzbptF7yOlLGASLJsJvLIjNC9xm0Q9dHI73apGAio8bZzKjtzNSV_-507G5Nq_oDpYC7znkIHHO27jWypOsPpcp1G0XYfIc7tWppac5ONATNikQdQh-3em1KuwSzDqvVDXJJhopw7y2dvU8KNDnF2np8F-hTVzSBEqFa45TQB87ad_6kLng"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 75.49,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.4vOK1o5SqyDwHwwrSSKwSJZLx5k7Xy8iH_ykes9i4frFjIn4lFR5BMFAQrrkjuZmRkZneF0VDFZUcwstTKFjDhSpbjsgBYPzaMLRrt33tRUEc7zaeDx3yODpUA1-ORpTO-EDirt9iKdTBCIcv9clF7yce7U_3pdF4QPox9jRone67zVPkvGpOLm0MFUVPWjG5dBTivx65vL4BM0tWadpsSrIsJasB2W8MZIu8Z3NFLu18UBmmfgPMrS__6iAJyP3SRerRbwXXiNCOp9tUe9tLyI9UBt3LY8k_tj-Ft3dN8eX6c_8avyL9EM5KwZUbgweAujeFimvFiYjybdMuN9vWYOf"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 76.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.K6UG-In78DTCnFtDrkYdZPDS74djOD7T1J0g_In5vxagaJIWa_TtO_C3eTu19sYxB4ZZBfKBdWg3-iFlHmHcj_T0N8VARrQ31AHt5s3IsisdDUhbM9hPrxw0wqqShq9Knw6Ywyc_Blma5nDqUfBw3lmpQViC4WgRmdcyk7mjRMBrOUd-yFxXOjRi5zvJuon31VsRFWfmIp4cmzaUWdqI9_Fl8YQ3s97VA1Zv7aEl8Tvj7Su3bYrTks9zjDgk4FvuOsMLCms6lxnh3nD4I5ahIwrgMoVjGq1JVYKt-iwqEKWYBnwXv0AG1_Pb4ajiClR4QMIuwk58FoAVekElFfMJ_GCYBtxOu3GUvo5a8mcuFHXas-StYDt3wXT6Z7-lWN1heRsOEdGdgg"
+     },
+     {
+      "tienda": "elcorteinglessupermercado",
+      "condicion": "new",
+      "precio": 76.99,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.nNIiqHs6KResTR5y2xRyktxpX4Ld4Q-2dfODscWplBwx6G9oB2jUIMeggPbfFQrANnh7tVQ5MxYYOMVZEBjM1XtYgx4HV9C0KuPGV7BOMq60hBXWt5x6fLiWxwjLafeBvuGvquvaf5Y4eIo41nim-zggDKEaUoRWEbG72X-TmCnGklONp6R_23G_MX4c2DnVD2pdRnBTbsO_5_6Jwwi658t4vRdrQiFktDM6VoLHeMKemy4jJ7YsAoSwqrNxxQuGy9il0kyuQecMJE9eTdmbnOqe30tlMGBxRoTSsV_kPZV6v1jbKmwV9iRR_Y0H8dQXcIpHC4rWhIIn8kbYd9uTS6_OHIxU8lkFtzWs-j_V8Mo1r-yJqHHz8ezeByY3PShbNFGzcgyPh4eVSfTagqYJu9_ulL4B7_mQiHrB3StvMyv_IMtjkrDt3rgj"
+     },
+     {
+      "tienda": "amazon",
+      "condicion": "new",
+      "precio": 79.9,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.dqNRD1aUX9TaWZilZuA18eboD-ZEulU0fC_MxbRnjL8Y-mOAAvObf82OJ7Cq_GjXuX_JdnSSkib1lv0oDAL7NXtS1wPlLammi0j5q4LcyGyd-UT_YOrTRtuuHl-rsTR0qjRtwZRprRkPBdEE83PsZz1dywKj8lmzlV_LgkSFLhgCnlXsn8qW1ILjmtSk57lwinz2U60ZvomONbti9nTgfy6_JEBzzEiWHTw3Gpwk0MbJzyb7e-JojW7LLrw4ICt5_8QljhVv_XH267ny-nup9qEKx7KqE3uZPzUs0i-VZtAmKUg"
+     },
+     {
+      "tienda": "tradeinn",
+      "condicion": "new",
+      "precio": 79.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.FVl2LQwBgHXqvXzwxUyO4plBvUZdkpLAs49QOyHhhNPVhpwOSNCj6pJUsTybBL4OeiMqdD8nNHxBhTMA_unry13-sZw5lT2lE6PP586Dq0kVcpzV9WYrDGWuZa7GUX9CYWaYzXgJn-W5vJbDs9ndnp0vXAvf_n3QBHifwL4oAWmBNVFHRITcgQxjy4unMAhqBH46QSpeTbfBllVRRUF0wCx8y1SVkPVFVJWwcJ5FcAiGXSDe9mhXDsViXDHWcEW-1uwxK95XVnplN_MDdgjvAzyS8jglSKlB4iRZc8efKpNpiS22dxvpmm5eCsLiKgo1BrE3bqj9I7Aa-J7fazeyhWyh6eWPjVhclmyMZJoGPUiHwO2JDxu7mJtni1xZbQ"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 85.5,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.bibw2rEaUMkehd2Sbv-yFTFF2qn6KH2OQZ-gVPPnP0EhCZU8eoTOEfnNDSdM8rfFvYZyPibQZbB6Tc_RKUgiFqr2JSV6Vl7XDnNCgbKsOdhBXt0ib2FRUp3dKETlM9rLH6AODZNFlYTqXIxRphz8EUlFU9eEXVJ8WhYu5vKxXb0peiLiyT876qQMCkB5_EuanSnK-TSbClWqrJ_LshTEe1_mgxk3BPj_IhAiC3X4jLHS7oX7VI_PDzUKrLgSf14Oi08B6Rgj2sRKWvY5siq_EUYKZe8Ys9Pqy0ugMOsugj--PxjfB5rtS9UXg84K2RO0"
+     },
+     {
+      "tienda": "carrefour",
+      "condicion": "new",
+      "precio": 89.0,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.ht5EgLnd8JIrJxHuatWMFTpIbS-IQxhydNtGyGVCDUo5oTkB_dw7QnxjTjgWbb4onXB0eQ_Z1cafe0DJked3XLgL0xklA-45bErl2hKVUWm0X1ldQli3DodcKeJitj3DTkerPM1U0-P8KBqA9n30dyfHFbRJ5DkKt0johFHLw5iczX2AEIqJJfbDJ8F4NuHBpdjzHE-12llt69ge2s8ugjpAQjyI9H3GNoHub0yJ1_8p4uXDuZUUeTYb1YdPUCkE0dejJR2bMpjEj9CBk9BtorOjD21FKa5tCLR0koHfnGYvRTFfu5f5iz_Rn98hxp8y0cUBsWSz-DaiECX6zqlseAbkNnMx3_BJT40sawxWbtxAFR93kbxsQvcp2SG8kA"
+     },
+     {
+      "tienda": "kaufland",
+      "condicion": "new",
+      "precio": 100.2,
+      "envio_gratis": false,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.UnFGPXT5-38n3lkEhAEy7D1dNTd2mUuemWf0-PaSvrD_v5-0p_2q_JgFVWkImHMO6CFq_wymh86dxp0L3a-dGKydrSSptbdv6CGn7Cd5ZVENlkB4hhyEM27TFeQOdO9NtlRvlhqVDH38zdjyWIozN-Y-yr_Dpwi5NwWxUhbC4V2Skh473a7TzhcLaONpfuZP_g06ruKM1yALxWS1rsgZYfNYWjW8OMmHDQrvedhj4D5Ov0TM4ilaBtqbihHcFdvj"
+     },
+     {
+      "tienda": "manomano",
+      "condicion": "new",
+      "precio": 105.7,
+      "envio_gratis": true,
+      "stock": "unknown",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.Nb6jbCG4hLA2yuNC8h1VMbc71mG9idxdHN8I4RJA2ElZkKobd73QWRCnN7zwUNe9m46SjM2pCbLJzcp-OekvyPkJvLc6qP9ov53qq_fwMCMG1GqKFe6k8q-2LWP4lyMBZSgH0UhJpxNRjCkUiIGkt5qnlWZovG8St5YIO8A7-GYQ-_J2Vm5bp6BSYwAwH0TnNQJbYFfYD7hg1JApR8p_iUj-Km2VbdGErSIHZHXSe5p0JpKpwbv5ZKK6LgMeZ_g8JxK44ixlN3YCuUSBCUUeMk0Of0BPpRsWfmMg5RgbKDtDTrIroSOuNjt6SlFHZXq8Tn0pqglBO9szh-ax0pkw7UM-glJydVTnkzCsSr6-9lEfo8Ccwgf6Zcr8gr4nb8WjSBt-eIcu2sk"
+     },
+     {
+      "tienda": "mediamarkt",
+      "condicion": "new",
+      "precio": 118.74,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.gZcNM9uAMBlfgtRdUEXPBGUQ2mKfOuhPnPqAE2135UA_tH48M59bJTnTxFOsZB8xbFoe_8EMGEOHBZnxE0rsv7rb2WvuZLfn9NMKWvAV-wXpk0lW118_T0Wv7Xrg5WNf7Oe-tgGfIRSs1bPkb2tBFPsN2T1dbO0lLzps_j5ElT5ILVcPoFsPjXdugJcTyWq9P4WeQkEeFRjmmd-ZEixO3XRxd_Xstr8mo8-judSs7uybRocZ9C1GMuwGALZ-1W0kC5TypW2avNmP1mo-u6_w6NtA3oZuf4usM6ct9kp1GjXr2wV4nfvgVBqALdqDNIjJuq_I"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ solo baja un 3% respecto al habitual (65.58 €)\n• solo 15 de los últimos 90 días estuvo más barato",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/purina-pro-plan-veterinary-diets-en-gastrointestinal-12-kg-60f502bd"
   }
  }
 }
