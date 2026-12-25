@@ -4722,7 +4722,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw09c058ed/images/pienso_perros_acana_adult_light_fit_ACA351002_M_2kg.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "30% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -4758,7 +4758,10 @@
     "precio": 143.84,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 103,
+  "fecha_publicada": "2026-12-25T22:21:16"
  },
  {
   "id": "06327a7c2fe9",
