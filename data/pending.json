@@ -4528,7 +4528,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwf92907f8/images/pienso_gatos_nath_adult_sterilised_2kg_NTH88594_ind.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "50% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -4565,7 +4565,10 @@
     "precio": 85.48,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 101,
+  "fecha_publicada": "2026-12-25T18:23:33"
  },
  {
   "id": "0c8be0d5f668",
