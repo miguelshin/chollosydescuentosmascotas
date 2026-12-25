@@ -4950,7 +4950,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw21f8ab73/images/higiene_gatos_nova_clean_lecho_aglomerante_carbon_activo_NCL88474_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "40% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -4971,7 +4971,10 @@
     "precio": 35.07,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 99,
+  "fecha_publicada": "2026-12-25T15:26:56"
  },
  {
   "id": "0558f61d6855",
