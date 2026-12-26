@@ -12324,7 +12324,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw7bdcbc54/images/hills_comida_humeda_gato_1_a_6_chicken_HIL604010_3.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-26T12:04:43",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "variantes": [
    {
     "formato": "85 g",
@@ -12346,7 +12346,10 @@
   "canal": "nicho",
   "palabra_clave": "Hill's",
   "precio_minimo": null,
-  "minimo_historico": false
+  "minimo_historico": false,
+  "publicada": true,
+  "mensaje_id": 105,
+  "fecha_publicada": "2026-12-26T14:39:36"
  },
  {
   "id": "26bec3e511f8",
