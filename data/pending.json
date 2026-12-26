@@ -5359,7 +5359,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw125f2483/images/nuevo_gourmet_bocaditos_salsa_gatos_GOU12431427_4.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:19",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "pack ahorro",
   "canal": "nicho",
   "avisada": true,
@@ -5385,7 +5385,10 @@
     "precio": 47.99,
     "promo": null
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 106,
+  "fecha_publicada": "2026-12-26T16:01:03"
  },
  {
   "id": "ff5e81904f0f",
