@@ -5325,7 +5325,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwbc7950fa/images/pienso_para_gatos_esterilizados_pollo_true_origins_TRU88968_M_NEW_LOOK.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
@@ -5346,7 +5346,10 @@
     "precio": 81.68,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 107,
+  "fecha_publicada": "2026-12-26T17:23:52"
  },
  {
   "id": "12ff4b78d9e3",
