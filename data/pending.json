@@ -4923,7 +4923,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwfb079165/images/comida_gatos_true_origins_pure_adult_sterilised_salmon_TRU88025_new_01.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "¡Regalo!",
   "canal": "nicho",
   "avisada": true,
@@ -4949,7 +4949,10 @@
     "precio": 87.38,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 108,
+  "fecha_publicada": "2026-12-26T19:14:09"
  },
  {
   "id": "646b03a4ebe9",
