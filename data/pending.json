@@ -5233,7 +5233,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw83c88d7a/images/pienso_perros_royal_canin_veterinary_diet_hypoallergenic_ROY471128_M.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "pack ahorro",
   "canal": "nicho",
   "avisada": true,
@@ -5264,7 +5264,10 @@
     "precio": 195.98,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 109,
+  "fecha_publicada": "2026-12-26T21:16:08"
  },
  {
   "id": "2a1db4f584ec",
