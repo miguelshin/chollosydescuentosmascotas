@@ -237108,13 +237108,13 @@
   }
  },
  "f21549b6f5e9b75e": {
-  "fecha": "2026-12-25T13:09:55",
+  "fecha": "2026-12-26T12:32:20",
   "resultado": {
    "ok": false,
    "motivos": [
     "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
     "está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real",
-    "hace 0 días costó 20.61 € (25 de diciembre de 2026)",
+    "hace 0 días costó 20.61 € (26 de diciembre de 2026)",
     "ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva"
    ],
    "notas": [],
@@ -237123,13 +237123,13 @@
     "buena": false,
     "motivos": [
      "está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real",
-     "hace 0 días costó 20.61 € (25 de diciembre de 2026)",
+     "hace 0 días costó 20.61 € (26 de diciembre de 2026)",
      "ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva"
     ],
     "notas": [],
     "habitual_90d": 23.56,
     "minimo_2a": 20.61,
-    "fecha_minimo": "25 de diciembre de 2026",
+    "fecha_minimo": "26 de diciembre de 2026",
     "maximo_2a": 30.49,
     "pct_bajo_habitual": 12,
     "dias_mas_barato": null,
@@ -237141,7 +237141,7 @@
      "stock": "in",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.6s-rU4C0KaZQpraIF2BT4K1F2ER2B0FvPbCDkIauJgzBpzHPKbU7XwlI3_oZinF913zLjqU2Ac5ibrQkAbTVi5pBHrSiidoVZtUDCRUAPNvhT-u3VXRkBUDeGDYDqFjYS0uxtDYFFCHlU7MVcwmpWMGx1lPLsY8uAYxzxdoHI5doxL-9Japxm1Sfq29bqSzObfmKboiN2QrsLxYvMZ2eEFWk07p6meFX5uorrbSMzikSucOtOkOG98KyVlK0TXeodr_VKx8lPv_MtK1CqpvJfMox4icrRezJvdLqoJUVe0aL8pksoKZnMVcdhFFY3DvFPEGBD8_mKbzbqO6ZRExAjBPLpd6yJEf90m6HgzZq05hvB07i-nVYSsr7cw5S1a5yt-DRETTMrw"
+     "salida": "/comparador/salir/v1.Rz-_3aqDmCRMEecJh0OrZJXToCU9swUm1cgWQDMnkMlLXfz-WagA4jEV1qwv9B-kfyoNlNr0k5fiwONVxZN0N_3PDTtaNKJ-lqLMawWMeuOpZQ3lCBxdZZZvEx4pGiB0j_vTMb9lCgDFAvcGHP3rVOATl-Dfks1cfCJTRhzefd5DH8X6yhqEzVvYOIfxLrJSHN0EEiwGYHXo7GkFTXHSGilIZ0B0wE5A1tPD1nmwj1HgG8mkbKueMBfI9zdfIvsF3TcrHEjMGhx0bHWOZHZvFKkElNFs_9EB-3MvBVQ7rP0csgWQ4EiA-WhRhTpoEZUI7uOh32xLZ_Twlw2HhuU5giMq5ui5u0hIloENkOG14T4YxWDsxJ26DleRZ9hUXaR8X0T8SBOQTw"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -237153,7 +237153,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.6s-rU4C0KaZQpraIF2BT4K1F2ER2B0FvPbCDkIauJgzBpzHPKbU7XwlI3_oZinF913zLjqU2Ac5ibrQkAbTVi5pBHrSiidoVZtUDCRUAPNvhT-u3VXRkBUDeGDYDqFjYS0uxtDYFFCHlU7MVcwmpWMGx1lPLsY8uAYxzxdoHI5doxL-9Japxm1Sfq29bqSzObfmKboiN2QrsLxYvMZ2eEFWk07p6meFX5uorrbSMzikSucOtOkOG98KyVlK0TXeodr_VKx8lPv_MtK1CqpvJfMox4icrRezJvdLqoJUVe0aL8pksoKZnMVcdhFFY3DvFPEGBD8_mKbzbqO6ZRExAjBPLpd6yJEf90m6HgzZq05hvB07i-nVYSsr7cw5S1a5yt-DRETTMrw"
+      "salida": "/comparador/salir/v1.Rz-_3aqDmCRMEecJh0OrZJXToCU9swUm1cgWQDMnkMlLXfz-WagA4jEV1qwv9B-kfyoNlNr0k5fiwONVxZN0N_3PDTtaNKJ-lqLMawWMeuOpZQ3lCBxdZZZvEx4pGiB0j_vTMb9lCgDFAvcGHP3rVOATl-Dfks1cfCJTRhzefd5DH8X6yhqEzVvYOIfxLrJSHN0EEiwGYHXo7GkFTXHSGilIZ0B0wE5A1tPD1nmwj1HgG8mkbKueMBfI9zdfIvsF3TcrHEjMGhx0bHWOZHZvFKkElNFs_9EB-3MvBVQ7rP0csgWQ4EiA-WhRhTpoEZUI7uOh32xLZ_Twlw2HhuU5giMq5ui5u0hIloENkOG14T4YxWDsxJ26DleRZ9hUXaR8X0T8SBOQTw"
      },
      {
       "tienda": "miravia",
@@ -237163,7 +237163,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.bhOYVTcNpisLhvX9i_HNB8ZImEYPWVohzBFW89_imU2xjHKQzhbrdjfMMExVAm1_rRH4ZRmC4wmTLvTPXooTxZo2nOW9gp_P25RTLkAHy9Fv8QTQQDKU5TOaw9zm-T2b7juuZbWkFXiUY5is2m7YoNzMBGUILw_kFOEdIhOfmFTduUAdZYLr9tQmS4sPAoEJvaER4SdSErrMQf2t-4F563aP9UlPdSAfYf3Vj15dTJfwIPEUFjqj0vlfQqYPKz8N58V9g-3oGmxwF33t27epdGlY-Y7JAHkL2Hc_5K8"
+      "salida": "/comparador/salir/v1.zaes0tyLngoJcchCc_xrS-jf3Ac21Xe5TDK3m0-PNW9XsGGd8gecp7vw4m2yZxgUcioQj80jw-Xkq8H2v1-wEvNsJtbo2ffc64YyLqOOkSuaBlUiiisEQl91oxXz_eOySacj_6ZB4sh-JiHoA6rxPVKEhUy-tzaQusQBA0nvsxOZiqC9BVSR16fHNnuQxXcBGqYqeSgX1tKZKb5WDplC4CVKTeLLe2yGayKxik9UPo4TojX7DOlRyvLgqXiFhK2NjcqEJ69h9qLcpLg_ACp_I7HYuWZXWkL0AGnu4qg"
      },
      {
       "tienda": "miravia",
@@ -237173,7 +237173,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.dctsQLTLSX1avzbfXDWBV0ocQ50_a9-IQxXiGTaaG7lHbtVcc2jOTWxc8T0jUAfr8B6pE2Tu-KFr83V2hkfINu5lkUBcgEaXUmWu_ppwH0om5a5OQCKky_ff6o0lhXGYWB2Ydb0FwK7CmrUQ-CtYm3VcV3vegBP2q74DLpC6S8pUcIilJ6p1yRYPjDFLQBzoe0CT8N7Jc81AgewMryt8_2YvLobwmWlN7Ghq-mRYNL9boc3xUiVUjrpXqyHhGa4NGRClEjgE-2BjYHfJhnnfzEMxkn9vRRKhUP3ACHM"
+      "salida": "/comparador/salir/v1.SaWn1_TgwQRjqF9CDY4E9eze5e9Fneo39CoS-OA5cfZCG8x69j2mn9nJa8BlFv8HvU1whkNa_m2oRd6UZDGAf2SqkPixeJBGUNPqZF7NWeh69durO4tzhugERp2lO45z7J1KWs1sArEzE8rWdwDKPzGIqPXYf6ri8ctQAPBjIyBRNjxs7aeneUxvU64TRVsFEy1efzfijSJuy23kPNwTOj8qlxYAjIFFS87dXYoPLvO9Jd6xq-Bh4vywOeeZDl1pTd0CzQahfwHCbGeCa-0jH35Y_C8Om7zsXK1HZ8o"
      },
      {
       "tienda": "barakaldo",
@@ -237183,7 +237183,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.0DVMrvRxQPqtYw_mhMAcJbr-PoSidYwYKIyQ4S-GRWWbmicipfSrAizZH78VLzPxo_kUmiTPzP2KwAiVTYOZmqam0-HqwiqxZp4g-RmfdBKo0gPXFSGJBJNY3X66JKAF1tUBnzPfuMUViKAGkE9TDRXWbcOEUWdyDaxSIwovc1YewJ2MC9ulIYKjNIxFO0dkk6i69Aq3PQosy0Iscdw8bdJYVlhATjHZ02QHzWLneRlmguvWTLn5qecqPf2IJi5Y-J8_1R97PmwMv0OVsdplQ6r4Zw9Ihd5uvrCYL1S3AdzoYr-QRCUC_VskEXEsrB31BbmPTWeAgGXiwFBDrwqidhejm8mZ3s5LcjVvGmiOhhB6UwZFpvyvlrVLgY0p5Fe0KQ"
+      "salida": "/comparador/salir/v1.vDtsFrURLKLnl2n_y6Y64wsB-k6slHdeX9Moq4KqcYdy0LQSVjce2RTnOhnnUEXOmIruUBQfwXtruHnTp6nudz66XRpnB5xAhtY6Evfppev-2Dc3LXdAtYugFcolFuMrC5BzLOJLTskJPD_LMCIyrRMUGwEOaDzAJRY1a0C-ERwry8UzhsKGdaV8UFyG1KDdgkwT4WVlIrbT2F_7zYCwx066gMy0sOCnmyedPEgnnFTWoD1ut3lzCeRHBUIA-6LLztX9ujD4L_vXDeTzmot5uL3RwKltvvIWf9sguJi-Gwi-LrQ8CCKFnmGwmsjSV9Uq7oQaaqBf-FG9hIm22OpoBEzo1adTshmVw_9FKqJIZqtbQhj2F0L-dmdn4rL3Xadokg"
      },
      {
       "tienda": "elcorteingles",
@@ -237193,7 +237193,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.S5Bp4EqyZbNsyYgEXvICQxh0S_IVRgJhKwzbpg548zZwI_iFz7XDzLvG2jCXBSVMHTkvExZji-Ad7CY11m47l6q81StSzu1_GdIj09cT3cD5jhPEwITlov_uzjMOu-7jCu92mHpzLO8LWJlVC3N6EPUKjKjtSw4t8fLRZv_QWdNf_HIhRWmWx31fnCbW_ZSYLjQrcoR-TZwFEALwX11QcAtYkAZvQcsnvoIBk9uCxp0zZniRQ0nhKLb545D_CaTv8okDSaRThZryTdoBbCAXP7R7gE1RcHHSYk0dOpbksGfFlufPIQBk8Odp-aKYNQIjTEyAgR5EmiFs3Ww6EbLXak0QO10gRt-BsmRflacnvhAOHwqUgkUwdsDQRJn-"
+      "salida": "/comparador/salir/v1.sNo3A8FNo3d5eGYwPHKnsI3R3ssTPWDMYHxZMaJjdpA2XT9C0mwmjbYE7UGDdRHSid2fp3NSiXHsnNp4vIAgEIvay0ToNHOEvxp8T99T2meCWpF_rddtpYNIXbuvrM-co3LQasfOmcf89BeZVd31IHA4KABdrzo75riQSP8ZlX61IzosidTQ6SRhPnByhWQ_ytKKD3xrm1xq5yBOHWGeQa8iBa29oO5qjOq5aXK-hfLwy4yjDtKnoi5qrVPKg_NzYkfqWvUYGoyW3yUJumEqyV5mN6dQMFXUHM-vvo4sJlZTc3seZA4-8KoIzWyJpdTX7sNuUxxsIUsZZ3yc8FjypiZx2dw9GqQV4qxepOiqDbcdTnw3Jeh2elyI15-6"
      },
      {
       "tienda": "zooplus",
@@ -237203,7 +237203,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.PagHgPsPOPeWE8VDH5Q3KGd8Qpi1_jL6sELcIcMrnJ9XiMqnRk3voZ9NNliszessgOXqrXifunYK1JSuK7WVMP2J7lw7RbaVwUYfRb4jgQPJKDCc4_Sy0PjNsYkw1zAHzcGVCng4qBCe4P0nuKutym1EWQnAH9rdH0-4yXW53bufqDUnGVuZY9p7AVOqCNEe7NsFN4F7c-h42DWSVuQNRckl23sq1wYsO83qX3BfNEOfs4F2t6bxONN3kz426zQ3OgBt8UgFguptUORamvCQz6yH1RdQVNHPfhoyI61rsXRSemACsefDF3e_ZF1oYDJjjnsFHuxNoMBxfdbOR5yXgz3mpxNWLU31"
+      "salida": "/comparador/salir/v1.hhICr_fv4q9OL-3vtp7tYCKmlTpautOsZRLxcLryfSUPHBIdHAmCgNCvw8_LNZXsbXm2FidRLyphoE3vvDdhvCq7xpOv9VyHdMt-oRHRZ-GAm-josBYzu-QqhB-V9Rjp4LDYIC5jIxCGpWZ7rXJhnMySPqnWyDF-QvDQS6T5gF4weODL57BxZmMhl7uAbMIEH-Qn_RU2aLNiXm19VVGu_-PvGyvHIwTNwpuRyu-EsY173UNberlygiz9YRYlfv3VHX71WDeNOkuDlYBhy56LTuIVlAe1L-qDrIMY5Ps31kYBPWaTWbO4OWzMxfAfzxdQ6B9lIztJigIt5K3-kWBiv1dMze6u_MAp"
      },
      {
       "tienda": "tiendanimal",
@@ -237213,17 +237213,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.madvYcUbDd0i2-Z6S56sQAoXMn6y5-8blc8S_q3_qHelQebNHphoJF3Nme2cTaa1ViX5Eg4A98Ngz4aMRFmrWiZiOVTU_9BueN7z4h0133WvB4Ynxk8aumaI46YL1M7nSSf9EjH-q3bg5ww3sYUEugpSHpM_cQVYF1zTEp1JbrRwbyrRGXUJrb5NhFN6x9UzAgko6tp9LjzvAy76Hic94NsMbYQ89sxxZWf2zTU0CDt8VkGzkfbNANYlWMgAhY8S5pkBsNjhM13fE0SdRWqZV3DwZGlUg90pfzY4Ns-1pjeiUWuu9bNfQxp5BKYkT7tj5YoGMulB-74KsKqYWP1ytCktv48YXGtMKA_RRTraFUpEYQ"
+      "salida": "/comparador/salir/v1.ctZ38DwBetfYTPtmHMzOkxz0zjYVDRm74-cZNfIYHY6fdFhmKkCisc6DIYRuU9khexudvVYDHedT4YfAEheUMUTXDd5GLxzQqod7_KddhkE7J3veDyq0ukTy5zUkrTimHCxEiOhiwUkUNScl_aeClah4fsSanK6SqZ5ZnA8lc-nj7yJ1zHbeS3RQkS_BN3gPSkwZw2ahU2O9OVkSIwDr7WtH6avk36B3woX0dJWYt2dPXxIvbmZ13-Tj0kwv2FP8bwLlFs8hbDBHNy1wKgx20-1xjdJfAnpK7R7A6zFY7xOlKdIeCCrJ7ElYHU0ry3s8bHiidru0E1mVCgYgUhzqsm9uvzeA2W7fBTo5cHrrXfsE4g"
      },
      {
       "tienda": "carrefour",
       "condicion": "new",
-      "precio": 35.94,
+      "precio": 35.81,
       "envio_gratis": false,
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.BYxygEGxpuCDBbVJ8o20wblLctCFKwWSnr6S2OWm9hnqo9AAmFPg5ldlUeHBIwFWXLiytplIo9N84QYfxlq83iImBidpMYhVe471rNXPMloCqLM9qMKtgFVOxeFEWfgvjl5Uh1zhnXovQFEyU3HwiVqQZCdnyZbb77czDp_O1T5oNJiNgqmqZRdtqNNm4Upy8tIL_tGSb2J2G7egBVPAWmiKy6dz4x0Q3l5Sr3cKNS778jEmkGg7ElaC4bxxQLsLYhSqljrcMupSy-mqhYRCL1PLynf3fjhg_NPEB7YkSYeC0BT_cfeMGi9E_Zqv7XBfy1LfJfYs6TlMwCq6t2lj_A-s4Bo"
+      "salida": "/comparador/salir/v1.GO5hM_E427M-tZOQqcgVwDCC96b7zvhPa32ggETEdX7vBwFNqYAsAyvdZ1p4M2IGxafoqMNmFc0GaM5Io9UkB2mOB-dT7tYRDZp5_h4AWr6VK476pmF6poPrPo_CmdqKuVUKapnBqIRKZbbc2f1iUnQKVy2pPZNk1kV_D7pOW-J-ixtkCj4LLskV-WjZz71SzTPg6CaEbTfhYxVvvkpsNusUmkNZ9Pp0N3GP9J2rKpH8utBRYT11XXmaSfC-xmiJ7nuRQfR31eTbewlYizcP0FdjOfG7O71eruAbAH9SkjPHEHtuZnZzIEpvvttUtgHhe1jPfB2re6kuEdyjYxh8qDNrEMA"
      },
      {
       "tienda": "miravia",
@@ -237233,7 +237233,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.m1mXQMTwW4PLWDTew_Iwt4cyLnM-gH6Rm2VGOzLsdVWMwdp4F0ckmc7v_gqhuhxmSMzC5AFrnI5FUsfs5jMsrn4SHEIsUA6c4w5CJaxwXSxM8E97aIoS_PmDg2l6Mzb1rQynR_Gcds2eUUIAueFesqErJBHJjP6K2WnlGCuf1t6mO_pY-_mB1PDQRQp4xKPhzqb2HzCbb9X3KTorwlBR2Msk5L4Il9rKZQnLFkP9LIWWfEmP2EGY8G3kDihtaP_dnk_JrLpHOZqt-911VXFBxF3HUGaF3JP2e-9GojE"
+      "salida": "/comparador/salir/v1.M7hjmTvWsegmIkqnoORRrffYUm_EDLpDiEmHRp6j-AMAuKHLuV-X1fW5XLXO6YHyAucJt0F_jPzLkH1Oam-P9MOWw0M_eJYRYBKvQPpOgGmNUERfxkbNG3mw0Bs2UbNedoqnZgX-CJryJqXWvQG7PWoHDvp9CrAxA3yMOB_Qd1OtZDx3eMYCY7YU7m4jGq-P6KoWBngwwfgdTq-Mpj10ARSIrg_a_wA9_pdDQTiu8b98IGqeXNdJ1-BhKSZECOrGgoiSsQHkb5LPlXsS6MjJpa-EJ2yToa4HEVcoa50"
      },
      {
       "tienda": "miravia",
@@ -237243,7 +237243,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.e_5occTr5cxqFToiH2vA18sg-dTNYkvjsEoWeq4M9XLgfL25TU509bhTtAePibddj8aZBySDCEiazOGFEZ4GaZCg2-4fgAj2f9MT8ItlZTOTpySmj8WWhubBtZhh5ohOOIY7Rm75OXaDpVCI5CYg0Mx0SRNB2-tLaZMlOS2fhcXDI-dGqXdHU4_fq-3qv1tY-wezgCVA0U9wvzeZNmm2pTDxfB0pTNQiLRijHoHNmnGjsZQ8C-a6MJFDMvMrxV7llL-hDz9oYE0V15v5q9QzO7aL0OWK4lMcKo3Z_8o"
+      "salida": "/comparador/salir/v1.Gg9O-nV6l5lo6BEO8PH9FFMPZtzsApEq3s7xCpq2A4aFGfeq5xPYiX0FVZ-OSMNykJo_Q_kcbPuh2Ie6TH8siMbyHuKJDXrQZjnKo_me5vSfa11xsxKuJodQx285Hf5xvBJZdjF_2G06PYyilh10vhyHeJKUTmLOecpSifjtHL7rnEhwm9-8IYuECaS9n20tcMIbSGgkvFfa9mKQ8BRP7UlVTAjhIc7CEbJKcIv3joB_SvxJoUyr8C09siCOlLIBTtaNXB3C7W7sFcNRLTf5U_cLI8IHaGGJbuGfRTI"
      },
      {
       "tienda": "miravia",
@@ -237253,11 +237253,11 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.-jtH7qqD4TOw49-OCpYLDsgJRvV26qadJnJGu1kXw3ZGsXInaDDkYZVlgq9qgmHr8m8j7VtIPTHLdNuHmM6hwF4uhbmXciNZIKK8b4s4T5MoZH0hsV_112Is8ti_wRlPFFTE8Qxn591E5fsobXipYUSLWaExURsd3JCXt31juZ5xu13lBCyy2sPXN0GRtPShDiGMkpBNtKDqyZex-sTfhgmgno81GfAFtGSDlez2ueW_c2O3ldQz2q5I1wQvo-OfHh7gFdEbPkiLIFg9vh0yW0Lu8-FESFbM68WohoM"
+      "salida": "/comparador/salir/v1.im5Pg7XjrAnoyVzc5pUWlA7DA1dYZ6UWU7ePRvTpfIPbvgz7YL-SyasimBGxOETt6p3LwRC0Zunqxb6FWrJ2WQaEn6okGU7WYY_mw5U7m3Nf44ZiVGeSTKQdyb1J5tDef4tslHb6etvFpQsuQrUc-N9ZSEIb6mg-yaDVM7PJT-osFbXAqx9Iwyj90l-u8Qj6DgXUNPeebw26cP17Wb1sYSTstEWD4bwqtFI4hsd4kR9hm9l2Pv4NdyKzWCbG21u_MBp0WSsJzVTSTOEpKbX4L7DlispHuDUCNeseNbU"
      }
     ]
    },
-   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real\n❌ hace 0 días costó 20.61 € (25 de diciembre de 2026)\n❌ ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva",
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está a precio habitual (22.99 € frente a un habitual de 23.56 €): no hay oferta real\n❌ hace 0 días costó 20.61 € (26 de diciembre de 2026)\n❌ ya costó 20.61 € ayer según el histórico reciente: no es una bajada nueva",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/nature-s-variety-healthy-grain-sterilized-salmon-adult-gatos-3-kg-35635341"
   }
  },
@@ -237350,7 +237350,7 @@
   }
  },
  "bff78b58737926d3": {
-  "fecha": "2026-12-25T13:13:00",
+  "fecha": "2026-12-26T12:33:54",
   "resultado": {
    "ok": false,
    "motivos": [
@@ -237383,7 +237383,7 @@
      "stock": "in",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.WWtuIQ3xrRI6QHacNozPJBuoiz7vfD0sMOI4KjaQP_TVM6MDKTR4Eg-fUrPQRjwlwklg-f3aZJqbgSFCHNj7na4AWnTucI5PEgvV46XZSGrRmbX4D6DK40EFGitFbEMPpYyFUkLT81rcrmv-F7wCIS4jaExt5hYlQIgQ4uwaIRRXt5gaIyN5GEDDmibVwHTCcSCmyAj4sFGKKyH64TydgbVMmJBWnvcQ1PLRWN-w-PHgWsRPBdLt0k57dWPhWd6O24KVlprvr2iack4Twjr9YXZ_-FYBpZ157bD58ELUvZfSalUUQJAnG8z_voo"
+     "salida": "/comparador/salir/v1.HDVS_u7wrgRN584flRgd7bfMF_yKbodPN0nnip_WTXlE7CehvK_zqErCSp8CluuADBStPHuR3ApKaFgi0TuWH74ZvRQqDcti3k_rT8USBAg6Dy3OfXJ_IoyxWKM4r6A-e032shhFRRamxlmYnfw2CLPax9_CwWkiWxcQVUrBNblWiiwMzvTc3u2qPxzwX9q8FvIVTDGFD57I228AdwfdSZ4HyTUxiknJpbwu6BQO65v_B29wP4dgeNQeBEoQ1WAfMWflxzlf5kNhzIQhkx3fkX3aI_hZ6FzJUodPQxpsI089G_SEiYLgjAh6_AE"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -237395,7 +237395,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.WWtuIQ3xrRI6QHacNozPJBuoiz7vfD0sMOI4KjaQP_TVM6MDKTR4Eg-fUrPQRjwlwklg-f3aZJqbgSFCHNj7na4AWnTucI5PEgvV46XZSGrRmbX4D6DK40EFGitFbEMPpYyFUkLT81rcrmv-F7wCIS4jaExt5hYlQIgQ4uwaIRRXt5gaIyN5GEDDmibVwHTCcSCmyAj4sFGKKyH64TydgbVMmJBWnvcQ1PLRWN-w-PHgWsRPBdLt0k57dWPhWd6O24KVlprvr2iack4Twjr9YXZ_-FYBpZ157bD58ELUvZfSalUUQJAnG8z_voo"
+      "salida": "/comparador/salir/v1.HDVS_u7wrgRN584flRgd7bfMF_yKbodPN0nnip_WTXlE7CehvK_zqErCSp8CluuADBStPHuR3ApKaFgi0TuWH74ZvRQqDcti3k_rT8USBAg6Dy3OfXJ_IoyxWKM4r6A-e032shhFRRamxlmYnfw2CLPax9_CwWkiWxcQVUrBNblWiiwMzvTc3u2qPxzwX9q8FvIVTDGFD57I228AdwfdSZ4HyTUxiknJpbwu6BQO65v_B29wP4dgeNQeBEoQ1WAfMWflxzlf5kNhzIQhkx3fkX3aI_hZ6FzJUodPQxpsI089G_SEiYLgjAh6_AE"
      },
      {
       "tienda": "amazon",
@@ -237405,7 +237405,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.1N_gGTTR7VtNaoSN4iJpaYeriLi0_vLvaejyNkMPCMecvjF8Po39AW0ixYbHQA1ikdyOdFjIqtOAH9iQhuUjbzP3d00M7gTPMGB42sJhVinXaLn-buZLUzLXiCS-YxtUQrmfs21q1MBQd46Wo5FAhz7nksYArSf_kS7vL0uVkXVldMO7ePUnuz_s2Tvpha8xAHCyxlwaICKIiBqg9NaTH7NkbSMb0Etn86gJisLGb2zlslVRwHZvvjWA8j_rnyukbO-Y1BAlDqhrrC5GzZlyWu2vLPdFv2pCzg"
+      "salida": "/comparador/salir/v1.bBNF20srd-1TO-4mmxdXNObZZ7r3DxFod3BWvJ8RAkwE5V6yamjMBmA5TEWavEbEWLghv0HbRuuL8Pl6pfEJ3XZaWOnBi06uVFp0hJ1f7cIQvsFSBlN5KHdwjc-75vNvEqpW7CmJeX3fJ4YeLng4PXFg0kZ6TgjecNutJQi4QJ3sdmObfIWsu0t5_5OOMr_1ti-VOtN2X_Wr3yuiklFtSLy90-5mR56hUaOY59-BmbSbPfZfM1Z3bj5ijdZSEF-Q48zRNk1TassVSpI8Zo-tS0TmAR_oy1hIpg"
+     },
+     {
+      "tienda": "elcorteingles",
+      "condicion": "new",
+      "precio": 99.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.wdrwNAwaqLX0P9NPFItyYIoWoRkUy9RyZ0rycGhGW24BoGwWlW4IfKBhvwLgHx6njiaVj6RrzFkF3ZmS0KhqRHLdzs_W0OvKzIstZRz4llOpKjBWmSJ-Y9ylyFHp_ZKMCH9S1nWMobRibJHVO1QSh8ESuJE56AoSK06Ko83VxfEmG0juw-_c6r7ovga3zo15K1YuzWHF1NRzYJjS-g1QBvCA85F1GOB9o4UuDXZaA7CmFhTfOBNEk7waKtvBsTcotczn3rQULaV06EiFT4Bi3LoFTf848thYBS6wF51QpuRYfprALg_K5g"
      },
      {
       "tienda": "tiendanimal",
@@ -237415,17 +237425,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.mSc6Hpa03IwhaHfNZ5ZxPK3ZPIbtk-S9OVvT_Uz-mxaebPFVMZ86b46UW1jQGwIKTGnbatt2-81lq-03O0KcvHz49Flga4gEj81Yf09bQaPqOBiqym8kZ6kqt0oR-8aMFgX08F1VFOkvRJJiV_Xfj-PEnobrMfT9W1Xfm87uESVvksm0aZllEhmaHUV9ik6oKZvxd8HY_sZfcQHZoxssD-zOeKThLzM0_ZJiboGHYe1lTV7WXzvIcdDDlBxabIul6XhN1H3GnLNqI6fmH5v4lA"
-     },
-     {
-      "tienda": "elcorteingles",
-      "condicion": "new",
-      "precio": 99.99,
-      "envio_gratis": false,
-      "stock": "out",
-      "marketplace": false,
-      "en_chollometro": false,
-      "salida": "/comparador/salir/v1.hlZqnucDx9LAzK4jPUBdsk3luxf2NYnjaMcnrs35MiyiOZa1kmy8DhxbyN6mUX3cuTC_i-ltycFsl67qi4DJuVZKU4PBMk0FgNaNAk9ltQel5PKq9hq_zek8X1xFmS_t53Ci4at3bWPhDthmwY-jtC9PqMg-mZ0oayy8OR2SKMi4QTTumq_hzFOAYWZgtGZZZkeoT9IjXIpVo79W2mlP1Uzz9hspC4a0wv2xcVC0cMRVgxI5FB8hIZcVxXtu8DZE0oIkLJ3QKqzWvjCeirXN0TIyGOi35DcTmaYEjo-JKceqj0LtoMJT4g"
+      "salida": "/comparador/salir/v1.VyIllksMX22FOqJDpzChIwlsHP_10vW88ysbCpvVPDX3D1ToVqputYcveFnZHXpjmz8RzJPgoaUmjCEB5LNjALuSFd2Y7uLVkf54izwjbHtRoM8ycP6xuahuOKBpccBiRsXLgCDL92EVOgs_qK0Rq5_IRzIF15r-rTdhv9Ke2ZlgOR0L5bOHihFQy6C3nxMlC9NJX2MwsZyt_8ecCohTwIZw5PGGtejg5I0W4mOCKf-rl2yf3OHjxhWxCnItBy7sRt8YFdhgoZ_ExX-76GWckQ"
      },
      {
       "tienda": "barakaldo",
@@ -237435,7 +237435,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.6ocvMcB01CtytRVtj2b_c587riGUwnx-0vz3BRP3g2uDAZTUFgsIAd5WAIefDsqDnyNC6UfYDZ5XJBSac6AqDD3SYtOUnIWbxCwoRpGiRjQNaDPFmeMsUHq6uWKlliFQSlnwLtNHftJlFwfqAXp7pAVm8Di2eyvobzt_pK9jnFof5Mml0-h32JRNixF2MVzeo4rY2At0W0VNNfMNs9A3XmkFlI2N4ngxW2ekboG8y46OPSOB5v8j9zPRHaEVI80pL4cuYlPJEx2bWTWnABfFCVR5"
+      "salida": "/comparador/salir/v1.yJoiI-QoKBzdWsVz2E3NU08zv6ZxENA1bgCMYwi3XEsDH0X4mXL_maFlUYF-aPnBbCSVyuFBKbbldanL9Gxbu_2EsH9qf26Vk9NA1CqqJNV1XM2Nyu4SOdxv6eJI9R76JJie6nMg3BG9EGeuT6jOvcQcMPvtZnRKDBJQAhcYYf8z1bFn41QaxZTgtfqIzojcY0gugAVINCqNDdUatoNUQh97wB-_D4pZLdCcwjgsuM0u66GAo03HoFWA3j0AzkVigtAUD7jcBHnHM9tbSbqOZ9_a"
      },
      {
       "tienda": "miravia",
@@ -237445,7 +237445,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.g4f5X-GeRELAsNskDJUHeuMwF8dBVL0fcxzslENQRamiX-9-H3RGw4bcrikwZaaGs3e2H04csWmnxYe6LalQ_Mz2Jd-sulW6ot3F3E4_HGUfyaCK5gzeiCW7PL-0vzUyrXqKm24GI8qh8ILPmX3mHBl0cYiDe4zAUA5hWGL5qLQn22d4e9FqD1X07WUP_xFlehuAmZF2wV-rwKWF_cDkpZTMMLNkZcb6kdGH1foKen_H-f5oiCh7chVCAniD6FcSfH4wARWC"
+      "salida": "/comparador/salir/v1.rgh_7jWZ_NxbtTvyAT8OCah3MukDeh7-EDqTJlh_1vz1kYjpfAozgQ_gXKWWFaic5zL8ufGr9n63tFHGNxWeEIylajkbBKQ1Xy-QF1CeJAgjmOfFQuJKnOQ_QU1eyH12RM0p8gg0b_vTaiRoju9nY6F0vYQgLUH3c-I6ojGpyZlXOLRo71AqM9Ui4f2srq73YrC5sq9kVYBrZ5mcnE3AzmU7ZK-Td5b7X7Fze_MIT0J2khw4XfpFXCcygZCyzMqYzHCQp7ei"
      },
      {
       "tienda": "zooplus",
@@ -237455,7 +237455,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.sP5iAyd3VSB0oXWnUnROskrVy-vatGtqyUj2kgRlm25ujSry2J5nukvRlOsWzGeAivNatE8PbH_tp_4Vea5q-nD-M5wkqilbI5RiX_BkWwgv27U271DMUgW7udtqU3RnOAKkJwKvJplGsQWPEOkF28Rs73mQY-l5cRAiQkrNOLcq1uaoIQtbkaOssmaDSKJQcUKnQi4bSSCuGJmnRYEvdhfvsiOPr3p8a1iHFH_mvq5NMJFFXfMCTcAJQuxQk9A73zBBML_4EdldQw-mVh28sIIL2CTvK8ThuJ5GOZ-OBkatbFgRCwdEPQ"
+      "salida": "/comparador/salir/v1.oodKSrblLQsfV4umDjzYDnhiQ1I-8mOScS7bW_cjELGab0Ir74xVG1_MlTTvSgASyFpOA0qV0a1PwW9AdzVVKJQ7GQQdNzXg8XxtiKg4ILDq1s6yA77SPcTAXOP6XGt40yVXT4pidaFBlHz9FnU5eOKlA724p706cmUqhkdfK-baD0qw-7Nos_S6iiVxDaFeH0RWlvWijwPSVPTYlaj7XMnp9JcSlBJ0fHpV4CkGMCQ0I7wq1xXj_-NEA45iBwvkzoNQULSlWk-XuzDtDkVMrY-phbUz58svRp7ggYmrHk7WlULryQ0eeg"
      },
      {
       "tienda": "miravia",
@@ -237465,7 +237465,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.AHOMnQDR43duq58aO6hr_oqzn4BQRzadD0AmusmpzR58Fx72LDmdG9ZtHvmZOn5C8DYQDQDhZH9leRQqEcQF9TJxIvLkOaOPijNiG9mTo9m-2Pa48ntrnbMUc667vtWwQCFHNCK9qnn6lV6wGZnGe8bm1Dlas4FuAMdoOtw8TmDWZeP0jCtPEdmdb_GWMPe_tGQgFlIIm2Dc3hA6twm_OyLKHEW7ME3EI115Lm8lVfmUwulHjBwGibS2jm0eWpsPfgS2gtwy"
+      "salida": "/comparador/salir/v1.lbbPGzsmVMcS-imR7Tc1k_I2VnKjDzqehONQDU3BPHRi-X1O_xP3q3xUKWkMqIgBiwVWPiB5gVGQEWK6ag4mbcZ6t0mzHmcnIxvQa8hxs1zciGg85CrpJE2VLZTkNsbfBo1lt_3Ull6OB2JJHuOKDZPdbdTJPuuW0QC-VL4I_G3OJAbaTWVTFAQ_49GBceYjBUNjhxuPmSrmWy9hfthV-8zljzY6zFJXh-Eung_mWUMsswZN3sq3eFAWTY2346SBxg9bN1tT"
      },
      {
       "tienda": "carrefour",
@@ -237475,7 +237475,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.kVPy8QVdiWgW8PxFP7GVwKHKTCZ5PPT2iPkWXbRx60pysVcKr-p9sFsiGOHS3IYvojkhQeE3Vaou68YyEpzJ-baMdmnjV1vxz1GtZUBHd9B6ZMes8YKZ7MkvKUFg-cTtphPrE4xisQxkaQ9acd-9lk-e6I2K8s9FqJK5ANb_4MyzmdnMAbffjodIxJSRDoWpG0QI4-gVKqpjhnP8e36mGS8zMPo4B6mK-KvucR-TBvdtSIBhRW4k63Vhx3IazGZxAYoqBLU4Cjji4-YaZ4PyytilGjTZVwyTNCwqwyl6AphGLlu33ObI4oaCTytDQnI"
+      "salida": "/comparador/salir/v1.1yBfoL6QA_12Yjaw-5HDdX_E219ptdYgIFTQ58QJTG2mRh2C-STWmH3R6wSKQQMI1_xfc7LmZR1tdUwd3Qh0jQIWf_1IpqNhHyTwuQa_ccwejPh2jpX01hJQGfpCpJHTIwEVWPP9Wo41uuEgAS1Fm8nYrl8bxOayTqerT8d0z991nScl-oyNs_U8FGCPhFBrmdjEqElksczO5kg6AFwT4FeY1mxjTjQEC6OtNUjI5oKsBdtPxxETpJl-ed-FzqI6DGcSaZWTaJ96GdZtfzXpOteZKsjP9GVgikwI4iHDyuiyQTYI7jUFdZezQA7YMzY"
      },
      {
       "tienda": "manomano",
@@ -237485,7 +237485,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.adbB5wy2C9kiG8jRvKgMhxPRMOTOtxN_NVORFh--b9GI54F-h8I9s3nYeozfYcc-UBQGS5B3YJYbc_r1qjFIxc9caaLSQvzoW0zZgAlDWZ_wMsrUI0uSzeOnrqkkCwBdmDkDlZqX7-9GijlsKjV1HIq3xZP9Xar_ZpLTr_52Jbs5lTpnCCCjorTTddDVpLbm76QxTsJoiRGjAfA3dn7e2asg9Gx1FaCtRgWNbkVpKuJHnl64W8qawlDpSD7fLAsZNThLUvGVES7ArqV2Mx6cBHewjdopY1MVOgungRDnWulm"
+      "salida": "/comparador/salir/v1.IRIKMNJWn2BpsXTugcR5gfjN0L-g7MbFp78GA-ypzxtiZeBa08FnyHkLOzfIdpYVlZDGBbZjo3iAdVYEIBy5q5Q_CxY7cKdPUtFvxDMiujDJIN2Hr98nKLU1adTrCHjvlwkIbcYC49rVCBsj5UD-g9c0zBr6_cD8-3WHklCeT1RdJMNF3zt7pEKgp8KhlADsb7eCS5XJ7BFw8bc1Whgdp_zYyN_E3lQvqZuAj7E16NNcvpvV90O4zE3xN0p_uAWK4iDL7CYaGnhCcNb46ksX9HZdeRnFZBY2_ONOr0q-0jaZ"
      },
      {
       "tienda": "miravia",
@@ -237495,17 +237495,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.25ZVnS4wroWhrhj1_BL61R9sfzjjn8XJl0GUNsDXw7jHTw5N287o1Up_FNcw-xiJtpF-WN8us9hcNl7ham4FqpknyKqGThjxILXPq229TpniXBQZJLFjAocwDL05uaSVa-4vclWbOHHL90F_STB82h8HRFMCtFKegY9vVncN875OVDtZNSKK5bFmK_Z7aB81_JKDk_bkvy0Xa2L2lniEdSCoxNWd-aKv0zVAwrakLZC9kbkVILMEEEcgX2G5KcrTI4T98h21"
+      "salida": "/comparador/salir/v1.1S1Rc6TKacEUuW8zUbWK0Wrxs68caXHhykb0o8UPSQbUqF-Bw3LWGeenh5uIcY7GMcxCH7OV2pnjJ-haYEGezpVnEZ8JwDEbQtVDL4PVgilxIe4eRdRG-PCcMz2kcMnmS9s2re9SuNEUBiSGCbKascKaAeG3SOSjArLs3mwA54h3Q5Vr3XhIHk2CgXGsHpWFcd42swAnleUrF4BIfLjsEpXQhVdnmMrrtEuct2vRZHDfraKYdTm8UtVbsv_U6ocpI-ZKdRca"
      },
      {
       "tienda": "mediamarkt",
       "condicion": "new",
-      "precio": 154.55,
+      "precio": 154.96,
       "envio_gratis": true,
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.E68z4u85ctUU61JozHdFzz171_AvpBGZuPIZKZzhnXAqmLwBN8vamLR9oK4HOagekMreP3SmsQwI9t3kFVwV8g-KSrj0R9d6k5JluHulu1kH8NXSndwfkVpQZGPKix9wdgiXJfpVpPaSQVg1uel79eSff5qAwoJvwOv_8zAl6P2lq0t4esR__h2jRJIvjRPyxi_oHwQZbwfuu-JJwrzgwVsrCgFfxNQSadeZ7nXePLCtwCLoWMPVMdL9QYYwOx3ikE34y63dQ34G58wNG3aCkaMhbjqHkDnw68gdvgpT8rGzfAxNS2iT6qy6BIxVWMIIABJbCQDYWQRDy6oTmCoSKC_h3eNxR1byCw"
+      "salida": "/comparador/salir/v1.x0xAMK1DLCKnY_sFq8dQ5vSmppDcGAKCIznfX4WIbQrqH9PYW587q49ErJrKpPmybEr_n-ABQzFDwZzLfP5Ovw8gU6zVnLZOteIveoV9B1qqSpkatoDG6LK7o1qlG8rLlk7BJF295knt3f51f2Eqh-v6ugyR2JcqWLNrCN8tD5LgdJdtPDu7zUK4xbuVY85Kf9Lhswua5XM30O74nDm_qxz0masarVZ5hlVcAKVPrD3uFTK98DqsPAeAmDQmFnkWIX1tqcrNOSsdT2p6JjWbXQCh1HL5-lCZh0RbDdFocS-7u8kfgHIGKdbdTqHD7q1doVL_nJsb0Xe4NETvgRfk43qUNcIYUntzUg"
      }
     ]
    },
@@ -237514,7 +237514,7 @@
   }
  },
  "e8a43c1215ba233d": {
-  "fecha": "2026-12-25T13:14:33",
+  "fecha": "2026-12-26T12:35:27",
   "resultado": {
    "ok": false,
    "motivos": [
@@ -237544,7 +237544,7 @@
      "stock": "unknown",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.mu3PqYMlP9RR6RI5R3VVx_0C3C1cCmOC29CIg81n1Rw6isQ6ZNcW3lq07keXBDyxY6Al710CzrZIshCrP8mR-zIpasdg1Msmxxdp-JtMvXF0KXOjV9Cqy0Ue4F5i8Z022aLWCYp9HEjgrGmypZPl0l9iHQ6WMZ9RXCuZLvzGwWBYCIQUg9zCEmE6XO9lefUviFdGZLiZzAcoQ2FBjJ9JKNyGGPMmsDwznYH9AtFU16gG1YQ"
+     "salida": "/comparador/salir/v1.tkF5Mdkrm5GSefnym9zZKaoWdnOVOicUoicmarBYLQR7spernMonP64DS8sw6H4Lr4zPSjpZQdNMbupSaukZxxTo2LvoQFkt9SC4mPxt5SKfkfRR4QGReHvSYisvyKRvLgzPqaZfA3g95caDM3uutVp5ro2ejbgS5lkOAz0ovh2OBlkDF7Jbh_j7fiAP7fdTxDuQRp_HYDT9vWSAitXGjFxS0EmSLdA14pqZZP4ha3JpVu4"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -237556,7 +237556,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.mu3PqYMlP9RR6RI5R3VVx_0C3C1cCmOC29CIg81n1Rw6isQ6ZNcW3lq07keXBDyxY6Al710CzrZIshCrP8mR-zIpasdg1Msmxxdp-JtMvXF0KXOjV9Cqy0Ue4F5i8Z022aLWCYp9HEjgrGmypZPl0l9iHQ6WMZ9RXCuZLvzGwWBYCIQUg9zCEmE6XO9lefUviFdGZLiZzAcoQ2FBjJ9JKNyGGPMmsDwznYH9AtFU16gG1YQ"
+      "salida": "/comparador/salir/v1.tkF5Mdkrm5GSefnym9zZKaoWdnOVOicUoicmarBYLQR7spernMonP64DS8sw6H4Lr4zPSjpZQdNMbupSaukZxxTo2LvoQFkt9SC4mPxt5SKfkfRR4QGReHvSYisvyKRvLgzPqaZfA3g95caDM3uutVp5ro2ejbgS5lkOAz0ovh2OBlkDF7Jbh_j7fiAP7fdTxDuQRp_HYDT9vWSAitXGjFxS0EmSLdA14pqZZP4ha3JpVu4"
      },
      {
       "tienda": "goldpet",
@@ -237566,7 +237566,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.9DMTNqa6tx6j4Zas0o21AJhkNTziFiJwHnvnVw3X9CSA8Bw9DTamzsdmwPQOrGFi116J1yPwhs4orWR7YN6VSAH_IYkVJGYupgvdxMxcVkw4b6RiPKj8GSton4Vz96M2I55ZNCjXefKCHtGAuKXzBs5cV9ef_o6ymI0ieX8-32JEtacaZt-8r_VilQ5KF1bBAwFX0cW0TDZa8JAA1UlW0gCALDXxi-NKpKyBRR0UMkE-gYI2sacH80qNaWyhsyjJssyo1TzsSt_0n4pA-2wrww"
+      "salida": "/comparador/salir/v1.2V35th80NdgzyJISopkPA-lL8P4UjZvLQjF8erGQRybu8LzJUz8UL4fruFJRVWoLyyer_OvsamWQx8X8FhX0YvMKiJ74lyshGD2QQWoFpufvcMMlOwp6wL31bB7fd6hXtaTOj7KQUKjy1J1Hcqgiu7sjBU4QC6UzX9qX2uuCMky55rD0tFp5Qn2kJULJw0wnVbJJ_-wm-M_1mgbj65j1Qd7y-MwnmiYQ2jkNA7jK_aHeg211wSfCrxEvx143Hz2NqvXjdegLqb_zteizCgx4gQ"
      },
      {
       "tienda": "barakaldo",
@@ -237576,7 +237576,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.lqgKlwhmPpkBlpSALmkHJiIxkxsc39fp1nXyqPoj8MTmuExqEexn_UXMSa6F-VGmlB8xrD1fWacI3-Unnw6vOPZ6By4YfAhnB1Hx3gr_qJ1gepyQzqtqSy6HjOamkkfRq7YNzr5jtg1nOyoskelf7VZUL6EjHsOgfdvbkWqHm-o3SEM3R3j1UFS1KNDbCztP4wlvIcQU2dwI_dOFX_xj7nBn3QC0HTAngWLZKzRyJHayZRrr_e6YD_bVZLE"
+      "salida": "/comparador/salir/v1.pOoE2tYcwltkc54b232nML4j8Zac0Q9y3zAMlTKtMRLxVgE5g3JgdkO770VBVQyTSj2rY66fTKu9c7P5pFYjzS7nE4FDAPhYkUoeRycPGytV50HitPWEJ4TEaOIndRVKuz8_khtp5Zr72uEH3izNsHTIjkMqtYqXxjvmB1t4maQmqYrkMygP0UcQLPrgKB50MkYqsYIofL1IuR7oZLEs-Lh7NAbIArl4_V79gH37w35JmR1g-mS-zXn066c"
      },
      {
       "tienda": "miravia",
@@ -237586,7 +237586,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.OVMhe3_5j8ajHJrEGCfmR7f-wWuaC-PSSFaYlhFfpgMgFrIPf657P3BpRCoLmFn-6nQuNXXJ3Pj-f7SVdU5Jv-jdUG1E-2ddscEKDiMV9qxPDlBM3cvBSd705HBi0cxmEsBjAcsz0QM5BP37954mImRbPzHIWr7VSfPoT-NUTEt0Eb_Hl-CY-q3_wsn3xm05MqaOCYICN6JKCVp3pdi2sN776ODfSGwQm5lF"
+      "salida": "/comparador/salir/v1.SNJnHnE0uIBD7OKd_ZZtAFRVn8GR2-hPZw2vYjaKrUJGrsJfoGvwwy637UNyQ3XzkwcPjgAZgY9QNcJMP6z6cQ9l5kEb1DQFRq8thUSNZeE5Bo2tSsoRtAf_iMaTPS_qtUht7ZSUfg8f_nXHqdpYQIqeoE_qctfLllBr1yHjdkCB5Q7TARlUlDujZaIbH-IqXUqen_iKk5xu58D6JRdPhalUZcOezAx8sB5G"
      },
      {
       "tienda": "tradeinn",
@@ -237596,7 +237596,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.sJdy-hGkrjT43v7OCFkcVFhFBtuyiOYFMvVYuLJyzYoolCO76poI7Et8ZDdk-zi3Of1y_FKzfhuwZHUPieeBVk361oogU1JTxBUEEMPyYjQ6WmrV66gTuTE9edrEWw0Fwv2iSoFzNFLHBA7oCyH91gnqkzlNnvxB4GfGMWDZzrnoILm7eFQtq6HaTgjfNRbw0iT95njEQKI1DC-koPhAbHgoQRkh65I-mB77ivvFDdrY5hM9btK9KgHT4G--JY3vgfXoFZDyHrHYbQ-hJgKolCx0GmUnTOqGpQ"
+      "salida": "/comparador/salir/v1.mWUye5Wo-vztE-TIfeYhItwsedgjNKAtdaAUE8-LnRYdlp5kTId8tfSiwUKTMzEGnXxG4t6oXsVtPEopRqCiT7ZO-KAMeeQWI--6oyPn4JkCoIQvi3PWKapzEtBO7JqGxGkAj-PtxwhMExMxs3RszWLC4YbNtIM7s2MPoD2zL6XWPGiQAN84CeWJ0w7a9t9gNqvAuIhzbBRsWnt2NWuaGnCvVr95eVEBYDmtib2LH-HIfq3nb-7St2PbkY0kMQlfkheUJ7f1MjeNLo2RL_3idltJlOyXqIMblw"
      },
      {
       "tienda": "tiendanimal",
@@ -237606,7 +237606,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.HW_IrbOXCsHIlUuKDkb6BIGBpY5fgCOP0pcdUFVKxP8ksv34DcZvikkW3uSw-e0M-JsiAbboGyqSFOIriFXxFkIb9UwdTWit8L37iBXYAtZKGCMLcG6N_C3EhZDeRLstOqhC434nn6pyVXkqcZIEhZ8NO71Uqsy6Dh10euBy1IyrBMnVevSgov2-vFZl8g2PwyHTM7bdpTjIv2YuFD6MG7R_XxEf6moCn85MzZ5ZDSbH3Xc1DEiXDA"
+      "salida": "/comparador/salir/v1.0EuurNeJRVY38n24cwMeHh5ytieEFKwj3rN1gfVFNmjAmvyN7Sa6FPiRfNL-gE2kcFvAfQjaCoedLN6wqYG9QcB3NhUC87O4TFv-7ZMfjP0e64BhD5_yUCo89gz0cTX-s6v0NDig21wKeu6jobChZKFmT2U5LblSWoDhacHyCdjKDBXQdWcJ4iSXzm8p4ueSTZqk3Sh3CHAPApJgirRyHG_wzjtBLwX5d0m4V9KnDTkT9Z-2l1HVfA"
      },
      {
       "tienda": "elcorteingles",
@@ -237616,17 +237616,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Vk9HmFcqsM96UMUfVXhWiSYsHdB1NqdYNku0ZKUIbqVZpoDLpD0XFPRP0qR25aHFelBdpjJCq8WN8pXWslzUulT6urqSh6rSxcb02vcTwkMWmvaPv0Ok9hjfhhPso9IyH8BxEDQ8QFcPJTMLfggFu4n1Qf6VE5OcWIsSMvwPRVCC2lEyZYWDj4sbbysp1xn4WthejrwU0UgF-EJtkEt38GfCkAeShmVT-yV54xsrU2vu-GSvRYeu7FUD5i74Ml5BSnQo_vmPGL7lJrGCNAuRnXdbF4210u6oANbZ7buO"
-     },
-     {
-      "tienda": "miravia",
-      "condicion": "new",
-      "precio": 64.95,
-      "envio_gratis": false,
-      "stock": "in",
-      "marketplace": false,
-      "en_chollometro": false,
-      "salida": "/comparador/salir/v1.mrwKvPlfdzjhytZAttONmT5i2AAJBtZAm__stpvxbmQuyilpkb4oFEmeLI2mWyziZZG2VHncJ3bGEjTXDFVvt2pEij_88ueSnBcPiXjnlgdSe5YzZZi0zZZdm48lMAcNTNntKNdeBdGgzewWrfDdvZR5ZFA0C35zOj8wre3zBoGvisUjzMgoXcGr5_Wr7J2BMp_pyo04bfTS7_cc6Z6omIqYl0TFRCtbruIZ"
+      "salida": "/comparador/salir/v1.cMrW0y_HEZ5fblTLlrJEO9zDS_L6jRDca9QCUlBkUR-HZn0i-wULeedo9G17uOFtz13U1x40Tvll0oSFJ9ITNscKEm4BmWc9WmCvebc3-76mYCJr5bjHSV_rUxfuBc12ckU4SG9yvmd4btjGfks0_IAEfPqqhGqW2KKDVYe2Ed75-Tq_oO7J-tsrAjb4dDsSng8j1_Vgi56bYCHqAzsI3adH5UiyN2FOhvSJUUzPZft9y3zqTKyULhUGJEVtYIPK2RZjRkejlEyMu8oD9fEhuvAFLYkODbRQ3OhGhp-L"
      },
      {
       "tienda": "zooplus",
@@ -237636,7 +237626,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.AOX5NqlctcEnunySrs0pv1z4cS3xZV3QQl0YIWljrdcl9vnJxiqcEp-pt5rBlQFSIW81Ee_rZtbe0o5e_9bHiTO7vYJGhgeT6rsEaIqslAo-Ncjc2iNElOMiPV7IU3FQ4FHJLk-FORVAgeo4IBPWTqBOYw4Kzaxv0g2pe68RwaUS7jsgQSyXzuVapnv69xHhEl9Fq5DGpCZKAaniVSj-vmY8u3lRiNcuOeqZmJhwfeaUwBz3Zty5cK5EhHc0NbEupF9m17dKPqEURVLBoA"
+      "salida": "/comparador/salir/v1.tCv8emaHWr9AaIFc8yRoSCCqtvL4QuusvFeHwNLZ5hbOdpu6320x_7BF7J_k9l3ZA4wLeRti-RxfqQVCKV9BmjQWGbyl3otwVQcvUBCjWbspj6DpVIr9-qyZtUmeYb2BC3yNS0ubk5D6kZZK8EdjVknX38gnDAfNp2MoaHgq0vYMv62VY1BbpTHEIQyegTIiobQXYEjdch65G32TYiITQ6tKozsvUa0N60tQYTG5tIupfLzOOPp5htkAPw__1dcrvXe78jLJUAMW1tvkgQ"
      },
      {
       "tienda": "miravia",
@@ -237646,7 +237636,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.KrL5vnPgqnRNKP-UCjHSyseUhmCUEoHyEtE8s6CE99wZSuTZjBXH5QdWWhEr06ELt4wq1LxeP12QhXi6r_Uq0RcY8fHoBNEFgNrOTY_-8zI4Cnx9CrgCcjN0Uk3b1r7Rewxce_fkb233OdEiuGCmBvKH5avduS1kvMiVyg5znRtL-NG8btar_H_dwlSW1Bb684RN25-amLqLgMMt-_wBOGa2gg0ppYt8x_7T"
+      "salida": "/comparador/salir/v1.buM_q66I-7r_nvhJ4BEjcxBDWKuDm-EhMkrCiV_7-O0nh_GXmUw1zLi9aKH5pO9_hRK9QRB46lFuOdxHYv4iCt1GLVWUh7p64gWJNWTgtcVtkP7IeLpqkzubN4yx-kLDk3aRO6T6STfU9tHBMg0p1Ru332XWtSGyDopWC2FYvPrp4FfZqicdDk6UNzb9cmrFa1VxueMBkVFMaCUIsLIqiIEbL9KkZCxrAA1B"
      },
      {
       "tienda": "miravia",
@@ -237656,7 +237646,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.OfdDABfQ8_SllMTqo1w1kEVt3dQUaBr2FwMPbNg8E1Xj3M2vleW7Ryu_ffGCpo-5pjG6bvRQiw31QuH3F8d0ayBBiCG8vkmgCbnKgfCnyTbthSO9IM8LeCn6xvvWDq7a7auSWSsluWMExRYfmOofZxKGjCmrmENHm_qymxYC4wDIwW8QYQOOJLXHUk4XF4-wva523lO8iqENZc7h3PBd3cCJtV7FwllNd6sc"
+      "salida": "/comparador/salir/v1.-lHxJODLJR5AK_rmAQRmAK-ZzaqAqYo3vxytFYgFXL2zmLRBlC-MgIAKuEwSfcbsEbRzAdYpf8JyZCcm-o1sx2-VyMLBd83JDUHbM4O5L3Go8Q6AI6JIC-I9cw3tAXZOMvBUZyud4TKMVtXBKzKDPMbGOw0Jc4xmhFZSPYGAuMO4iOL_3_QsN88eO9ZjFJckE87QazhXB6nQDZJcqbSleDbXYbj9rU_q1t6H"
      },
      {
       "tienda": "miravia",
@@ -237666,7 +237656,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.5PE804n5RDdwB9Kp8CAn1PZ_CkGu-xbhjs46ao1AaFO6Nkfxtkzg99haDJ_l0z6msXdM_Ofpis5OR0tU2bx-tT0Idc65972M70r9xjBvLBDvyRQLW9KKvL3yuSAYBrTxifTPLhkth53nvZqFhKPqpzi_coPkqlRQJhZIFKfumR1fon8Og31m6pLOH-RqwkiDe1xlGoF6pZqCtB118WvWWgvlxxl0G6VexnXf"
+      "salida": "/comparador/salir/v1.Yf7Q2F4pVuznv9lqS0iD3h_GS_d7zklhTGiVrmAaZRoYbPXvs9Ppl1wtEtWdM56uamdUAeqIHTNxthmeSDWvPzGmhulWr6-7mw9gOfqxkIWd2ijs2KBUnp-bBgMy6MaKf82UjP7nLiMamstSakZecmQFapsOALYspZMj2GDmrLQBDFZvJQtnoEwhM-LITQTbNmRG2j3Q106H2DWBNgYTIfMN4CvqqJB88LVM"
      },
      {
       "tienda": "miravia",
@@ -237676,7 +237666,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Nfr9HUzRf8u1XUOzTDVrSlX08us0TceOexlNueMIr0_tueMiXZ5mhShPsVH8vAcVaF9HbCZDegLbiViQfKa1CgwSdUpktMNy1i5mahMG3vZy7PHclKcvjZxVZCfyvHypiaVJ7coXEMA8oREpxCRgA2VQTR-h2RaaBVHpDZPSv6MPiCwXbZ9240KbWwZlkvqf8aIMbk2wCyVWhSKWUml4drZw3LDez8BhFxuo"
+      "salida": "/comparador/salir/v1.fX8dAh8DnK00Pm2NPFOYlnEpGFNvy0kf99yeIRJA3r7yb-8au6iXaFZ_I9mf5wB0U1Ow6hUciKtI62WUSMfAu_J51CNi60dOXFYe1oRrimvDyduU3n5hWB2-9KwuLcJILEmlgRpLxSosAxhfLjsZopnjLVD3W2cPPvBOwWVbkgFvpT-tDZG_iN8lLFFSxAp1E1o5J_MzFnxz2GNK0BgOhy6a0g3oD2C1l1mK"
      },
      {
       "tienda": "goldpet",
@@ -237686,7 +237676,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.-El6KR-o0aNlga7-EDUG-dF_yODAf_gElNclPMkbpcI-D78hELbftq4_s2IpAcSon24aKMlSfnjIpnmhJGgqQFUkIBu1GsTkOZ3KbOH5yHTI-M2271eEl2z_CPPzKKzLwiAY628ohcEBMoMTxV1omHjZCCeBetXju6iDnpO20VhNUax-qmDZExd4CT_wVLhLyxiQNCxAhTZipi0lvlbvbi-IfQVmaicU9x7OHaIZZ8fCDuiyE7Ecd5lf0D4wZNZHe35mIZeqHUJZ1qkTd32510MM"
+      "salida": "/comparador/salir/v1.HmqN5qfpp8HRLR5R8LxaacR75QCfirSI_-F71cRvF5FD-6iTVH5wvJszW3SfNbfN1VzFWNTU142rCZ4ZbGsrGoWF_zxu6KO2FpSbqLuuGhoJWxeS2sR0GEYOX5GoYIxSD1O8j-qj2aKo377ZDfJjEiC-mnkHAFcOwLL91OTg9Wtg2mdpm8xr8mOGGl7x5cG88znN_r_MmxB32sM7dP1f6dQC4ZHfAMI1jVAvCZCAt-afn0PXTSIszIXfh8qIBp1G6pRz6ERN39nU5NsKzERa1F23"
      },
      {
       "tienda": "tiendanimal",
@@ -237696,7 +237686,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Gsx-ke2wD1zqs8p2i_8-kJf_zPj9wNNojvB4RiidybZ-hrbUqXnlpZVrB546mDGaCOPRNsDo174tL7gU6ULX2eHpT6OQKtBNYSY2m99OFYK4eKoAHMBqQXfHOmMfogtsE-r9vfMD27Hx6AJ338zexMsDipYoHLBSXWBGMLReOgbT1qkiuGGS94VGsV3NIjvjyDQK3dEUXS-NLqgfbnbIfdJe1DxgglsqIT608c-YLxnwZsE_bsaSaw"
+      "salida": "/comparador/salir/v1.DD6BSCm5t1pzDGDLLSTS3OSfSAmykzgo0R8w_KJHUz4YczSq6afAWyd-6HTZ8ojvmcAm7rK24hJ1L-sKnrW7RSr8T1g-rIxQ3ifnFATenVRY3BY5eSbXG15QBDFTB5BHl_J_r4PkMj3T-Xe-g60t0d3rZGKorl4xaylTK7ByqeniTHtoABev_31VRQqxFlfPc4TL8g0ge9VJLiKxL6twvO3SekJV1jLhMDRUAz4nOvi-QcJ4BB0P1g"
      },
      {
       "tienda": "barakaldo",
@@ -237706,7 +237696,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.nELOvxM80B1e-g7ZkjQ_LnTbpn-e-h7g0EZNN7cmuDvCXEKVUzohooxYBX1rT-UuEgjnxv4iZSv5SB1V9YmkyfXZVQQ5WtoPJGClqPZ30QPRWQSHK1M4LrDUrI5DhmZ-6xqGuGz3SsVFVAm8SC6815xA1_DI-FxlMPyW_0x3UoOf5Ie6A3IKtxkIj9dPs1KVwzEaI5yLqrC82vlWTY54T_rJ4GI1MloHCpeaS3hFqbCiWuCxm6fRV04S1HfrCuH--tMX"
+      "salida": "/comparador/salir/v1.ZyND7CBqR6hMqCUgftqTycvaiLFhi0xBSRp7zQzHRUA2-UZYPQvytRhMLsGGon-kLs-8vXn63uU-Jds9sQZV1FB4zXLSN7ZAAtn3ZLnZglMaWPh7ji3w0iAQxfcEeI5hY-CwhjVfd4l7vZxb1JBOP0KAH4NKe_xGOJ5OyFT4-mSignKTJW6iLfSvAL2EfNFoA--TceMiHq9DXeNM3zWJyfrkVlcoUN_WMZFnxJe7EYLsacxNiRWO9kcHdXNk8VahKtiw"
      },
      {
       "tienda": "miravia",
@@ -237716,7 +237706,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.0qM299ykXS7PcwjUQer7-Op2XXdLmOc0DNosI3GECsZwp5akSfvGdlWEaCmeSYs2cORR5uKnuFZpUX1qV_WpUCuT1XVtGsVnXCCaM65k9DUF8aQVBtshvVR0bdYYX5LbBp6TOvRHYBl2p9QBF6xlVvs2f9sNpUttBscyUImMsRgWX1n_5mbBI8Pa477Qdt7ghCdVXua-IIPHkcysExQndqpMCX7C3_NQYrvN"
+      "salida": "/comparador/salir/v1.NHiOfzmWQtI-TkaSqzVlFt9om0Z1t16vVtIrjKBUuAVzPkhf1L4xvue7imjKkUxX1xot81TCPuNdIHkhajhV9iedfby6935YOEqH8eu8slUnPF3Oj4kEGNWo2g9WLTe8W-d6YbmTTajG0L45KpET021-KbNEnMzSrn5crzN_Gvv5zaCDg9eu5Hcw2OPYZDhdQ94jChmJKtHMuaVbTkvxbjGaUW072oSTMD2Z"
      },
      {
       "tienda": "elcorteingles",
@@ -237726,7 +237716,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.f38WJzt948G1120CwlzUViPUgItGeMFXr93Pj6qAGN9yGnB4zF3M0W1OPMcsdijQ4uf8QXF_ElXzeqApYKVcN0IwTqAHzDspI-izrFoEA2ZQgHUI0ufzh5S4bFF0O5AmeMj79DLPc27vjGXab3GNTb3LHG7vFesWeoVWWk0-gLDHp6OoIR61Odj9v_1-MMLBsGZsEL0tOUqjm9peoKP-jmr-JDg4AI-w42hjp6Q2WX-G2P5rzLi9xdKYSEhLTA2qHI8HJgP3iKswJw-X6NguRpyQ5HvQ1SNErBBcgFTf"
+      "salida": "/comparador/salir/v1.VYktfWiFwRF89z2yfzGxmhQLBldKw8kSidriDkkppzJnrdtbl-6xtUXVEOErpMqemjliirkLuEFYXHu8mdBYOC6N1GMAThXNW1p4va8v56i9Ya6Ey7O76Kqz7yb67vZEOYIXZlqHOpOz6IG3aqv4qDG_JtGd5eCgiqYCbdfbX-6t8de-T1_iS9OLCH_k8Xcqg93qmUIWq7TtxLVf-joQdIJmH6zBalzdLOv-E1aWRpsJblmFUlCvFYNL9Kf5lfvawFBQA3Is2U6Gw7VDON3ZaKJhhHRj1PvxrfqNzRpO"
      },
      {
       "tienda": "elcorteinglessupermercado",
@@ -237736,7 +237726,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.9-OZaIANkiPGCVR1LmlLY2mjzr-kDyT_HcnTkhHvaq9knQ7RgWSjTRy7XOdwWrlJHi_YaXDuEdlGMPnGtd3cUR5YItFmyl5Gvxrw4u7AuKUZhGsHuOykDB8YCW5o9rmMMHzXPjbCzb_zzT5Pz3cERIIfI61oVn38Lus_3Z4cPkc3PP843WKKJFwYoZHog7cOjpkMy3ID1mwgcRkRpty5zUAeDbj83GR5zv84O4GQ2-7MFNSHrrRPn7MF7hmuP8CdbN3F_RLkLA1Kw0zf9kzDBnZzQ_jfutZe_7_L5_mhCml8LKnrooqVHRgyM9WGMESUTErowZae3dhduzUR7F3yI1zIIA"
+      "salida": "/comparador/salir/v1.hcf6fqh_82wgXSHSeQ6STQ9F2ozPVkHgJNEhDymdrVXkbkCQbyM1s4PG0PUPSNmvzX-jGnd-EFq_aUxQdtIaMAk2Gdl3-F4d0PTaxEqNzh-njWh4XZs_nFSysahY5q2366Z4NfAVkykhCdolXMpGWbXwQIrdCTJ3L8Vz45LEVQJ0iHY7hKnv8H-yFhUo4fQBojUrNUdZ3DfQjSSn7f12pvxSfB-Vf15pTRmVERWKRq9dHeDUE2-2Zx0u-bEBfj4kJDR5vOE1Y6F2MRjw2Qk-TnyIp2uFPZazjjEBS0f0CW5lBp_iMaLvjOoj3y1VTv6DW6qj8pHZrvKlUKTcyFnG6MLBWQ"
      },
      {
       "tienda": "zooplus",
@@ -237746,17 +237736,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ERiLKU5Lr9L1_TAsPmuVFUrlzPXyYOs3y5tuR1uUOoxiY5-L5QPwfxneacx-7Om2HrjcqWquc1NKKLcVC8B1S2zqvBzPAy9Aoz41d6AnZBsfJEwJWeri3j5jAyUGQh5bKiCyWaP0KfD8bMM7LpTjFO7nBqdyM3WR9iaWF2CZErD3Bf1rLAZ2HMj8Ie-p4d2ECBhReb7PjRe-mzD1pSMMn6_K3-DxZLhEYnTWwowzvuM1pdjhbE8-JA4zxFJFQX_jrniA3cjFI2ErmXwQ2A"
+      "salida": "/comparador/salir/v1.Mr00M5xeLVEz83DwuXcLQcIwyCfE3njW9rIRWOaynttYq7qGIrimZTPfzjZpM5DSLH_AsBxz8P_Osp7WQg7Ur_KlhSIroJwqq0zvupX4M2VS_FLPf-vKhAb7y8zEy1fyYiYpbOPntsviIg0uVuK_MCuKN-GljWONXe4Wx3UdhWn1hMqVLFAE_ntqCpR4CGnLFBk-Yax4iUDX7Z3j17LsWbSphL-hbiUBxKfPFwrSX_E99OMYwj1pU0HvCmUVHLhTNW3EmFdZvS5eUfnLlw"
      },
      {
       "tienda": "miravia",
       "condicion": "new",
-      "precio": 108.64,
+      "precio": 108.6,
       "envio_gratis": false,
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.2Gv9lIkjAWtb5GuxWjGt9_dQiOie88Ai813ffkv6rx8bO_pbqMJT_hQjqlMu8PzIMOeMoQewl_hQMqCfTorwwTVHTqhDRygg8ICB-bS2OgSie313nxfPB_jYhzfo7Z-dUCwCyiU-RtQVLGUAXdGdogINJiervT1r13Q4aFGkXe95G_EFA4WDZranUgb49touDnaq7Q_OwPOctRYBAWnoXCP0PomNJvicBVwO"
+      "salida": "/comparador/salir/v1.EESxmV-ytFjDN3ulCNMGu8zfgGk62jgwqk-_g1q3wNdiu5MvGSjS76_TlTUdCBETcnnUzECAcJaPskiGobdxDga824sawg9gk2mHLgDoJPYM3bnigRdpgi3l7t87yQzQAEK8_mbXtT031XtM46PcIi_7fB4ramSUlo2sAtyaVNnfJ9U6IsRC27g6FQDX7EHEmu2pgXuxZ9YUybEl273ofyrEPIrmJ5YYXGVR"
      },
      {
       "tienda": "amazon",
@@ -237766,17 +237756,17 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.kj4wY5mECDckPd63FOGplEBGXcxSZHP4Bp28XRZbd1VwECvJIyKIqSp5eDvYy287O6BNjxBbzuGFfiLOkPwMECehyK87Co8AqkV8auUIQLt3PwWRmbCDcok7hoBGh1eijJ6Urj-Bw8tvIWmE6xgPUG9We9OWiQIXIAzPKSZUkE6La8jSDNhMplGMUBbb8212kxhNkr58hhSrc0AZel93zvirA5nVfQQyUPeElxZ3"
+      "salida": "/comparador/salir/v1.jLan4GCWcqsBgNH42XDCVYp2HnyLA4D9D5ILGO1V2vYTXKYZIqaIvzF9vm0aAbL9BtG4zM2Odj2f6mZ3r_3vi-fwAF9Uirga2soQ0ldsOZ1c9iCuQ3gefUxcvABDkrwuwDCr6xXez51iVm0lThdPnvN1-47fUOtJ-XOT2B1JUV2rJXM399lldLR_9Jr4zGWQRsktsdS7CQCS03yC6-nwmu1n1MnsOoehvzqkTqFdmst2"
      },
      {
       "tienda": "mediamarkt",
       "condicion": "new",
-      "precio": 116.55,
+      "precio": 116.81,
       "envio_gratis": false,
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.IQutzoqkcnb-XWVKLXqant16WFKjEqg0j5hjOU3Bzw-d594ql3DwlkbGsDUvQM0MJi12HJzrLQM_M0HEFaYglsxhZfflph17n-0D39BnLaEqmz1wqfwR2H7Vu6iFaELyh_QKSjKf6r-ja8RlMOxb2AKaWsnUWhYWj8Q0n_ymvMcxwcceZiwHz4VfNAxh0-hVw0o2a2BBqBUlBvOSy7JVaTGhGmpO3YFoHU_Gwybb04quSic-VrKEEpjT5GEh0OQ5irkuxG1JBAnZ14k-X2K1Auk7Ep3rfsq-"
+      "salida": "/comparador/salir/v1.iXNM59fwZFRVqKNHlIZLHq_CFHHbJdwgI099dD3V6lzISUWcfGZklGNSGo0hA0H_vvdNBhX2-ZUbhYwHhOYKbNiKxprp6SWPqbl-SRKAEdDXrQ6HA1fpLwE-7jMqTVNySXmZFC0MR21qEZwScCrRHZX7z28IMPhNQvCJUh50PZd6dDT1_4l8aflARRTnpSBDOKv3vYuAm8okThH9cNEoI02bIgnL1RPIZXjPFgV34oQ9Vx31Kg9Mv6JowZvjlAoW1U-msod9R-cJEqIqYOt4b0_xf8s1ClR8"
      },
      {
       "tienda": "miravia",
@@ -237786,17 +237776,17 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.RLnRlAjGIG-V5h-epsh0FJm-nWz9nHFH4QNMAjVrghYE99eaAi9RN14peuwyr4FjDHnbwJLUcMDRnfbzqrFQHHQ19W5VZVqCoHc59xNuHZAVvYu7AO5C86VOKVWmR4g6AxyWfyramCB8y4Nl5fQbdWgSo9t8VkCvDuEwc4LoZ74F1AOQOfqFK1lasVKWzKeUEgYoC7dUI4psYiLv1KPy9RAO7ebzqJvnUXMs"
+      "salida": "/comparador/salir/v1.jpT2gfJY9QOgPYt8nNYfleavuY_EckRFPWBVjrzXPf4chNWwtXYkzUCyuF0hP8-udcN9y3P6C8R4QuGx6H6xhmz4Dz90RyW4kBbhrxpCLB2UghuzR7Ux4Hm2NWxDyqcbpm8k74mHiwvfS0HtmFREiHwrc11qlwLUHb14GbcOVj_he50onTIQJqafrH-QyrKUjxvFRkl2BoLO48Zp4fnqH0a2yfxsz-75TwG9"
      },
      {
       "tienda": "carrefour",
       "condicion": "new",
-      "precio": 125.34,
+      "precio": 125.21,
       "envio_gratis": false,
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.JVYIZdXawSHUmUOXDnbOCWbntzLJDliKnDIGYEdLW4LwqAeKKYHXSEuX8Qr-Mu3MJ8Qf7c7dsBOu98FZzrVKp_bWFuNN9s-5HCtr5smq2r5Nuih5iQ9Hk9PfXgHyTTboxtf5DlSiePc_06l5ntHRzjQqAp5WJX6SStmmrDM6QgPaCu8Gm-J2qXhb8Jpozgv-vQoi_q3ueTICiAkOv3wME9WAic0wRObYiweSzA"
+      "salida": "/comparador/salir/v1.RqhsOCZjcTbXDGk0N2Ol1v_Cesyq7Pv5RbejxzdhS-lW9bSa5BcEIhvoryMrtjxjDoXzHf86_MdtE0Uyum-zoFZwkTPwYEpH9HmEOmIdBon-miS-84yGQhWIpEdMk_z5z3RNQV_aVNh3jDgL4WCVqJfIaHnRYBBs3wX42FtdRnhGxGThIKp6n2EljVmFr2h0LMsxenWWwFFmNLdq4YixfRQvnb_NL7EkcMFBTg"
      },
      {
       "tienda": "miravia",
@@ -237806,7 +237796,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Z5D0-HTC6HLNdXu848jNJ5iafApLtspcI20RKPSO2qbPzZ3NwmpGqawCbgAKtMhYSFprpfa7IoxC0W2E2CP_Lz5KmXfhh6ncohv9WlHzae8Mx6NefuEq_OxhDW4WJI-pThU5aCySegQzS1yYdG8NGcny56_aEx02utzmp0-LKnpdS__3vWjee4OJMVYxE1Q4_2R8RgGzeP3M7JcImethuk3G9sMnGayQIWJN"
+      "salida": "/comparador/salir/v1.EZWMUWrKarKgzz8Nux7xP3g5Wbny8pqC2y6zVnDBAymT3eJfVE4oy3_aGMLZg1Zg6hz3QL5Cciv5ixCgZefTuzuuHpzm7_ecPQMKBkdkC3GOcbJowSFcTFuqGdvSiLXMCVosz6bsp2Vui4Ap1-ZitYSXQPU8Jp-8Ro2uQSNRCF4V60aUbXHc-CvZupmca4KiDS4-54XwqRgQKdfQZ2kEPh3sMTgaKYQ_hLyM"
      },
      {
       "tienda": "miravia",
@@ -237816,7 +237806,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.1ZP6HDj0fGhSOPiuIWr9kE-ZwtsHFvnYgCro84YQ0oGN5QB2Gw5U3EWpbEYdYyAVOST1VMWaLDJFpih1_DHZWQ2pu09_dkTQ15EtX1VdOKUzBd7SYhzT-lEMugs5LkwsMmDf55Sih7EEVRs42iFh8tLMp0xuf2rHrrBCxZg8ekKCrCWbniHYdn3bFgY_jFUvW2zXuFMAlenrvXzf1FMb3cW1HKahhjAi8ePM"
+      "salida": "/comparador/salir/v1.7Du00F-tV1dbyiGLdcLu09lAuxcJVp4bJoWn_xGi10kA7oxdLeqjaAdz01c7zJgB46rVgUPjFKjlZ5BSWCuVoW9EyOStUM7YFa7_wIfB4PDpr8P5SpqJONx-K0hivA3VYbbvvdh54F36hG1LLPLwqW3mJGDhuSpASYtE0lSH1kZ4k3PGoVM9vX6aX7W_AO6z-FtGLUuFSEJMPkmOlDix7yBknYbG9dyod9Vy"
      },
      {
       "tienda": "mediamarkt",
@@ -237826,7 +237816,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.C-O-S3_EMwyuY2pGV7NEye7_AZUnlVGl7WmWBQozxEI_l61-pYy4zXvxbptX63nmUO2il8aL8iSTrNbt_mb52B0hVYtM9zqOJTe6I_Z6Aeyub9d4qGGBUTmunPzZxfKCxsVrI86t4SPWAdSTuvD__COLyXpbpHv7yGUDOwlO_cViQwk-7aggF8sJL1uvKwvVvGRE4lqalcjk1r5E3siBcI1DF1h9Dp2Q1M9_IFRMDi5EKgujj8wE0R0Rm56DwEiGL_Hnk1BOH8jyHxWzaWFXXdMUhRs0qEkzaXlD1sWVuZU"
+      "salida": "/comparador/salir/v1.t4EY_T3Ayy4ii3cjvbW7PpIILuCDFCCp67uB98Er_bglZnD7ZdYWLyORWOLBQ4b8LZOsSvDarIvjRyamoLi0dsFnXxpAqMj-8Q58D0sOxB5etLRmJeAOVG5Nj0yYcP_EMwM0d-xGWloD87Pc0qKZTpSbFFvK__nzkiPKln5JmXxlX9VKeHTRzXZEaxaX-GbkV2yHyYKEXnOMR1cxDrTOS1Zkrvn1SQaOgX3W48KP3N2C9AE-ZZNj58ptR0VjGLIjZ28-l-4ujN_oMm6dylTk6uD2dHS2EiEmj7rIaZXwOnQ"
      },
      {
       "tienda": "tiendanimal",
@@ -237836,7 +237826,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.JoXI50AVvYMOptL1ry27ksfpYgvheNpfnM3fKH5xFxFNCJfSm6Axq0ncr2RgqVs5FKyK_IxgA30_urYrshbKBWclHciGLGR73KcKEqM88b7APlZqkh8_pWr5C828D4RLG3gnA5vm1TaT7W2kl3YgYGASj9ng0wy05C2mSSOR3q3-fMLIpI5A4_M_yoIj7nXzEVzj5MR_OHZKlQSlJodFy7RPMcY4Qv0vz3JLhqDpA2XWGUBYPU-yFMwfgQ"
+      "salida": "/comparador/salir/v1.xtqBbN8fMA664SMJ9xMp08XI4kW8dUUIVybHyKlAZcJdHn1rQGvPc6e42ihN9L6MaftLVZUApNl-KD6gZKcYDtHzRDetLDoyh3LhVeLipqis5bp88QY9TnfsUhdSvHVX7kT-Xaam6Ok094YHFL_55SjyAGJfvnif11tGoNKjA2ZVKiCHd9i2BuAuzxxQJaSut8jdZAILxYOSx0s3RNisaHZTxPoscmhvCng9V9hWFgzJhZDrpwxgLpdFSg"
      }
     ]
    },
@@ -237845,7 +237835,7 @@
   }
  },
  "96ecf0be609d2e37": {
-  "fecha": "2026-12-25T13:16:05",
+  "fecha": "2026-12-26T12:37:01",
   "resultado": {
    "ok": false,
    "motivos": [
@@ -237880,7 +237870,7 @@
      "stock": "out",
      "marketplace": false,
      "en_chollometro": false,
-     "salida": "/comparador/salir/v1.PMqSnd2y8OTfM-xwTDNouAqA1xwNjdn1w9bUgrsigOgCiQWXLXAXkNoSrROgquqbs8rMKRbu55WvDARnGajxonNSkQB9yebpQ4i8g-ikVbrXB4pVIO8b7kumLHNFRePd51qC4jE_Km1ossTpmiza37Hz2qlVbD5UoypFoJqqp_Vtt_JS7Q8DJpq6Jqh36kV9CZW12uXnxMO_Dcps4z7mArE9XFJ7FLUXbObebxH__uHtwq0bHVXpdZjEAI8RGsV6atJEfzGlgfs---XAi9uP9i8AnszBfGVkoMxkZKWPDH7Ge9_ndCNeETy0ptHHMk33j451hrtMd0G7jEsXw7MWcrJXl4LnZUt72bDZeLqN1UMTXvkvF9P32-dqK7PfQhFeQBY2SM6b3aoGViZQkNHiCYzyf7z6s2lg7Yd5OXi75wt2lUO6piR3ADUw"
+     "salida": "/comparador/salir/v1.cOrEAZQMmmQHewwjR5mDMmSUhdBvq2IXX3Jj9omil5XXz5s9UL9P2v2xF2Hz0caHeLric1VAbb6cLm_VljbKZ55aLpJImITrpLK0fBX7DDBpbfGrJg-MgevmOVvXB8jNL-solsVbWf38whkmz66FRt1kxqupa3ao4ZPiDZMYQoVtTsbTRKPPpDy1DxFjwLpU39XPTw4SvjHz8Q9kCi6ywhDb33hIAw-uT2D6XvbTID2TTN4CJdYIWOvBMYWRmwgxSzDK0jlRMBxjjZr6xj5zurxorZDK7QqFBuacv_ve1zMw3JN5xwn8fD0JZoi6pDrGJWk9l1rfkJBq8AKBDR9R1sLdsUjjWbgbnd53_WZSlj6c3vkQMkEBIz-3zwU7eV_zGn1GDZ13r6JLGFilkxIHNYA79xb0q57mMA4qT_JrSsmgeP-Uo-iTQRRq"
     },
     "en_chollometro": false,
     "ofertas": [
@@ -237892,7 +237882,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.PMqSnd2y8OTfM-xwTDNouAqA1xwNjdn1w9bUgrsigOgCiQWXLXAXkNoSrROgquqbs8rMKRbu55WvDARnGajxonNSkQB9yebpQ4i8g-ikVbrXB4pVIO8b7kumLHNFRePd51qC4jE_Km1ossTpmiza37Hz2qlVbD5UoypFoJqqp_Vtt_JS7Q8DJpq6Jqh36kV9CZW12uXnxMO_Dcps4z7mArE9XFJ7FLUXbObebxH__uHtwq0bHVXpdZjEAI8RGsV6atJEfzGlgfs---XAi9uP9i8AnszBfGVkoMxkZKWPDH7Ge9_ndCNeETy0ptHHMk33j451hrtMd0G7jEsXw7MWcrJXl4LnZUt72bDZeLqN1UMTXvkvF9P32-dqK7PfQhFeQBY2SM6b3aoGViZQkNHiCYzyf7z6s2lg7Yd5OXi75wt2lUO6piR3ADUw"
+      "salida": "/comparador/salir/v1.cOrEAZQMmmQHewwjR5mDMmSUhdBvq2IXX3Jj9omil5XXz5s9UL9P2v2xF2Hz0caHeLric1VAbb6cLm_VljbKZ55aLpJImITrpLK0fBX7DDBpbfGrJg-MgevmOVvXB8jNL-solsVbWf38whkmz66FRt1kxqupa3ao4ZPiDZMYQoVtTsbTRKPPpDy1DxFjwLpU39XPTw4SvjHz8Q9kCi6ywhDb33hIAw-uT2D6XvbTID2TTN4CJdYIWOvBMYWRmwgxSzDK0jlRMBxjjZr6xj5zurxorZDK7QqFBuacv_ve1zMw3JN5xwn8fD0JZoi6pDrGJWk9l1rfkJBq8AKBDR9R1sLdsUjjWbgbnd53_WZSlj6c3vkQMkEBIz-3zwU7eV_zGn1GDZ13r6JLGFilkxIHNYA79xb0q57mMA4qT_JrSsmgeP-Uo-iTQRRq"
      },
      {
       "tienda": "goldpet",
@@ -237902,7 +237892,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.PE8I_HJfE88IH0LOFo1cSBwK9khbqUF-C6TfdqmwU1pyeWkRk3Y-qTLNMEypnZhgiOlDuQi1cgzT3r3KUI5ehcNBdzCD8BzHMBs4Lw-T7Azep4AKBXNTgCwste_aL0YrAzWRhP9vTuD8_AiSeILJDif3urfbDHzjFyVITyrUzANZ6H2GUuCpXRDFxm56_mSSSGbkfyBDf1wwgBS5-jQaPPl-fRVc1e-pJePPi3zH3qSLG4AX4m5aXQhJ7wh6VxH3-8hc-_l_98GxAmhnM3l7bxUOA3DwsTziqV7Q0DxqsIbhIfT2LgFwyD1t-uZrKRLJETkAPcNkxpJmDYzMbKloeQOrmei3rKAWTZsRMRcDAi_7jFwyjxiG3aSU"
+      "salida": "/comparador/salir/v1.IQ6Un4xmbMTvvy_4lJHHcs4dxvbb6gdx6WLhfAwu3ex1pob3wTCOtrZd07JFxgmj9gzCiAA4QJuYiNOATXPAKJiGsNhx_4qmD-_ZUVPOOBCZb_OETQ6BWGkhqdCQnJT1_Zmgo25bBk58oSAKcfoM90xAyAECqM7qFhhCqMzMRXljBzyIG7-_R4AkgByyKMFExpO6ZNU_pWn7v_ISfGjYxTK0K_CScWyIW46Qu2QeMiXVk4UgpxJ-1k09WcXkNPexdFnXH0rXFMpQdkjLgUU6mZEYKbTcfwLJ4LfHzQP25g2Q27Dy8RSlHtWpoPdibeBQl_mT_SCByaPu9UIOGgw6ewSVWyGa8ygzJbcXqaavYy_RemfhbvI0XWP4"
      },
      {
       "tienda": "mediamarkt",
@@ -237912,7 +237902,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.MuGL6HR3yJxT4dmNYU3ErIH_JVkRI_RApe_SWYbRKIM4cvFGveX0JKy-L4rhaXGmB4yGBVcvXY0sk9by_HeVXir7yVs9SALwXMbQdqO8cr3OzUCCah_l-grH3JXJQ6mmy472QJN0VQc-T7UgnUjV5PtIxnnYPHdPF4i7JuQLlnljkvcDZz3qMK4JxiV6aLQ6MggAJqMPSRXvS_DE4-O9NFd1OMMQ-JDmjdy1TPJkq761uvYonMy01w9StGo1LyagatGbwkuUdQwJZLObBoXyeDiqorqgIN_0bPUTnXszxCBmZVpFEEsecLIRSqtxfqxByBVhNY79IrsHxqVqmK_WkmsndRDFvQHV1wWhlCA"
+      "salida": "/comparador/salir/v1.73JoHJExqjrgWPMG29li2P3Y5IOz58OlvoaYApptFnUNcYfakeFhVQ3cjvvHLR5VnsmvOo7HdIKnPLDkM4iDZLVS-7-nAgkNIu6m_sNYW9YdKB3nIuyYDi8zkIIZMvDidsvXELXF5PCxsx3z7WnuHByYd8l2P1rbjaALYspSYhiObbdfoEKxFLYwEHMJxXW0pIQEFToG-W5xCVriu1W3X09M9nH7VhNacCIgnfDDDE6vC90cA143muebh7YAOsNRdApVSy5nKC7GIssx7mz0Xnp2iJZPtmHWgps6kK8Toa7-lN-3Fi4KhwcAZTe50VdvLxS0eseDWKYInPohChp0J8aHAh3mR4c20T1UYSs"
      },
      {
       "tienda": "miravia",
@@ -237922,7 +237912,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.S5osHaxAYiOZE1mMIWx52t4EOJufhRqQWtg4ztaqP1VZQcCs7A-mCVM4V--zIcwONloxivvn0fsO6ntCDja4sYxmp8E-n_P7RwuRSXnRUchb5vjZbwWDPd6d3wR443SN-kNrAkuS9Wvuvqg6et5W3R2_XRbrqj25UmVHM6mRSrb8Isb-ZdhR_jHNWae3TzFqf8f4MlyfFHJIfJCX_vnWXW3fVuwjvl2j-m5QnbfpL5-Jav5kI-ioRC2I_T0GSkB_X82YPJWBJN-pqgwgu0F5VCXR1orQkocEij951Y8"
+      "salida": "/comparador/salir/v1.VGr_jpMcuOghL0dsY6srtnCwoU34TINVIg10LjmgR4iQlMS6kIVLNc5Z-vtQKVRuVrBz-I9u__uD5opUy3UZdKTYLIh26Q_Kw8oHumtoapKLwdGbVD6y1fxRC2np0DIah4LZuCbHgSCrxJpfYhXUMmVaZSb5SobFvz1FWMV6wRi9l2TpwEwNzhUeBW-cUj7rzklDt7R2ldS6sXr2p4eN9vtog2LuP-QvEO5MyDmaJiIYQQD7cfuqODBCHzRTIQB2BNQzdJsAL5fM4mkvE_j2AHLs32MCmbaQysuEvRU"
      },
      {
       "tienda": "miravia",
@@ -237932,7 +237922,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.xgW6azROSqS5mRLew9CLL4o0I3GzjisBgLN55q_zCNDDPjjKPIHcN7dleckzSa_n4YAXprL3N7joWDe0RsN_dcfRAar0idhfTnkTO8-Y2Y_o-ulvD_Wb25pUdivJkgLHfh8oCGiCJb0S_irW-ARf2LlWr5SAFCmBMISwQrjXgdBOPGdDkB_yibYuDLJgnHNfXmM34IJpape4Qe-EpHZYZEcN39myRm0IVwtUotD2-JtEUlQTet4XWztvw8OvfUgG0Z2BVtymbSMgft_w7_fmV_YePyXjH2P9GY_0glg"
+      "salida": "/comparador/salir/v1.UVb_K5JkAAY_P4RwGBBu1YRmUO3zJBXeIv2DHf7LpKLTi6FU_BhlZoaQn_-Gye8Ow0AdhE6FLf86uh-9a9JPk0sAdWDfaC9n-rO4GxTXfYsXPXZ0OlKBSHhiAVYBPumrjLh0Efh_d10sRJgpMIl1XH4FRmtCD_0B0WmD754qtjRB-MwkOeSxrwcrFJHCbtc6VEl14FWNfxrLVUT45r-gdRkb_fpvzU7-tYfS_q90jP4_oPAXT6dRjnwLyIXgu2pNW-S1jD25MZrEr77dkT5QW3n9pNoJO-CSCC10eFM"
      },
      {
       "tienda": "tiendanimal",
@@ -237942,7 +237932,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.HkuHiM66_4hZ3flmIM3trrALJkSWNrWXsx_AU3Fr4vH-wrc3lq0PEoowYd9HlMYr91mUrolHqaTmpPVw-DX8WrpNlBM0FlOtxT4RL-vKVcKsPMRtWxS5bJm8N6AgtYo3CStlAi8uLuSQY4tZy_f5iXPPBRvPkaSoFwfKytS7DBigUBWWTuBWeQOIaRR8RhLPRqIzlZ5TEeaeK7asijtMAzITpxsjZwAkmOk10dyZZdnqnv2d5ZIrixEGGH6qKcg4u0UwHP2Q9EkEjT6dEgubI5uQ3s--77z53SBBsVP0rc_9OsOatHIZib4ZJR4ndWm6ICLfQbF2SeZF_QX3ybZBIg5Co-0"
+      "salida": "/comparador/salir/v1.DQmogRzsDtAKjUos76X0iXZN4rfMLiZpEdbAlZm8yXUpfkOLNcDjfnIRkjFZzE5xXhbfNaxu6HkNPGWq5XuYbI9WIaXob4MXXJF_F1h8NbJXnwx9FT6ft8psU0V3-dIf97FlI7v44dzfqm1HTg-REeJtmd_LUTOYIeSNQNe9o0BkM3dkxrjQ2lCiHZkQ0E9zlPXR_WF9-P5E_CD8T-MSqhSaBfZmUX0v70hnsJI0BCsJKx8ntM0rN6qBfCGNLW1e_JWooW_Ma8Ius1rwb3wGuhktAwx7JA8kZ7eHkXZQB_N4X50rth5k8OeCDJHG-d9rfZdC8pmymydBELgS9Vir-dZycl0"
      },
      {
       "tienda": "amazon",
@@ -237952,7 +237942,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": true,
-      "salida": "/comparador/salir/v1.CaxsIICxo5BSWsjlX3CBpWs7HMv3ujcHgKTUJbLD_uLtbus1H5qCosnqiJhbwhV1g-GhpTTSr1rSBoLbNfsVnsUupSPzDG6GOaJOMAx-qVah4vmIGMkmuOgWihrJVkvYwbNwiH7wxED0hiHfIkGOYlWB3AUQ1DEVk9idgVrPNEX9iA-ZoK1Kp5Ry-nxEUxBcoCivz8ICsycTcmpUWWrCpgCAZ9o_ZI50eAj-SgJkUzYZa8Zlbn28bMNFXKDKy3tF0m0SzXXo-9sTIYx5HQBpqjGGu10poPesYoWZtekGnU1K2ujhrigHRP1TzvHMdjCx"
+      "salida": "/comparador/salir/v1.CbEBVUOqxxJC92DF0_ZIlzR6fHQb6qOQf7iWK5GHKJZ4l5McEBf-b1M_tCqSzQsM588YCmRk6llPNuhJNZUVrupFRZYJ1UOGo7dl0xXnsSRTkLmzVjZZm3IMeQsewKY2qiFhHqVHpL8daJNlid94_7n-IY3x7YKm1fJ5LDZQ9s4curieO60q2hQ6qtuFIkJyT8AMLlbM5YTRX9lzdppfztMoVNwF-GH_4VF-wUDCPYapK4K1ulwlJvlbVXLtCtJLlrtC6V1kz9Z4t-_mt-qpDZw2TOjJ6u3XC6X5AvizrMfoESqachjNN8RDjfinjSUD"
      },
      {
       "tienda": "barakaldo",
@@ -237962,7 +237952,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ataX1S0Ec9Uxk42DHrQ77IxCivRZcqBxrV-fd5HlLF-2zYxbBMjk_cqxMOTnd_U4aAvTORcdd_V8Pzcwy1J9LmXLezJcEJ1smbB4DYbi7lZbqT5kbbXOl9JZSWSF1OEGf65S9tao6xQx3jAfTPWfoqwWiXDYV5d0fxHGxFMPVJdx96RoRHeF-Q-ifEpYgXJFMPTZF8hDU9qwa-rZMVm6xIxm7JOLndhhGcbRw0VWcRUg-xPck4dt0ne-yTveTIoR_RqqDfJTYWP8qwVSPhwus4tRtO1zb3R51h5EMTfO4tnnO2j4-GoEUVQWUTWtjI3r5AmglluHDc5a8_5sy21tCRDB5-FcUaxmW9moMYFp"
+      "salida": "/comparador/salir/v1.Zhfdi_T0oOdT8TdZsYc1BDM4fEKiU42z6nNd0iR_TRwN0xIDNfy080hkXZdh_qmCBT10woBTrMnkoM8g_AlTXSkiTpogjbyBRgmNZaTNcvlyPmYKxpC4b5xv6OPalO_6ccoFHRIT6DAetdmn9hUyT0RNOwPqqSDpa4YIcDwAGcQT2AQ6CQloMVdI8ktggI9sLJCn7bEt3xAT8JYkt6g71aa6A86IjjJEkZ2h51-zJmGatdwB5GjgJqKekNnKroF5BFFrethnugL-Uj9SeIaNUGBlMCfX43cv7t76mKShs36D-lXKst5pPu9LtxfET13SwdjNn0dtDe3MKiPoMRWl5HZEtAzxCXWm_LCC3fRn"
      },
      {
       "tienda": "elcorteingles",
@@ -237972,7 +237962,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.FAzIyEspHAvy980Z62N2aO6ulhHTvczmyj0IZLIGc7lROUuEoyLgK2fLFhOWHT11R7XqoWF_sKHzXfMfxTJOxY4gN-kDi3rQTWLTIjma6fEFG6tabHpOBWW1kkqsNC94E6xudMj0cdxX58TKtYxwL1HMMpaUCs9bKhjKELyhbbw23VfHwEVRCq0oMcyhp5fx1NO1iedKosMpcOw9cbQwSKnKmFYxRdAf0-SY11tqqZnpF1qv8oTexGJ88v_7c1-l_7Rirkrd2z9TisNzV0sd4KQ7NoTUYu9Cl1Tu1jj0etr-jlOLJcVE6Qfv1yrl4Dkxq-_3pmBW8wqRn2tclzkzQ5N17z7jF5vVgIp_KD13QtWOsds5mYMp9rM"
+      "salida": "/comparador/salir/v1.70lJA0tPN94i37TB39cN3NWns8KBOgcw2PxkvkcYpHhq_q9dDqLmnqL3ssv39pdUIUJNX6Chqozv2iA5dL9iwWbyDBwxCqe9WTNFcy6zUyzmJvsxhW6xSHsfHRAMswUEeKnBNT6BMejKaXL4bIQMyNxxDq9F4GpLKZNPF9W0scl8w7POhxmCHYVNfz_aKwzFIYbbw-claKesurkDiHA7M7bBMGfLZVYgx9bn4LgXJ1WGFbboT6QNPrbrlElrILmjRxKY9YmkOdrlXoyFAZsPdjA2YRF6eHeJGdxB7MUmtzZN3ixInKx_kO9TH1FO67dg0cvm4-C-p9Qx1WNo0QUqBhgK9k0mR8LQbSOUNRKTfujDAx8VM5fP96U"
      },
      {
       "tienda": "elcorteinglessupermercado",
@@ -237982,7 +237972,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.z7_p-wdsyyAFTQRQHatKgLxj8ouikFcQlrtuzb6IcZBd1rn8JHt1NgdaPQBKMkxrP1xsVqE0eo8PQkf-0GmbsV6Is_TXjmNaRYZJBXLFB__5gMesUrXt_XeT-5qm8DB11fICR4r2b2NNKk0c9jswHtVdHnQQ-FJhe99rr7eXkM5p1bzZlol6FaB6mE9hhBVe0OgS8iPxQoMRg0WqU9OJdP4nbBXCvg6gux9iN8vvMVvqigD5rTrrtSuFW8Ob2Egrrzh1XIGCNubvyuDGuiCg0b1SaG-6iQh06fYMd7XCckkWnJZ4857Ckweb72fVvoZ_vWq5YkXbo1Pe0YfwgLGhsvep60IILft288T94Z60E-YwwDUYEM4RisMAwiz6_8wRGyEgppqILirC-DYd0B5qO8Z2DL53EB3FUBAIcJe7JIusiNaT1i5unA"
+      "salida": "/comparador/salir/v1.iEroW0EuSXJGl8CO8jofIEDMTSMd4X6hHH6BJWyuYHkdIVQ204cqeX2TIPJxvQ88iVfclIt-6wlH5o6wsDBxzAd2FxwCkaVOcvE04w-OCzg2zAMs2eKGwfEtv2CGmzmHm9hrhTY0Ss9DKkNR43-qo234heNuSRVx7aXUPk0oL5ZrFW5y9XiQ8aprl3W-N7OkH8ImffD0NwGjrQn-PdzBP70d1QtgJ1u3lpaNU2gHirWcS_gHPFlGF4_pCr-gdx1ohs7URsX-DvVnJShEixUj6CtncT1SHv7x3gC4Ph1KJKsbelmgm68J7seaQZX30xBVyMmZ0jCoEb37yDHqUYm7yjwskEkDK6XiqCjmtKJOx7O8xb_4Lf2rPhEdAmrRH2k4RZXtaBweZVn5m6D_oExjHQirqdx_OVXFM4mDRbDfDe7tyAwwJjPD0Q"
      },
      {
       "tienda": "miravia",
@@ -237992,7 +237982,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.KoS_pq3SlTs5L-Z0VF2b1oSxxV7vXnnFZ-d7TVHMHvFgfhsrYeNfrAKdm9KjZM3muaezObUtwwkv2bdHw0hBgjLsh7vJ_SYH8I7XRnbi_AnAMwzhD2GHmnK6LSoqjoHSMUlkNEU7QlEU-a_-tGCXC1dEF1Eif8QFxVtXFxysLOG4f_Dsdw2qFLc-kKz7BB2MTPqIpLCULiv_afubFbiTrxVt9JSquL1vuubE5y2LeVeRScBMG1Uhtxzzs2B1HxpDilFl9DVFpA6jwpMc1pCxCMR5Xhnr9l1w3c1_Zb8"
+      "salida": "/comparador/salir/v1.7zKnqor6XfsCkfXPJrio5XGeMNGJGEc96L7YE9Imjz_XbXHqNrfeJHrUZdYEQUUWkmN1ZMj0ZTaySz_iO0Xme5wVKNYP3rK8ZH7TEfFNndLoIB-HZVeDccdCy8s-Xtx1Jl3m8fEsslPtuW2Tzj6YwHnmoyUSpOiryW8ttCinjYCxejq8r901MwgoRuQEhbzYOc1SIKLDj9PSfYOE9KlMRXLNjiEMVCg2vZtrltOH3JSNhoSiVrcdrv-bFWWWyS7Ol1kFsCT1e4ml6gYKLcBUO7FfSXf60NWkUkKTNf4"
      },
      {
       "tienda": "miravia",
@@ -238002,7 +237992,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.-CEzdzUU7pN54py9-5suU0oFSokM2xpqMSZsobGvBBEXItba9txyT9D8-1OKugfdkREloYH0KLPtmPkZXyM3zHKDzobPBXY-W26ynZUC2UY506M_bXE7O1NjM7IG3HNipKydR6DBSbywEYUTP0SyTYNGEwA2sohuyGBPb8cqr-61oq8ldn5MGb47b1hHiw6JZ6dh5uN8vbo9hDZYVlh_Hbwc-8yGHGMTomtyhnAuIA7eUDXC3oxqVKYzMVdUx_uwvPqBAnbDpE1tlXB9zTCQHWfE1t2UhVhGpGSkWoc"
+      "salida": "/comparador/salir/v1.aONIyt-StX3YywtAGNi5surzPk2KZhG74CEu-_uXGrx9zDJfFM6gbSHUMezOYAHrGfiGCedFVgoE57PhfkwoSL-Ad_GxHx08tmhdPdFEzJ1JYgmY9VWpUZhCV2zlu43ZpBJRuVPBZV6kOv4P8r0Mn5OOpB9lbvehoqypeictlxUvsuMHVYjAGX30PaqhSmLvANrP7uPytaz0BimZh3aYcGHXkuRPwQlnlcrdxft4xCiDQZf114XP1dPIdSH4r9ajrBNltbZ_u5R6edGIH6zM-NJ7skABPD0X38BveL0"
      },
      {
       "tienda": "zooplus",
@@ -238012,17 +238002,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.c4AwjaE9e6dRPYMtrn3toojHgH61qvGdhHBHbBmYtglaThp4m8kbD_jCH6fkYkvphdGsvaTJ-sJxdv1vwu_KbnYOipYLWjibsrkEV5BV5YsNI-wbKbgS9YJHQaZFeczz8NcwcAnIW75mOjVeUZyXHBiQCkONk2uLSdj3c2mnfcZziJ2h1pMhFyJFsyDwd-rUEBGniJsXX5uM5lhjCSDHojUkJQTXugZzH3p_B1njZJSVNFM75zPJBG_kdvR3yulU3YvLVFuZhMq8H82TTiU98_MBO7Wk5ki8VOyExKcT2h-Hzg7wBVZCbXHtmI9scimz6OaAHCoFB1hYoW0OLGFINvzmFy6-VAzC"
+      "salida": "/comparador/salir/v1.qXJVlz8v_FSw7cx3vbBUEqguIXoghkBOCkbowmCMqf0zS63oxrva0VJSSkpnCS8FMjcm_BuVYRalHQ7tMn3CTg2KroC7KbVg7KeNBQr-KT6sbXJu8Yh-GgAomOIYeHAh1nC-cxxX6M_-SthTjva3CB4OZ1ghrvqlUhqrVJv-G0x7K5fIStwWHZ07le26gAtiiCzw6D1SHZVceNVWxi6fWY7XfwfXqGfyGzu-kZWbviFQxNCJzY0JZaMi86RbWob7Z6nCAR9OAUxKJOT_-kwnxvl8z5t8Eh2wEd4p7yUr0Pc7bXJT4954-d3qNCgNlTX0tZe-ToQfva16VPLu1bet8bXCdbEmCSeT"
      },
      {
       "tienda": "miravia",
       "condicion": "new",
       "precio": 34.23,
-      "envio_gratis": true,
+      "envio_gratis": false,
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.NhSDpGc_XumfF4T9D0CyE7vj7wFoeNntk1B5YwtqlF5gYs5MD7I6nFS1IpQKa_XAdV5mbEq0K970uNyYa9ZKizUMhLvl0zTPR9ADMDE1eoVS_QvchSUX69vvp7oBMjdscaQD9-MtQUzr9G3UKdarAZt-rjgE9vFiJhWHmHiCJ3mP7wdxfebU8nPOSYul87QNUdiThnYap3sKbPjb0_0tjSh8al8W3hsT4btuSv5ec4wdU77Zlunj9JJ-A7nQKC5KNKeaoztEGFSaMnOreBzIsRJBHAG6T7S6QRMCesk"
+      "salida": "/comparador/salir/v1.5UGIr01uwwya66vf4VD1tes04qKljeO1x7UCjR5-64RVXiREIiD8SOZpzk2Q4b8v5mCuVOz99wEqcH8BfEZ6581XOapiB4wM_NTuKDX82jDmbp87xpnaN_T0-klniSwn_KLvRyw8IzRgDwh1M96datNmtx3pHwPf_fDb_oORboZ5gaRQudwoq4bnShdip9oI4yAMSx7UVyKPhONerru0P48McAfDLroeCiBc2dd0cSQ0kSM-IcazRTR9XePRfJNwCUbcXdhAnx5m0jUjIMc0iu0lss-1nit_JbVt2JU"
      },
      {
       "tienda": "miravia",
@@ -238032,7 +238022,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.pKCYDrUWrs8As8X7XCRurcRToCRdz4oOV7VOqumWvQFrwd3MSEkHJmchFmWUsigfn_HDHw3dI4q0Y82GNPer_72RnCqEOdncYS3qCxJanJqClWxgtx6dhrwRO1-XGw6tdnSUerxntzZBwgtFMcbYQ4YidGG5MGlGV1AoxZs6y8m4RcKQsmN8wWD-iQ-LHege7nHQUiwLcV5-J_P8mkdpF2IrBYvJ6nFyhOxkqiessnGQk8l2nQlZMo7nak9EN4kx3CmqGMpdx5uiguqbPNz_6zf3A_2OOQCAYWppHcY"
+      "salida": "/comparador/salir/v1.3frzSCKzKCZFTmvc7vkx0eAA7FztdP3G7SQWQ_y_JtsB071L5ntPF5u9exFd9vNs6lORJ61y3V63QhyNyLL0IjYEAMlsiRMBDJILY_3lj4UsEvIAK6ASbvflEm6nMKznCSunhmAA3p-5sGDTHQTrPUesZZ-NdaSoPdqMJR_mRadJhqEFhBhDqLVNvqnbSh6VCLCT8V3bjEffuJubLqcKkSU1JsrBMMlldY8GxHA3D1EzxFisaTXmfQ1Yoj_qUDWnI2yFgok7QG96uE03Vsh7NJvRNn0spNUwZVvRRDI"
      },
      {
       "tienda": "miravia",
@@ -238042,7 +238032,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.pfsWGFJ7MuLf5ovktZasV6is8WGlpLN_xld6WC9w2qO9BgyD58W5w-RvgZn8w0XJ5OSanL9QiBi949gtUUTelwm2cuLT1_VBHf5Pj5LL2YrB39FEGMPgCDut-eCcnHf0oEYjh8WFdReAp0dujpJfD7YVmTMkKkSUKE3vPIhXQMlJz6QvsM8TzR69TXhbaO4OakbAg988CWM2uqiNA4EmHsSq9hWZBAK1WvVrVaDNcCojet0h_jnBHDqWREFF0rxCW-fHBsT1fbInV3Bdw5JHhHrB93Cj81lKRcZLOS4"
+      "salida": "/comparador/salir/v1.DweLVVqn42qaVkQS3886f0j9MW7daMxcob5Rr5-blqdYeYcEoKyGiDD50QlrRUiY8cTVnzu56QIqi7QbarynB4qZDx3AsBd2TE0pqROiNZ6nwhSS8hm3GboWWwDuuj9HJmx14NMzH6fwcgaltFWUyK7SswoDmyxbrLQ43nYXvSI2pMviODpH5Hqllda05rl8YyS73zcFwYp0zef-r2J3IKVybYSawpMK6OPMAdSgKkgXHqGHbawqeUJoqkVBZNIv7Pd0sn-B3-N_TyqQa21tfNFP1snvO3_w49z_c9M"
      },
      {
       "tienda": "miravia",
@@ -238052,17 +238042,17 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.h4RBuYijLLVk30d8EmGsFP3PTepIOF6eecKy3QeZtAVoUTEJUBI72ZCkbF_dTNKZ1awj72o-YgBkx0Jxb0wlMUkPnmITjsm7ESVvvvurR7E0gUI-1hkEAQu70RqV1vA0XStSdJzJAiaK8gpYATcBxnCpuRcd5RXoeCTdQ-XZfAhh3ysVw29ZtuOsp-4KHceB0cVq68JtokgZYK5uClFFRzSbVkrvkTpMNwEb2uNEphip22hOKIoA1YcJWejA3FvWpZaPC6SY9za4KdAxtIzj63qfMNd8W281qoQ0uxA"
+      "salida": "/comparador/salir/v1.aq4uJsnfxxRSdZe5Auz6k9miEE2aZ1g2A0Xc7Ci6BNaBvjFGyzXdyKwppPsYkHpvUqBkl3J7ziQxpbf6zJVOpdC_H0cSYUomolBXfSilqRI6DbDsYymGCGdOHySIlUkoi1B55Dy6rNtbWbYga8i97klZMUegHC_72SAPTvvNLuXCE0zluNAmcPlUbd1ZJjaz-gxlU22UUwWi2n6_HPrYv4hwvwKwSsw40XxAZHl7K2kutzxgFNpoQ_MdyUvRJPrhgFjxoJEHYse_spNa3WUGkXRVIpjX4oYPlK7HB-A"
      },
      {
       "tienda": "carrefour",
       "condicion": "new",
-      "precio": 36.44,
+      "precio": 36.26,
       "envio_gratis": false,
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.NOqIIKXjfaqM5leLXUaV8xQ6813TyoQkMEm6IMXHq0sUsdacTBl2bnG1TB74iC-e9uD28PVzYEtxM739MskqNEK5GHaJUhaSXJ6W99Ht8PYPBxw87SB-sF3i3rFziyWiiY7MF3UDPY3y9wxLUcR2h8Wz5uCBx0LSQ61TMneVVMIftuSapfHnklk717W5OAXGJhQ6saCyOLnEyF2vkSvec-YIF5hFGtoIHaOU-X2wLoWSQmpz5oQs0dEIZ6eAsk3AgCIt4xiTStfPy0K0GQAYOieZfohiTUOURdvimd_WJtjMlXgREeruMg5sJRnIRVx0Sm2R9-QjiXXG9tyvOobTsD01U08MdC8-Q1eOI5FMfc-YtPJOvLLhtWtD8HEBJqdsYjcgMBp7-g"
+      "salida": "/comparador/salir/v1.JD1bKBFSivHkL7mf3f6de0eMi6SYKc03k-5bnKtIZ-NQcAcG3iMvovjHw_zmbkLUXoM0GSPoTR7R6KGyq7GxFziBSEFLDmqNd88mjvd9g4xbctJKJS90T1cNaIgwqF6BNZSoJjgk7eFU1NtwKWekDRNS-9Md4ET_TWGBwtYrX9GjmssdZXQFczhTucD-w9O8wDwvJQhTqoXrsvuo_Tf6H4-2-KoEiitpmcJlr-Klt1tEy17O-ygZWxlpPMi0HGdmeXE_w_O6TZKjZHztWoCDd7V8Y1J0drbff-Vx8heDPQA2Tso1nG_PwhfefQ4mr9ALBeukDiefaY2kGR0jEJtL5V3LnY3x4EW7xC5RzKbs1SOgWKf_xkL_pkNCm6MMZQfLXNwmt4bPoA"
      },
      {
       "tienda": "outletpc",
@@ -238072,7 +238062,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.lIduqH0sBN4TU43wp5fNT781rWS4fTA1teB_-BXyunNPt99bkTl3kRxJTNVoMVk7FqV22xUj_9YkMK-eT4Zgo3e9cJw-B6xwGd2FRP3vZHh4wTJMFBqsgsxAB84LI3fa6N1YL16bHlRguYTzQU08OMiMiCBbmAaL-qWSTXe6vHQ-Ag5CjnA3N5KGYLf2R5iIKzK85at06tnRmC7O2DFPQ0ZOn52kJifNRBVcLoFeUJKY-fMewbl-Kxu48oP0VUz5LhJusmVl9PXdrLYoHyXZmtJfBIUnPJNiqdtMVIxPSyDZx7tuGyR258yDTT9pzY3-Z-HWRAaw0hwq2VYnpso9U9HPuDGGurJxWeypUarqBVVkeOij7sifFXyf_YIeI8Byc_ucbSaXOCSz0WVy36E5AgQTTcQCd6RCQoZr6GrmCcRke6l_fhSxJrahbrAj1WF-Rl1LSx0"
+      "salida": "/comparador/salir/v1.5MpqCT2EHmX6oYR96v6hU9LBzo0zkgnsLcHPKJHjqZ2sNzVsngHki0VU_mmauAQBCOGdZ2nCd8OpFz_uSB6v2Ph3_DQ5KuWGy8r5eeX0IWGjw_Px7YjVw01C5xVM5-mFE056IMMyD5DO46lwWaOfTA1Ny5wK8iSLLQd0FaiiB1oXv5wAxrXChqk2F2WhGjibGapp2892mVyg0cqYYUfAriItVk3uauXgMNApbPsMMfH4oB0eMdblfa4QsFOmapK8jtNSssanrZpUE8L72yO2DdGwvFzes8W_4iGaQNRougIwpQGy7b-hU4aDO1uIIHjvp0zlc_WgR1uWEGzed3-ar4rrRtO_j7nmVUWv-SHV8yQhuQ7rrxXtffIVRfZLwdgaoDLl77c1g7V6nbX-vWc2sNTemJl6a0opB1gJkol3ovc-Kzvwj6DjzQCGM8qfPpYtTjwcDo4"
      },
      {
       "tienda": "miravia",
@@ -238082,7 +238072,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.yqNqwQC880RRbearsTXSPOqx8z2ShX6X-wiI4XFCG8EzSuNy7qKc8mhkYEGU91-pRY8yctCea5uGwEGKu5A3iHzYH0Cm-3VK1pwIkPh_rkfUDHmCVAq30TVVzjf5dt1xJ4-4acu7q_ioE_Dmm8a_qPI-0d9pUaHXqtrbOxIe__kjG-mYbTLv_cT1TjP8rhtAHSx2DknusoB7gVsYQdg1qyu9TqEE7f10DrNYkDTQnSyM2p9EvGCjoY-1w2IZ8Xvqybfc7DCX-ssvqou-TzFQcaA0wxYwnD9opRapumM"
+      "salida": "/comparador/salir/v1.2ifsnwnG1CkpdP2DLPCtyU5_zm-sEq2uswlu2Wp1J1N1sPaln78o4xYBhgaJ8DaRiqLWO_YVDNZuj6ac7kKXjIn1QZEB4Ek6Ko_E7pRFsFWP4vTwJ_bFY5kz2FX0tOJ8YB-IRUacWfTftGGpb8mxBv-82ggr39Kee4_PtshhZhfyCs-kKSTtjhYsDOcHQonZjUeWHG-j4RYY0Q1jtsXGGDSS8gqny6kHWbw5WUDPO-DtSwQ5yjRLeKVeg0-NQITGwJJRznObv3Yo-3s4VWFr1HhC_7Zl83gtdkfToe4"
      },
      {
       "tienda": "goldpet",
@@ -238092,7 +238082,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.GhGBaxgbkOohA-1W6PdpC5LtoDNZrrcMR19-m-bSFdUPARErv3QbwgvXrDvIsSdepwpVF6OIDBYlwI7VW2akKQBdGmmMAfydgmg9xUOPAg5gHGE_X9osg0Bnnw5drNNJ62x981pT9DAstdD_a2L5WyR4-dX2hgApLR617Vm7vm79mwaHptHgmgy8Zq8scoo2yatCYDrIuDmaYrKPGxu2SvlA_5-g14sa8qz9ASW8oNeeglN9E9zyyHqDvZuMzMw9XgrRz6qgrOKI3w_oFQfVWTI4DRq4l-TJ1z39ybIavTtcky-v-AlJ6q4KXztIyPWwK0BQIlMw3DdwCVHzGj9Fkrfz31F1hrCEN96LmghMtVqxiuUEbQ6EWtSi"
+      "salida": "/comparador/salir/v1.IeUjShQJYZj9XWc7oyZjbOvSyH3ihPV3HMdnyI83WUFrHQyMfRiG88f5_Dpin8umZh5-1aslXTWy59SCXOvD8Yk88NhD7rkNE-VLrm6LFfJRd_N5Q84_dxJHsBNCQIkR6s2YsaNnNblrFVMd_nwlDu4uGh23wwAaGgWKCS88kFW9KT5LpyYPWvBuDIxmKIbueOtx0Uihs1hxDz9MSB_jo0XCuHQXuj7-FpQdqPIXtj6q-QaAd4mgK2bOALd-QPXiOCcev395G4i8foMPFbyIurw284e2IZ25lu-jW0eMDUCUDtT9oUDGJJsup2DvbOQWim30Zg2xEDSt4E4Hnvs8YsUpaPJAy9P6s0lMgBi6JfSOn6MvFL1dg79v"
      },
      {
       "tienda": "miravia",
@@ -238102,7 +238092,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.CSbzmwTC4JXeI2ZOTf83fJjh8hsi6n72Bdy8LhMrqUuIe5R1jzRrRRnWGnSKWlA3Y4iO167-nkrzRYztZvHyJVICyHqoqwCPbKvtBDwku8bYhuguyZqSTxZJrecNwR6Qyj1PgSQF9qOYVnO_88N26degbculA3CgzQA2RbEnP8G542gTkG-PqknawGX_V3DJhm6iNDdA0xNFb4Nr1gC3EarrTH_I8VkRv94GXJ96Y3kLm_5X-Lw9p99MsTTV_SDt2lq7r-sShOFvxL3p6VLNdBTG3qscCFan5gECI_g"
+      "salida": "/comparador/salir/v1.UuowhuNa5GQGpqAJbPtPgPJK4ZxeBgc1LUwf84as_btH1sSTp6gVQpaZwc3vYpu1l1QwcTG6iVmC9a00DDf8223FEd7ZIDkx2KwK4UcS-Se1dY94xesuz2PMiO-QmX875T3c7GesoG3g5MnLXtj0Vsz-ELQKq4BEJXggzJjBGugwP4esIt3ytOkfMVdzNo0fkS34b2t73b6N_wcT_2fSOJbjZqztrUmwNebeSy-K1nUdgPbpLPRhApJ7Xk0qkjRke7fiBMLUL_-LNWKEBY6nkwo-GocCaRGf103LyPc"
      },
      {
       "tienda": "miravia",
@@ -238112,7 +238102,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.5p9UVYrcd83x3NCinRubKCkDPBYntCj13BFIuUTBVsXnMpUpJdrFiH-O6BDZWpA9NVUa0m1zb1RTyuxG2j1RWt5dbmr0g0QDxDbSber_6BLJqJi4LxcyTcLfJvJZmjQAjXIIVvyX9EytWI63NgigmMLvQ-ckCqJZhyw8D8cyxRjaLAuPPoY7vELsD85FTnWyIYgZ_ydRWXSKKbmonHoXnV2CRR87HOWvuUKgFKR7pNBo9ZVkalvxzvb7GEF4aXwFxkT8W-TwjCjkSXWjPM_WRjjP3YlulnmGsvRdizM"
+      "salida": "/comparador/salir/v1.FZHa1F8-_xFjXtjUaQkWMv3DVl_hGTxtmfGv91Bx4owaVXfbf6gqej11VBX09w9BaHD2JO-lA-alFK2UVVqDwobZbFS2EQQbBxX-4YTCBgiKKVPRjVymHA8VHYXwWlq-dbOS2xvCP0x7GW1Vz_I044-fOFjBi97R4bcX3ogu6yXX_QYsJ-F2ukicgqPAH5M_pbBtQqQ6eTP_BEz3SgEAhZrwQCG22SV5swwTg91hUIqFNDiAcHwwqjyyRgwnkdmd1nVK-XoY0PfTCyZB8mTuE9mpTRPO5zSwr0EOGi4"
      },
      {
       "tienda": "miravia",
@@ -238122,7 +238112,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.EUPfpr001IolGV9N3s3XjPNB6WOqrrYPZByrNJt3ot8O1qEbL199nTzej8rhrx5cH0lo4xOph2WY_T1bFg-t8fivCQFK8vmzMoBXykC8k2GVkaPY5VhFNrf0FbyzNPB1EtyAeZpUm9qRODO8luW4qCrLGGWz12pI9r0PSymoaW6PCiObgqExg03A0FKrEVACtbANRH9sN-X9NDF-plbAPxwhOOo0qRYoaVUFCSG-JBncjbR9sgq67TiB8rsY4fgGCjx2OEUD9d4UeZ4H_r6ciCCXo021-51G73W6Gbg"
+      "salida": "/comparador/salir/v1.1m-MfVCgt8xiiQSXUTMnNjtNnLkFf1b-YZFbsUXkr6PNX3mfquDInvBOTXqEGWaIHDfrALVCrwZmAgmO6KEvAQ73UjQ60DVwu1xGOy8W2hDzRLOhMUCHuA79Fna21goKXckMDSD0SyySCnYjai-oL0dwASW_DHChAaFflmhf0xS5NirAxprza9a6XasXwEoDHwTywMcf02UsV2a-xAaS-IMsPDTNdxoaJkU5XUVwTyG7V8ubQkWGi8qhnqSlpQtrs3NGalBjQMriuYrhjoL47J3HRNeEoM6RlSb9N7k"
      },
      {
       "tienda": "bixoto",
@@ -238132,17 +238122,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.nRJTmmA1wHbiGp4-T_-_D_56l697kXsvvV4gT9V-pfO79s1yWAaHBt_X330kztP6qFeImbEmqsCdHQ2neS_jG0gYxQBq_E2KfJ7U3YIBRXJIw4Bznekitwb9oxg7DiX2UEOQRr8SJx-EHcp0fNZwagDvW3Xhx8MELMrGfnCYmOxt8LAjDFtZQQk_p-_Hoj_HLMZnc-JaaY1EoOagRsD1_Q0qLSJEd-rWQSawlevDLjd7MaygEvnazO3hy9DbkWITAvXjMl6ljj067tTsXQGWqvehJErDtXfvSu3X9NwGpZB6lgBMjvRTPlWZ7OrAlIN_"
-     },
-     {
-      "tienda": "miravia",
-      "condicion": "new",
-      "precio": 51.9,
-      "envio_gratis": false,
-      "stock": "in",
-      "marketplace": false,
-      "en_chollometro": false,
-      "salida": "/comparador/salir/v1.UCnb1jNv58hEQ4Wa4jfi61vtKvGoR0q3f0NPeBRTIHKgKYqnepZrfLG9sgoiP3ttg2MMK4t8Fm5pzRcBngSVGKfIY5lE2NYsQvNgXwppHxX2Bp0Alq58Ip6yBEhIJs9DjmhfJzftKYwz736H2UFmOD8K_Ao-4yofe4aCXpOFAuGx9Qh92GyEbSX7Hq-PIRe-DSirDn1OEMA7-tM_trejxN-9eiJJlQCOUxOtE3fPq2IF86lRjbjfpPcx_YwCP2X49eIQ-z7ZgMVKjiuIV8XQRBTeE0ii6FITxO8b3hs"
+      "salida": "/comparador/salir/v1.KL4osrTUbcAgkzeDxExnHfA8D677uPDXmlZ_WE40P2k5naaLW2HrPhc5AIopN_LhL3snZbkbybbvt76Afn5BWK9wmRzMBgRiiBWMZcyPOAxBkPvZLKsvVN-WOWDzhOdSCtaCyo2NKxKDbHrDRLoMbVgJZj9h6A0ifJbO5PZp3nO08mJAEUwmD-gsHeftBN2PZg7J9CXDkfsq6a2WMHi7NWaV8XIDvqtDBMidrkLem-ji_nGWwpxGcZLGIinpqamDtTctvqn1ELIezmG2DJx912nWC2iDgGbDPqJ-4JMWIBno-GyIXzzDi2qOUf1bs8yu"
      },
      {
       "tienda": "tiendanimal",
@@ -238152,7 +238132,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.oS46cpXFUmgbTYHhc0F-n2bC_MaSTfScXOI8SBfwWBYvcjCXxk7MUaRT6X4cLKRIDZF0j9moORfryU0FKgEgVqiAh-9P6be6NuXfVrb4ydiNfSdB7msVnsqS_X48GY_yTxHRlQoqFzO2njMOqAxt3BxhJuLRzcs8I5OKXsKDqOewH2o9krVa4_0y_8dlNcy7UwvSxTJTEXI22vKVGieqNlmZc0b4Amlp5QbI-6jvX0QRr4bKpLMOqCDghtlF4Gmuem5l9tPrYXRxHBGXz7QEAwYSULblTkaJjeazTRPe3XesJECwuBTBuArR0YgkWH5W5mlVrKlI70pQU8va3BuC_pDLbHs"
+      "salida": "/comparador/salir/v1.A5MoCHYCTkQ804E_F8zCZEz_ChivkyHxIJS9utQx8xJjkBKRcMVlk7HTzI8AQQWRCQCuvPKTeh02NtwNnfTkzTiMzYTaqq5rI58_OWkLhx3J5i0g1uv3EtI6m7beZmM9AMAQnaoOkkRSofJZX54RYxAIk-g8cLBT1yrfd8cDTCY3a__6CojBkgJ_4vqDenp6OCX8hzm9Y0S-QSKm9f-XKdM_HfJPIQAzYOygDMOpOPkrG6h_R1NDE0A-89g-B-lw0SclIkeIvUFr3zj6kqUgXOS2CddFqh4fK_m5ir7xlTG9hj-fWrThpZbaHDkgdZDmD9Oy8VhPKtHfgPbaPHfVZjj_So4"
      },
      {
       "tienda": "mediamarkt",
@@ -238162,7 +238142,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.KpcZK59tNANfdFNe9GeQF0Uw-zuJ25a_q_yjJG_NwdzS0O4TxvMqhBX_mA9YBMGvzQoWRA6p4MkjS8V4iDDIDXWjABLS5xr66t01cDo_91iEed7YMo1JznMAdLALMZj73TjanKNa2PzEnrtFhCC3NT3d3M2Y2-WxpVu2hcSV8-7s5OKh1QdgDI4fPOI1vgntCtpmlombwPa_VcLOduRqgbl46Frtv4LcQWq59Bleref-AE1gKts3KvhHsUg9ZlGTkzaL_-0pn1XieUrFncekKkwNO1MGaP61ysadcU7Lu3QYOqg9wsnllqacfIomWqfV3oOjXO3KMEWxQvdTqcMxvaUKn4G8sbs6WBwrbgQ"
+      "salida": "/comparador/salir/v1.iAUiZstUGQx1Gng384IDYQ4UsuuQtj_-303KeEpt1oabEpLT-eY_UecWTdw_HKmNoBLgAxU-FzRMzEKA30Az0rLMrnT4H0n__h4Ihg724cuZRZMx7-pJ4qKEihGrFbXVN78iZpipPWZ1iW9gxJlp5d27tD-B69E7A10lk0MpuENqqPGQWyZny2737RbK06HzonrlQdUgAFpXXu4af9znFCIcpdGGWxH_OO-2g7WQJj5qB6DfPQv8h4LF3wc5L4Dk9v02st-NpwV0sMxOMY9qdF4pYha1yvpGeZPEJ5VvLuOs2hjt2zPkeT3bloneZ_tUvBKI6KXWgFXSfFFJMTtkh81A6J52k6FbN4QIHGY"
      },
      {
       "tienda": "barakaldo",
@@ -238172,7 +238152,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.1okQt_K6k5FszxHxwLtz2OhxA5bUxvJv_WgqG_VezmwpBsF5r_csMHB7ykS_aaRMTsGEQeXoseylC-5U0GtReQTPJrA4Fu0NVfJ3jqN4wWnIbl3f-7mrRTLY_ft9HOUfihInOKkwMyg2UFwnNxpRn55qsbNuoR0rAGaqr7hc9O7rFhNHCzAl9ANVlokKUmyNN9A1RuRZ1TCD2en5BRoA6Kmku1KmS5Z8iTiUubRfdcQD0s6ZZFDXuuICKC_NGSSmjGxSeByZMzxH_yAtnXBnfU9tYHYv630dyNPQzNOhSJr29JXDbRzsdFTsMqVCrES8OGJzLtH6bjgSZU_877GUYZyM5DsCfI8CaLbwxjV4"
+      "salida": "/comparador/salir/v1.3w9PBIFb8mi5pW8vi-f0TYKUqRtslp9HWJ1QBX_m8LHfZEsMLkyqH8hmGoYlskcWBdmVfk0bAicvgLrDPEbB0TYZuQmpRq9zQZETg-BDiPQaXLXtk_VOzYGGeikN_oQy0uyPTMVqulLUiEDckzZenjjo2OR4v_UnVf_9SghRxHAkduHL2NVX-xDRbZtomSbCSPrKFi-RuNmlixxMTcdWxHd-p0Aomt5aCc0OVc20LdTNcJf11IMAHT8V0S6RKKfWzFKaDDlFiRat_klOXsFG0MhBpFddPpveCd9UG9sOXN_DLkcg8UW9eUhVIWXw-Zk1FUPM3tFhSAuHurdghR7EW9fc3NhQ7F66Z99u4Kwd"
      },
      {
       "tienda": "elcorteingles",
@@ -238182,7 +238162,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.2WATBz5Ol16-flL4pnjraX4XXE1kx_kO5JCrbaJTf4QaRHvytdheS1XKxcoDFTKDVoC3f9yIo_WgNOMm8qoSUV7y-uxMDSucJ9zWJohVCrjhRaXidrDD40DfhZ-NJXXFFMyJ8pU_cegSKFxZClez41qSyJULC7sYwgPKTLOYJ0XPyVtpMsN0QlkpFQ84B4jkUw-VqJp-ANHnN_pqo-HQRvnrU4qMJQXN4TGpqz_byiBhu3HfsxUwAn5Vq3yQYCry4eKVS819ERwAA_BG--8EwimsEc23bIetjB6vO4nk-TgUMesZotxFt0rAnQf16-NDd90QDfCagZe5iGBvy8UPEhRv9RsEay5MZj1sNdojUTZ7KIUXdoJpmAg"
+      "salida": "/comparador/salir/v1.MoDsz7FC9GAhETSW-ja7aofhw4KDLbhpkAo50JCvdj-KcsXNzhtJQPtLLaEs_pb453-17Gg8vO_xBPIeLR8U4T4Rp5CH9uqnSPWb1H0UfgfI5p85Ll6glZYADflDi9WOBIrw7CQoYa6JsYicg_9wmV0WUZ_yay6IuJW99iZUlSeTpjGA9bq6KpPfKrAoxrMk1giDFczXzzA86Ase4WlnKOHbxletdjFXVWImAbrm8L1HsyeOb0j005KPTHMN9mayDqV9T1fDB3tAslIgvhvgSVjJgg-pIDTx-gqq_rnU4g-y-HOeF2ga1kOMhj9BRPs3VVG7D2VCuMmUXTOHI8p0Tqc3nt2IOdVaL1qxjMc9RSlR9OwLMcgAwrY"
      },
      {
       "tienda": "elcorteinglessupermercado",
@@ -238192,7 +238172,7 @@
       "stock": "unknown",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.2FX0meNP_It-CAxw6OvXNiPQ3k242xn662HTbKAsbDZ0bW3f9YTmXnenom4zZBa6a-Xi-p0GrRxFYKwPC5z8OysIuaPrQXwKXhnW6ApbOzPlkYxJ3fLqqP1gAq821HbQyR8TEcYK6kXevh-F3pLVBd2SyaGt4lVUGx-fPMwbX9XEKCvuihdVOjXXNw44ivKxKkzBGtxjcapYcJkNw659i3ERk8AR9Cp1moF8QwrEGXG681vR_9TaWWCMPsr3nzK-tpzaPrI-338A6xl08hRxxNmIpV6n63CNOtMYhasSjrOXqQeC02XRGazL05Ty-S0L55sm5NRVWewg2rXDALv0sisaorkm-A6OB074apps8CvkNUXeU2K-rfdinLX2FSRTzkv2knt9okQpicdwa2dbCxJgXaNG3AfQZxjxYqXzrgYWE95ffcJ3hQ"
+      "salida": "/comparador/salir/v1.nP3xmUbYxgmse4sNNdPQiNl4UicJLxiSF-jN0GJdIYmOOTgNsAVZb33Bf9TYsX13COnIFkrYNAEkHNL4I4-ih2Su9d3cVWhdZ9ue9meBCv9H5XfcghHs6tXfICUsPcKbLEYmS04CCgNZ98uDnQAVElXArHoEOv6-3Rico7Zz8MbRu4SoofYseZcWf4klOIrKKrAqpbg0txpTls91jTKAtTu9agkGxu5zxP-_zcOR-u_2zM6ppdwpwG3PrYWggkWEbcqzYoAJBd0TyFdsGrkocwqZccwdYTumi6LaAiPDlc6eMKgbITCAW4yOEPxNW1EK31_Z2JI53TrzcNW8F5613qxkPE_DiGb7NC9RVpkLxKoCSmZ8mcDh7AxhcdZLVAo2sbieJMjWM6jJYtFcUAn7rKScjq2SayTnTsW3wEZm_jRQl8dA_fC4MA"
      },
      {
       "tienda": "miravia",
@@ -238202,7 +238182,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1._BvTY9Zxix0H_a71Bw3-TL6M0hatdSiMsL2aC-UCvvQTKTpWr8OnFzFjyFM8Dfvn4PO6lOtLXL0Vy11NNmKn477eUd2Uc__FJxZX1GuB05RrKIKMzoLYMYJBXcqcsZKdGdlUyP0ix4TNhEzYx27YWBKKV4dk-nBVk9IvotfUug9qxTSvZF1W6d9sZII_oEiE_amsFIsQWdKu5iGGHhonMxDhxiK-iCNUd1GFxCz-e7QUSIRQyTYS6k9CBRLvyESST0wjkHuhoioWVCD-hjhAOsxnZuMWgLaZNRbnvQw"
+      "salida": "/comparador/salir/v1.3lpxRBqd94LvGzoh5MKBmHXLSKnamXC8yjow7lLrkSYXjPqJX-MjlHWwWehbWJX223vl6iAFaaLTA5PhMQuLbXcQTcjXkZLNPcCvrzyJeS3_PoyMHGZppK6cPGNP1vIUC3GHrt50pTFOfRyHXb-JjyC-AjbMCtKRiOHXhYwf0Jv49s-EyW9xOOWCsfjLZ0hwJVPKDKBWlTWiewR7brNd4V0r_s6u-rI4Lz7aBZzHwuXI0v6Quf6011VlNGWCPXMFe2yxEB2cccFdjszTm20gh26rYieOqOmdcVrBSbs"
      },
      {
       "tienda": "miravia",
@@ -238212,7 +238192,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.ZOpuYb8N4aMaxKFClp9gkPAR9jq865mdLy6xCwERERYT_SLMVvu7xNy45bBO6UelyqR4SIvBepiWnA5K_wZdA8jZqWDN75jVFPoIT1cJYIQKyjx9IH07tGSK66xlSsKvRUqASOaBjCV97YY2LauaEetjQ279xwRkkf6kKRRhfomFwRzGaqoBSBDI-W4IRFNngaV1Ef87z2ZGoY0NAMarQXiMveXiBhZjvo8-ejl2uaalplG7cMuWeD2TJ4rulYfbbdFeL27DE10jv7kh3nW1q_NBUQ6BoXePge2cAyo"
+      "salida": "/comparador/salir/v1.eJKVNnWkeie1q9mJO1-7mmHqxASQEdMA-lsriMpRxDZ6OAqijwv0gafm2W_WTiSPZLFUETYgY9sK5U5ep3K5bmqOP77j3B8mANoV2LfakixJaE67r82y6nQeJ3ihhK_GtovD5j6iu97aoJW3Ht7BhC8CLZUiqkOXBsykNKapGzWFxFpzA02hKiFTEv0YRh34jOYrAzqU6K05_A4_huxQK2FEN-3_DOb1ybPqmCDO4U-m1yMGnd1M7mbvpLlG-le7BpHLFQmgA0-5t6RkVT0A2bgry2nxTG15SSWIMxc"
      },
      {
       "tienda": "miravia",
@@ -238222,7 +238202,7 @@
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.4f6p5cvcXEfU2exaj0y-9d61vJceVr3V5eWPQjHO2Q4FLy41FgUFrZRA2PqqwT-61caOiwMMq_Pjh3jCJJuXZAWdsEErg7xQWqqnibzwWO5vTV8yXq8DID66xkLq7FW7z-_Hx9rXE3O4b39tyk0IW7G6bt6Z4o_x2MIbxs0as0zNFm3ggTSaeRzXWglphHzfqFInV3jMNw_yK4QQQzpirQxvb_SRDfO4IELjHtBBzr1icu1al0ucZ2ygyY5E_oRtYWKMDC8ON4iBLp96xGf9KdMdVmov8UgNMl3u-3s"
+      "salida": "/comparador/salir/v1.k3CDNkT93lwQoXYYPufd3TvpTKqt5JALzYcemwT77ItQ3hgWEi7_zLoO2tYnBiYkaklFewXkK6FQ_R9F_ILZwcPZ5Tr_W5u1P9QOEyVuXRoqkvl2staNzafspBCbhl4EwlYdtYiSXBiTQaDnU5zSNmL7SXFsD6bDx9_xPV1DjUqCgH0lCiXIgvZS5cJSboJToUks8kwwePi3szFQJqwOPtK1DrDZwZHZYJ2gDrbqdtfGSgW3tuIT2JRj_bJ3rNC5xD62TMoKjEUPiWre-Kx0NqkbIqvOtk_Cr-9_jI4"
      },
      {
       "tienda": "zooplus",
@@ -238232,7 +238212,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.7-5-3fy-DAnE2mpZfRaY7nIhDnqulQGvoOT1TAxZhl8g01oak7FdVTZArX2-6GkrIV12STMPYV1mykv3JtLUWDD32QIX8wjFgaXvLVt_8wh4mCwHIy8sRd8saA3K-2wSbBvlUns1DQaDmE1ZFmN9Iio2AsjMn6dmtD84ZHbKaRj9XsudLxRRMMGwVphioQiFRoAt9Hz0HCqr5QkWmXWXFC3PFZQcDhfA4cfP1xWa3yWCtF7IQsYX-saFoYgvlu7avBWJjZoEVvmHdsY6r1Mw3GiTwmc_rqu9kbK_vugeR3shAr0c74xI3B709CcbimTDFLhgMvZlsNIfFKPC0Dx7vjPWI04CYnmQ"
+      "salida": "/comparador/salir/v1.vFdoAeFfaE82st7YWoltap71WmBvVSY83DeCVUi0TTua1UGNiqLhVpblaOm_YFl9L6BQgFFN0AmlOKYffx7qAwABYgcRUaMVfOorwSm4GLaxLcKR1cwjW3SW2D6uHdT5k9vzxdmzMSC5Xh7W3v9iPgzsXPerIOxcANJybUMuvMUzZd5ZUz7y0SDjuTMnfUn3OY2blbPr5bct_ItfgXaHWGwOg42zWiQ5JFHIMIVzLjPlDWX1ux6u9acFkhMekfqIja9TG57_U30jbJywlM9gDfIx9caxR7hLvXrIIB6_G9I01sK23FJ3ZNqQ2vGqX9Xr8mxr89S9axqh-fWimVepHkB5x8XgUDzM"
      },
      {
       "tienda": "miravia",
@@ -238242,7 +238222,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.drzma0JQnqErCRNsxgKZf4QS0EeNWSovW6vPBCoa9qmWmxxojaPePT2EYrQ-s0lKoJnIVd7H5Qrd4sGsO-3KU4EqrOgk5q4AuMP9PT8oCaLqGIIhenCQpaq3p59OfiEYdtrPL2_gx9wII4-QUzRLTrJdvbDYeC47NXmvgssrmDo3amhbPxVjGWNtQaVRz_ZB5scpzkbL7jjn9GydMJOy5CUBH_Wcu1PvSBbalO7Cvn2Twtfdn4dRupff-5XNWkGWfRaBpHSxe7MLQt8wREu_y_tbnpVcX51COOVuddc"
+      "salida": "/comparador/salir/v1.DzZfdT5phznNxLPFlF4ShwADqL5ZPMH6rPe5O6F5RyzEHlF-LdJ_TTIUiX-N_LsQQZVh4owWBb-VAgNWsoUjBAf2dsEJCKerYuiGah-r-hPwiPd-P_h2--UkM_dthSgAt8UcKQ3iyhjdfagCk_81CDRuK-LNgW0f0Xfxxoog-uLURT44y1tZbBjZp81B93OrZS1E_bCTgueRNqX4GFmnD8lRrLSai1FKaCOWpDFH6hFSStJNreGU7gShXjL2qgMUAbDacWUyT9AECYjY2tT_IexZ7LquM5X2jKqIBT4"
      },
      {
       "tienda": "miravia",
@@ -238252,7 +238232,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.aIHDeUYg6Vw-uKfa2ISCMKQq21PnCYRSJvyITK9A9i6WYnbW-ewAtelRykzPgH3Ynz8FQn0Tintg5pYMqdSJq7rnC3-fD9kBR-dcpGX-EPHMbJfUd_2NocsNbGte0kE0fEv3MRLN6aIBIsLgWFYRwwL3A1X_ZiVV7J3n9FzMs_0CGQH9oXPUeumski6B1iO8yCTjsTYHEXb_jltOdOsEyYTjeGkO113FXpMR3bomP0K-AKDLzY0b3aZ0dSt8Ngu5P4z6MCQ-DkYWUQDI21rx4rvrxvyBq4WUs-7Tik0"
+      "salida": "/comparador/salir/v1.n-nits195tiqfygkgN5_WDabEGL6lc2iCglsvsT5T2fAD0qrjP8fLrtxBExqRoRkyE-7oUFwKOFJIxeA5hWrkuSf9KtWP40sa2Jx4U-nP9g1Q51Uq17I2dD-TvuNxaoMhhZ17p3A69TV04yyDUpWipdjH9nnjCl8nBIv-tt624xMZ6ehQ9h-T9JqbsHXXdIr-Q6VQqvohO5Q82vTVZpGX5Rmi1mbaNZS1aO99L2U_HLu8iekWmJNSFvCk-oBD9-eGie9tZv4dStLw_Kr02ANi9S3cWpxWLZH6IUXwk0"
      },
      {
       "tienda": "miravia",
@@ -238262,7 +238242,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.Qse8iNS47URSAOq034Edv25Ud8Fv5lCjrErhbJmLa2t7JyCAK8jXzPyOe_yok1n4z07qiPnZ0f_UD4_N7rnzGMMeGATN7P-wGoomv0Ms0w9WkIO4fMglSFXvC49RZ1bLA5LKfcL6Jo8wunslQXFVq_LOT73th9yqrupK_QPnXxybLxGxW58s0EeOvKq9yGInpua6tXfeYSYRWC67gFkhEFM8nkXeCuWqNmKidh55Er0tjC8LOUz7EeckxESDlARjTIn_VdaOHyoLNPOyGHdVO4qCgxeFPxlARemmlho"
+      "salida": "/comparador/salir/v1.7nVaTgyPL6pnXdijz-jtiV8aMtdKYoACJVQVg6QA0GmTt-ObVjN5S6sQVY33bOMROHrur9T9c6tdyXd76dbPA5YlV1Kcholl6BfMR6UoUTgitdemM1MpvaPBX7f3RK2uDMzK6FbznMMGDwoDPf7NBcgyaodmVqC73oN-WqAkZ1YkgjRBYJ5jlDSTZPcOZI9QXb3mVLL31JMhHkcZXOsM5UMnMOedWbwzbyRS4q6zerzFsPS6TZvf9KWcSnbpvfbHXTbJlFsOudaxBMdx0XoCW2amoEuvsN8571Rn2Hg"
      },
      {
       "tienda": "miravia",
@@ -238272,17 +238252,17 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.tc9I1q_HU1gxq8XG5dbY9YshS3QhlcuyZ9n3sOiGxyskluNvV6rdnlSR_zMHrZuL7BcEXmCGUWK92Jw1MB5qVcyUpm-WVgtSFktE_5v5LY2uNOgeJTJWM6rLsH9ggBb3M5z9aPqXQ62cn2h6-20QwlXRn7-a7QJogzv2toDxmf25lxTkXfVT8gqXdxNEobI-jUPA0RwhkIk5vGwugVsRBcKoyQcnBKFcR33YqpeYJP_FJNqvZxtNWTl-u-zo1Ci3Yvd8HLmoaUOcYcEjC2k1S5I837efaZCENCT8JtE"
+      "salida": "/comparador/salir/v1.bJ4Hg_7qN0sghxoHEyu9wIFfN5K2U9INszjKb24sE_01FxCeH5BT4eOtaUaVaVRiQ-BGF8DleecihMD5b2YFNiEKquV3QEVIwVDumFf3L8pRvfuTDp2XeQC0CpqRajPLNhGi5SBvqTcZlBKiVmN69FPiHb4fOuwxYXNH4Ga-76kYJNmLC5LeEgPyYF-2jTZtcS840mTkH4O0ve3o53R1fd7_lwhfPM7-V1-96v-BTxDELW2uPx4SVCKZ7q1_S1xrDAyi0vMLfCyPVesi_7DOGc3t7swKFl-loaoIKFw"
      },
      {
       "tienda": "miravia",
       "condicion": "new",
       "precio": 71.82,
-      "envio_gratis": true,
+      "envio_gratis": false,
       "stock": "out",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.0YqqiT9YyCFmh-oqV9tMNpS33hRZEAob-hBObNlyeAbaLFJ6iwmTvoL3j4UcdtfUlmkwNJhUdcN6nBvJXcOKT_s0RTTk06Wzr8HZl2-HZ2smrsg9NKtqCN1N4nKSkN5CwcXePMxfOWfUk9JsG_hHt7UOv6a-TSvWNsc7O3w0O1GKfo05xaTcNje1F8FI4Fuz7Och3-L4c92PD0zGvUDNaIe2Px4KFHB1wMFvkBZw31aiOjsFXxPz0HjijdgVXT-Ke4nuzceA8CnzFvlvldbZTCKIkYn-LBITTTsph0o"
+      "salida": "/comparador/salir/v1.KpZxrb2OwlcRSGsURxUw9EA9-IU_og9rSe6OBykyPffutfgfIKLQlc6dhLLzCABFt_nJiSWG1q2jeFqdDl0G86eR_90InqZtFj-OMMoSUlO0tGNNtkKDoW95Xt3D2tcmN8uiBGHbiH_Ta7Rc63neDqnrcX6z9H_dtFJMAfYo6JsRefYcQx2t7p1AT8VtDxX9GNcCGoxwwKwntp_JZf2ZeWHLqJB6ZtcoEL_uxf9WKmzTWIIcAGeeTojEjs76RkSxY33zLUCx1Anm2OptiQS5kHBtofgKI5sYw5jINZM"
      },
      {
       "tienda": "tradeinn",
@@ -238292,7 +238272,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.HCNkFv8gLL57mhZHShec6kAkSaIOCnu9yFInq6hd-IULT7ekAvEOGg11HKWUfijyWO_dCF1gKsitXFBUZIHYMi2-cYR1tj6UnSi4Hkt13pGGoeOQ0CcPMczrmWiAOOD1s2dDFvtYlIrYJZi_kH952V9rLCSHQymUuVudVSfP2st_amTdy2vsJbqSJ9YfPHLpigjVtLhxn3vkebXBe1RIolDbm6hWrWCu-kYUG2NxeXhqynuL6755JXepjzlSQYS27hd6usTdiLM4vXeFIwjKq4Yiim6PBRx-e4AOZ9tge3Vxlk4xuq20Gtg2RQgW6Pfdmh7kXPrwe7oVO0ntMovjcEsuC54P5oNkcNUz1tQX7RD_a_PyAGl4TrAaKJ84wg"
+      "salida": "/comparador/salir/v1.ypCM8HalNpUcZBQrA9N9PCm1_mRfNKm1dJ6El6nxO1xhaZ5dD1kStVWLvEJshVIdFDVOprUyR4qcER9lKNXK3ojKkmgve3zb7MUSRNikMWHz2FjL6P1CqJAtvcEm6kg_TPDGu9n1NH-DegLHVzErWHVxsFqNhqcecKpD0SALjm3QfRuJ8ZLCgbR4HugusGrfWqgYSJtTZznRuQywXOFVWQllscBYPoZuGx6QlY1Y6o6rjLowTaqyDI5QxYjinCPOPS-89iEga9BZQ_pWBFRveJ-FcAo18XYBrwcDDg4v23vZN35aPVr-zmqW95EOZuvwyCbH2tvHGC3PEqHvLAIgQvSMwYi70-07tRss2Su1H7giXkGIAZLi_qf6Ko79Dg"
      },
      {
       "tienda": "carrefour",
@@ -238302,7 +238282,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.0j1L8AO8aJFvPrwv2oNXU_IGNT95QVXtifSVeEKgcByyo6GGQkkHWYP1RhkpYS2ig18Gjq_0ToVaedgdyG55W1syMhXjoAYXarQK3qRbWxs56C433KJbB_X8gflukarOKGA-rMR8wJoiuu6eNwNfCD2hWl2UhQdIyr3Kc9-WXZmeN-tlI9Mduuo1SiRp5Fvr_21jOLYmIo2LxgRCRVXxW7CtBxNn4eFJF3XVWBqHdb6uQeU_JfG2Yi_pBl4IkYFPp7HKjUZoePbFpvm_-Ye11SHg0EPfOhdyH93EZvl_FWy8HvVpxgsFG_0fQEIZ39UJVqXcSyG6hHg_DQpL7xnZZZencWqizHEOn1r39u4nf0wTY3xsRYwl9ybGzeXWB5w9ZR6I39991A"
+      "salida": "/comparador/salir/v1.CaPZkopZjC5dWsW6sT8FMEPrqY2Qj8AlrhSWrsshEtHfQn2NQwxfOvsORP3h_zCSghaMiZ6WWO4vxDv1pnFCuVZY_mEifQ-8bwNJypjD2NXslxQ8rSqapDW20oKkNPc1qaZ8DaAXTuK2Rmw487B9Y3vQkf7rytJOFELrfexUIoPigavHoPe-XDWrlzDv0tPO7w87XNBAE3Eo5IJUqkf_9-r0GwSH6ja_pVQQCnw_gpECHynbqtIwMaNJbrmnQYmwFnBH9C4sZJfOMT0qwVatQwo88o08omhyEpJ5dQqRndRK8EgXc14ScOwQ2bcY4P3xwjz8WMwSz7K5cj9sp2ehZVJ36HDPzydTXDrw7x4FUNsqDwgHSOg4DCUTvS25ZI2r0IFe2w128g"
      },
      {
       "tienda": "miravia",
@@ -238312,17 +238292,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.TA6-0y8XGUbKz7tmArYig0-mXQhEOiHNVCorpvKvlTSfAoOROpvvTKb3XrslXE79KWXZPSBTxMAdmPjVroy_eeUJ3ui4CNlrvbo_CjJt2XjhOPJqSA2B5qellIf0nJFJy8citFAr_dijd0A6DA8enkaaA8y6mdg15cvsdbF4oKiY2xP58PTp9YMz_DXuLpKUfc7ju6SmRgxlCF5hWzJY62lO0Ba_hXs_MbH7_h1oVxfY5aYf_at7acIQ_Lm_h8QrAHxmErm6fUs4zyskAiU_8NM7JX1hT8noV5PIRUg"
-     },
-     {
-      "tienda": "miravia",
-      "condicion": "new",
-      "precio": 90.33,
-      "envio_gratis": false,
-      "stock": "out",
-      "marketplace": false,
-      "en_chollometro": false,
-      "salida": "/comparador/salir/v1.JGAwnASPzccQbY0hKmpd8DmBE1ix8i3j4sxDMrWqNieuJhKCoVAN6PjkvHWC2RAfnP1DdjeOAkQR3uNSMKFHZ44VBEm-Tp7Pzh8HcM8oBsIC-1bC3Ei8oSKE_8Aw-BR0B8uladrzGbqIFsQTXWggZBy2QUe9Ulv2--vTKA-fJEQP4F-Ktjux_fj0E0q3gGxQEDSIeFwi8SJVelpF44sVOePW-eHr7p1S28bE0zYyKliDSa2NxAGxnZMFifSb47bht814wO2X5Du13e5klokfo5XP7yASVmGBcjr7qdQ"
+      "salida": "/comparador/salir/v1.eby7GtKLUimUJNm-SK4neLcfrVjcGfzq93F87K3LwWW7EpXMfbBG_rKsL0tV_iin46LwkdaGvfNlqjgEI0isRLXH4TbuGRVHsga1NCkOBohOH0NiV2YNIPru4D-TgCejVoxGdFgCULPXYphn3xpADmOKRBDmYI5LWGxUTJdBaaaiTbfGSEw29uXYiLdEMGUhVyy4BvX01TfUVrOcNPtmCwtBZ-Umx1mNzfPcFW-OTFAnMxYYI-VKyXbPYxcAVug_vt_5HcXKr7_KCLTHmaEztzBTHc3flVwlDaN-00w"
      },
      {
       "tienda": "zooplus",
@@ -238332,7 +238302,7 @@
       "stock": "in",
       "marketplace": false,
       "en_chollometro": false,
-      "salida": "/comparador/salir/v1.saV-Zghd89TvX6UIFP3spak1NiDvUQavnyecYqcboG02ontZWNq7eOZO-elrpkCrISnjObCJWMeraycA1L2QOSnsQpWnB__re9rw5Wp8lyy25E8ttxnu4bh_ECZr1VV2y5okALZ5oUi97OfccUlgp-_r0VuAAcMQv1rByUnCR4avm0CQYXARyAxdjnhP1b7X2roeswmX0LNPL7X9f0sBB6qclnlhkZ7dVrRDMF1MrnI_oi5330rGHS-9cpARtt6BfVIpN2vWKx6Nl2KwY0XgPbXVUJBCfdDNX1iCSxREehOUJFMd0gE5w621CGJqPxdillS5Es8wOUwwet8fhWBhzF0yG5PaGZhS"
+      "salida": "/comparador/salir/v1._DIy-e-8ONhLZ6hZPe_tt0SogttuCeiJldxmS4d_q8WOpr_M6dA0F-iQ6yYGcPFL3Wyc3K9j1lpchteGGBJ47dM9z_D3al2C_9nXxbfEDXJ7N-I3W2eXL4wmuu3kFmsAzqj3xumn8iJziuCX21CR9Zqy-dqg9Do5A3cKrawoKEXP9xWl6jeBwwNuHeXhofCKNPftMLskMCbrazkeEoB6XAQxdjV_Q6HiAk3nsUEFMDJkhwcD9csS9kvOeenObWY1XBR3SatCNXE9i7YnPr5wdmSI6RXS_fsNrlD2kYCtiBiQGEaMKpO46uEyJrafNaD8OFJ2opZi9En94DTgXTo8vNJMH18-phnR"
      }
     ]
    },
@@ -238535,6 +238505,124 @@
    },
    "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ solo baja un 3% respecto al habitual (65.58 €)\n• solo 15 de los últimos 90 días estuvo más barato",
    "url_precioreal": "https://www.precioreal.com/comparador/productos/purina-pro-plan-veterinary-diets-en-gastrointestinal-12-kg-60f502bd"
+  }
+ },
+ "5a7e80852a308e37": {
+  "fecha": "2026-12-26T12:38:34",
+  "resultado": {
+   "ok": false,
+   "motivos": [
+    "no pude consultar Chollometro (RuntimeError): no propongo a ciegas",
+    "está a precio habitual (19.19 € frente a un habitual de 17.55 €): no hay oferta real",
+    "fue más barato en 23 de los últimos 90 días: el precio actual no es nada especial",
+    "está un 97% por encima de su mínimo de 2 años (9.74 €, 31 de diciembre de 2024)",
+    "ya costó 17.55 € ayer según el histórico reciente: no es una bajada nueva",
+    "precioreal da 20.29 € en tiendanimal, no 19.19 € (¿otra variante o precio caducado?)"
+   ],
+   "notas": [],
+   "chollometro": {},
+   "precioreal": {
+    "buena": false,
+    "motivos": [
+     "está a precio habitual (19.19 € frente a un habitual de 17.55 €): no hay oferta real",
+     "fue más barato en 23 de los últimos 90 días: el precio actual no es nada especial",
+     "está un 97% por encima de su mínimo de 2 años (9.74 €, 31 de diciembre de 2024)",
+     "ya costó 17.55 € ayer según el histórico reciente: no es una bajada nueva",
+     "precioreal da 20.29 € en tiendanimal, no 19.19 € (¿otra variante o precio caducado?)"
+    ],
+    "notas": [],
+    "habitual_90d": 17.55,
+    "minimo_2a": 9.74,
+    "fecha_minimo": "31 de diciembre de 2024",
+    "maximo_2a": 19.69,
+    "pct_bajo_habitual": -9,
+    "dias_mas_barato": 23,
+    "mejor_nueva": {
+     "tienda": "barakaldo",
+     "condicion": "new",
+     "precio": 17.55,
+     "envio_gratis": false,
+     "stock": "in",
+     "marketplace": false,
+     "en_chollometro": false,
+     "salida": "/comparador/salir/v1.wQ4i0Kgb3ywT27-Pm8LrcDp5Gv-YkkcTjinqbYrUP-X8ihVrEKyRAOOcwKx74l1IYRffIIl3yhqUJHJgv3XQgtLMLtxkAatOBRO7eXrwIN-A4omwFryWJ34BEVOni9_pAc27zDMzGdd-5SXABWxtyHJTe_GLh-sju590V6iiz91qrshjrZAALxqtJZFwN4con4XQso_p7lJyyUG7bIuM3MHISgTBMMGY3JTwGYia1P-sy6qcAQdHHBh43CuPbfdSVtNx_bnz-vvCgE-F4b1m7Zof43Wv0Rl4zA9_FzZ6K-7Y6wGvPo81iLv_AJ8Jwpp03cdfmzDeMFCoS-MF71j-6UTq7LG3lwafwEDcuHY1T_duLqBvDq1KkJ-Xff-mtLkMfECRw2bv14s4sKk1TaeVVXgttA"
+    },
+    "en_chollometro": false,
+    "ofertas": [
+     {
+      "tienda": "barakaldo",
+      "condicion": "new",
+      "precio": 17.55,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.wQ4i0Kgb3ywT27-Pm8LrcDp5Gv-YkkcTjinqbYrUP-X8ihVrEKyRAOOcwKx74l1IYRffIIl3yhqUJHJgv3XQgtLMLtxkAatOBRO7eXrwIN-A4omwFryWJ34BEVOni9_pAc27zDMzGdd-5SXABWxtyHJTe_GLh-sju590V6iiz91qrshjrZAALxqtJZFwN4con4XQso_p7lJyyUG7bIuM3MHISgTBMMGY3JTwGYia1P-sy6qcAQdHHBh43CuPbfdSVtNx_bnz-vvCgE-F4b1m7Zof43Wv0Rl4zA9_FzZ6K-7Y6wGvPo81iLv_AJ8Jwpp03cdfmzDeMFCoS-MF71j-6UTq7LG3lwafwEDcuHY1T_duLqBvDq1KkJ-Xff-mtLkMfECRw2bv14s4sKk1TaeVVXgttA"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 18.49,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.BvQ8NXruDSoXqTHR-29GkJON-0M9JWZSMgYLvQGmVZG4Zg2Me0ieLQmBTYosdAgYrNeSQyHrmdADMmgp5uWwY2rCTpfJrqn-RErSseRw2cDJlH_CbRAwx9GgKHPy-NJjotLND7M6jli_ns1YSjH0vxtLSadNEQsnvDuiiBFNTfwTzO09uiuTQxXxjIc1qWeSVQUu4wSfAIrLQJb3cBfuJcGIjWXky4W4YMMH641gX6r5lNdqPZ2E7d63AOmRMOKS5GpZQuiJXczeELjr19WzHiwJIhBdi-UgYQxyz08CuLgnKdGNVxq_fuu0MZn5PNiHF_EkL-n_cOv0Rpmi5c-aKCUajVO-vqbi4f_2kB2_Lq6NueE"
+     },
+     {
+      "tienda": "tiendanimal",
+      "condicion": "new",
+      "precio": 20.29,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.5i-B_qDLxo1VzgwQyDUnEnw5BGLf-qSr7ioLqkDtEDzm8su35Kuc2dmfRzxLB-TNjHLeRtJFqswL7IQT0piAviKpN4TF6jFlB1FrQHRCZzKVcfFa00Ndut7HFDQETh7WpBsJbHc-Un0S5KlpmNiQXQ2WsEhegNn92PFrzLp4GWCr0WEigBgciKyVOjvNeMw9JUGSdcbQ2PCeZy8vInJ82wTI8-48ibbGSdntcewyijasp80AbHGJpohISBNdWSIe6sz7g7AerJ37LsvD6FWPEWq0D0hT0WghnPJMYt_XnHDxtPiyfIgz1x4DU-45svXfzy9ym1Yp6Z6y2TMXDTn00FqOnQdUsV-R-LygtHXv0r9OExbXVQ"
+     },
+     {
+      "tienda": "bixoto",
+      "condicion": "new",
+      "precio": 23.89,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.hcd8DRcN8YrO_us8Wyg0FqerJyLEy4-vueyVz2VekW-N_EJNrqLmOZ3rJpz57CAvoTUAWDvnTkcAScHZZaXkm7q4EBUQ_txj_z4oz8txNp5oEsZ1atS4X7eVLnHAx88Gx-0zJlpCxmFjsBq30I4YAXAyvk6CQ3FTz_7D79T4mV_H_zepk6CJN9yCNbo5imE4O63FulvOIoENz93Lb13Lz2z43czLuPaXxQdR396rkuBAJIgC0QXYiqFcSmrb63qRZX5Fj-ypkRxiquPp4atcPyax-OrwR_leoiVkxc3nhTo3oxF959z4Kh4FqBKBd9jacvkmnjwenXDRm2tMlsE"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 26.99,
+      "envio_gratis": false,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.oVfOgwOj5urmiDznLUsm2JxLRl54MJn_HpcRytxKOxgWdo0DopfH1R99ZhOCRe2zXHme7hm7I1x7OKkmTkY8c-ZeFoeaQolC53h9nsx0tAFqBkniyJuwcCZGHOtzvbxL51ITasee3QFbe_8xKmSZf69561c-TXRx80G0SXPLi7_N_Ncf1MtZaw6u4tT2OFfwQN2y7DaKCLZaY2pZ3wo3vwvtqiGFjOEVmVkfpU7ZM5l_F0HltxJ7YuiW5Hqq7z327nAeJxbK7V2DRRsCMJSCyfRuaIzW9gyuKEKZ_l_3ESjbuiZUpRbVJr4soag2N5_kqo0cdHJGAEDpljryxAXE4QtM4_e2xBjJM3SsNR5miCKxlYc"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 54.49,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.f37a0m7oCjgXvpmyh3A0h0hNw3zETAPRRUyvf8esG2V0GtooYg0WG8OCvH-I3gdynSvr0UFRtK6aa53hbKRTjBdlQfNVIRXKPgHZqlMSOFsSCwh7QOLu8f0zlosM1zEhxsUeyiQLLnvUCYBmq1Sh3EEe3WF-eBgHePsfI6fqOGbD-vttjsv-_56TMw9XEG_FYl0llcu4LY54gP01WnKoPEIZ0LpNVtiA_ciQUUCN3jbpaJkFbDhhKS0CGS_PgPsxDrJEKIcBoCtAfM7gB0uDzNUDasa19JKNLSpM3660k5cpfBvhq6D26dXN7OgcJGuYzfDGxx9TBYJa65h9Q2eSnzcJmOSAEUkcZb2jI_QmhLVEWSA"
+     },
+     {
+      "tienda": "zooplus",
+      "condicion": "new",
+      "precio": 71.49,
+      "envio_gratis": true,
+      "stock": "in",
+      "marketplace": false,
+      "en_chollometro": false,
+      "salida": "/comparador/salir/v1.tigQbDQFtgFzAke8WdhzXVVxFqqc8RgmHLfMptQc4NnQ433-sT-13wP9xdEGgxYEkufIrQk-_bRUwaG46Xrh2pcjqSJ_tfYtpw8YI_8S7FK3c6nINs-iPEvgm40JkxW_hdVyT2flEv-tGn22FevSeILRacRUvTXWCu44enisbV9_BieQiTi1PHuDZL7zd4vauF13vUQ5LsFK3hUv4EwzJAKZidt5f_FgDBtyP2HuHdTuMkcKEA_-G_OUyujTeTPsTjQkCbW_4PgoOTFLSrGmshERoycebFvQtuGVUWpITTk46i2GAdXdRfJ0NYTKE9PAF5kAb4nB1r6LNvyV8J11MTMO2JMx05G96g_bjA"
+     }
+    ]
+   },
+   "texto": "❌ no pude consultar Chollometro (RuntimeError): no propongo a ciegas\n❌ está a precio habitual (19.19 € frente a un habitual de 17.55 €): no hay oferta real\n❌ fue más barato en 23 de los últimos 90 días: el precio actual no es nada especial\n❌ está un 97% por encima de su mínimo de 2 años (9.74 €, 31 de diciembre de 2024)\n❌ ya costó 17.55 € ayer según el histórico reciente: no es una bajada nueva\n❌ precioreal da 20.29 € en tiendanimal, no 19.19 € (¿otra variante o precio caducado?)",
+   "url_precioreal": "https://www.precioreal.com/comparador/productos/hill-s-science-plan-adult-light-pollo-y-pescado-12-x-85-cm-85-g-5cd13041"
   }
  }
 }
