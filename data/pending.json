@@ -5280,7 +5280,7 @@
   "categoria": "mascotas",
   "imagen": "https://www.kiwoko.com/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dw85d19538/images/pienso_perros_hills_prescription_diet_digestive_care_id_low_fat_HIL1803M_M_JL23 (1).jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-11T22:03:18",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "20% en la 2ª unidad",
   "canal": "nicho",
   "avisada": true,
@@ -5318,7 +5318,10 @@
     "precio": 164.62,
     "promo": "¡Pack ahorro!"
    }
-  ]
+  ],
+  "publicada": true,
+  "mensaje_id": 110,
+  "fecha_publicada": "2026-12-26T23:13:39"
  },
  {
   "id": "21266ef69d42",
