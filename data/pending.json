@@ -7223,12 +7223,15 @@
   "categoria": "mascotas",
   "imagen": "https://www.tiendanimal.es/dw/image/v2/BDLQ_PRD/on/demandware.static/-/Sites-kiwoko-master-catalog/default/dwa559d194/images/RoyalCanin_MaxiAdult_Pienso_perros_ROY153637_M_01.jpg?sw=275&sh=275&sm=fit",
   "fecha": "2026-12-13T21:35:45",
-  "estado": "pendiente",
+  "estado": "aprobada",
   "promo": "30% en la 2ª unidad",
   "formato": "4 kg",
   "canal": "nicho",
   "chollometro": true,
-  "propuesta": true
+  "propuesta": true,
+  "publicada": true,
+  "mensaje_id": 111,
+  "fecha_publicada": "2026-12-27T15:02:14"
  },
  {
   "id": "1d9f5af5285e",
